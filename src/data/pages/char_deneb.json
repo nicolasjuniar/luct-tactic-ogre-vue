@@ -1,0 +1,23 @@
+{
+  "slug": "deneb",
+  "route": "/characters/deneb",
+  "title": "Witch Deneb",
+  "displayName": "Deneb Rhobe",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Fire",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cfire.gif",
+  "spriteImg": "/assets/characters/deneb.gif",
+  "prevChar": {
+    "slug": "ganb",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "rendal",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td><span class=\"wiki-display-text\">Deneb Rhobe</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/cfire.gif\" loading=\"lazy\" alt=\"cfire\"></td>\n<td><img src=\"/assets/characters/deneb.gif\" loading=\"lazy\" alt=\"deneb\"></td></tr></tbody></table></div><br><span class=\"wiki-lead-text\">\nDeneb is a legendary figure in the realm of Zenobia--known for being extremely\n beautiful, intelligent, and dedicated to her research.  She seems to have an\ninfatuation with pumpkins, and uses them in her experiments; more than once,\nher experiments have produced monsters which wreaked havoc on the surrounding\nareas.  For this reason, she is not overly popular in the land of Zenobia--in\nfact, she left for Valeria because of some trouble that she got in.<br><br>\nIn Valeria, she runs a shop which sells many unique items; in fact, she carries\nmagical orbs which can summon the powers of the goddesses.  Since she has no\npermanent location for her store, she drifts about from place to place in \nValeria in the search for more money to fund her experiments.  Denim came\nacross Deneb's shop by chance, and managed to persuade her to join her fellow\nZenobians in the Liberation Army.  As of the moment, that's where she still\nis.\n<br><br><hr><br><br>\n<a href=\"/characters/ganb\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"http://www.princeton.edu/~crg/ogre/report.html\" target=\"_blank\" rel=\"noopener noreferrer\">Back to main report \npage<br>\n</a><a href=\"/characters/rendal\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n\n</span>",
+  "excerpt": "Deneb Rhobe Zenobian Deneb is a legendary figure in the realm of Zenobia--known for being extremely beautiful, intelligent, and dedicated to her research. She seems to have an infatuation with pumpkins, and uses them in ",
+  "plainText": "Deneb Rhobe Zenobian Deneb is a legendary figure in the realm of Zenobia--known for being extremely beautiful, intelligent, and dedicated to her research. She seems to have an infatuation with pumpkins, and uses them in her experiments; more than once, her experiments have produced monsters which wreaked havoc on the surrounding areas. For this reason, she is not overly popular in the land of Zenobia--in fact, she left for Valeria because of some trouble that she got in. In Valeria, she runs a shop which sells many unique items; in fact, she carries magical orbs which can summon the powers of the goddesses. Since she has no permanent location for her store, she drifts about from place to place in Valeria in the search for more money to fund her experiments. Denim came across Deneb's shop by chance, and managed to persuade her to join her fellow Zenobians in the Liberation Army. As of the moment, that's where she still is. Previous Character Back to main report page Next Character"
+}

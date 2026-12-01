@@ -1,0 +1,23 @@
+{
+  "slug": "mildain",
+  "route": "/characters/mildain",
+  "title": "White Knight Mildain",
+  "displayName": "Mildain Walhorn",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Variable",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lnone.gif",
+  "spriteImg": "/assets/characters/mildain.gif",
+  "prevChar": {
+    "slug": "canopus",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "guildus",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td>\n<span class=\"wiki-display-text\">Mildain Walhorn</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/lnone.gif\" loading=\"lazy\" alt=\"lnone\">\n</td><td><img src=\"/assets/characters/mildain.gif\" loading=\"lazy\" alt=\"mildain\"></td></tr></tbody></table></div><br>\n<span class=\"wiki-lead-text\">\nMildain hails from the Dalmuhd Desert, and he is another of the knights sent \nby Tristan to retrieve Fenril's Holy Sword, the Brunhild, under the guise that\n he had been exiled and had become a mercenary.  Mildain was another brave \ndefender of Rime, who also was captured and imprisoned and placed in a \nconcentration camp with Warren and Guildus.  In all three paths, he and Warren\n escape and reunite with Denim and his Battalion.  A very shy and polite \ngentleman, Mildain doesn't have much to say to the ladies who pursue him \nbecause of his gentle manner and ruggedly handsome good looks--at most, he \nwill give them a bashful smile.  \n<br><br><hr><br><br>\n<a href=\"/characters/canopus\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/guildus\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Mildain Walhorn Zenobian Mildain hails from the Dalmuhd Desert, and he is another of the knights sent by Tristan to retrieve Fenril's Holy Sword, the Brunhild, under the guise that he had been exiled and had become a mer",
+  "plainText": "Mildain Walhorn Zenobian Mildain hails from the Dalmuhd Desert, and he is another of the knights sent by Tristan to retrieve Fenril's Holy Sword, the Brunhild, under the guise that he had been exiled and had become a mercenary. Mildain was another brave defender of Rime, who also was captured and imprisoned and placed in a concentration camp with Warren and Guildus. In all three paths, he and Warren escape and reunite with Denim and his Battalion. A very shy and polite gentleman, Mildain doesn't have much to say to the ladies who pursue him because of his gentle manner and ruggedly handsome good looks--at most, he will give them a bashful smile. Previous Character Back to main report page Next Character"
+}

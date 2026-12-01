@@ -1,0 +1,23 @@
+{
+  "slug": "ganb",
+  "route": "/characters/ganb",
+  "title": "Conceited Ganb",
+  "displayName": "Ganb Backstein",
+  "faction": "Gargastan",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwater.gif",
+  "spriteImg": "/assets/characters/ganb.gif",
+  "prevChar": {
+    "slug": "plancy",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "deneb",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Ganb Backstein<br>\n<font color=\"FFFF44\">Gargastan </font></span><br><br>\n<img src=\"/assets/characters/nwater.gif\" loading=\"lazy\" alt=\"nwater\"></td><td></td><td><img src=\"/assets/characters/ganb.gif\" loading=\"lazy\" alt=\"ganb\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nBeast Master Ganb was one of the more loyal followers of Cardinal\nBarbatos, the leader of the Gargastan Kingdom.  However, he has had\ntrouble working with others in the past because of the way he acts \nand smells; for the most part, the best and only friends that he has\nare the beasts that he takes care of.  <br><br>\nGanb tried to kill Denim on multiple occasions, especially after Denim's\ntroops killed his two favorite beasts, the Gryphons Belda and Obda.  His \nattempts were in vain however, as Denim and his forces defeated Ganb every\ntime.  Shortly after Cardinal Barbatos' death, Ganb joined a group of \nthieves and began to live the life of a bandit.<br><br>\nEventually Ganb crossed paths with Denim again, in the Nimuraba Forest.  Denim\nhad heard rumors that there were thieves raiding the nearby city of Grimby,\nand he was there to investigate.  Another battle ensued, and Ganb ended up \nlosing yet again--he surrendered to Denim on the condition that he spared\nhis friends Belda Jr. and Obda Jr.  The leader of the Liberation Army not only\nspared Ganb and his Gryphon friends, but also welcomed them into the Army's \ntroops.  Currently, Ganb is fighting alongside Denim and the Liberation Army\nto bring an end to the war in Valeria. \n<br><br><hr><br><br>\n<a href=\"/characters/plancy\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/deneb\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n</span>",
+  "excerpt": "Ganb Backstein Gargastan Beast Master Ganb was one of the more loyal followers of Cardinal Barbatos, the leader of the Gargastan Kingdom. However, he has had trouble working with others in the past because of the way he ",
+  "plainText": "Ganb Backstein Gargastan Beast Master Ganb was one of the more loyal followers of Cardinal Barbatos, the leader of the Gargastan Kingdom. However, he has had trouble working with others in the past because of the way he acts and smells; for the most part, the best and only friends that he has are the beasts that he takes care of. Ganb tried to kill Denim on multiple occasions, especially after Denim's troops killed his two favorite beasts, the Gryphons Belda and Obda. His attempts were in vain however, as Denim and his forces defeated Ganb every time. Shortly after Cardinal Barbatos' death, Ganb joined a group of thieves and began to live the life of a bandit. Eventually Ganb crossed paths with Denim again, in the Nimuraba Forest. Denim had heard rumors that there were thieves raiding the nearby city of Grimby, and he was there to investigate. Another battle ensued, and Ganb ended up losing yet again--he surrendered to Denim on the condition that he spared his friends Belda Jr. and Obda Jr. The leader of the Liberation Army not only spared Ganb and his Gryphon friends, but also welcomed them into the Army's troops. Currently, Ganb is fighting alongside Denim and the Liberation Army to bring an end to the war in Valeria. Previous Character Back to the main report page Next Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "festa",
+  "route": "/characters/festa",
+  "title": "Valkyrie Festa",
+  "displayName": "Festa",
+  "faction": "Walstanian",
+  "factionColor": "#e2e8f0",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/festa.gif",
+  "prevChar": {
+    "slug": "apsala",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "tamuzu",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Festa<br>\n<font color=\"sky blue\">Walstanian </font></span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td><img src=\"/assets/characters/festa.gif\" loading=\"lazy\" alt=\"festa\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nDue to her energy and wisdom, Festa was appointed by Duke Ronway to be\nthe commander of the Second Infantry Unit of the Walsta Liberation \nArmy.  Once the Walsta Liberation Army began to gain power over the\nGargastan Army, Festa was then reassigned to escort Leonard on some\ntop-secret missions.  <br><br>\nShe was very supportive of the neutrality treaty between the Walsta \nLiberation Army and the Roslolians--hence, she became very annoyed \nwith Denim after he killed Oz, one of the higher-ranking Dark Knights,\nat the battle of Fort Bodo.  Despite pleas from Leonard, Festa attacked\nDenim, calling him a traitor; in reality, she was very worried that \nthe Roslolians would invade and massacre Walsta as a result of Oz's \ndeath.  <br><br>\nDenim and his troops caught up with Festa and her comrades at Fort \nKadoriga, where the remaining Gargastan soldiers were putting up a \nfight.  Festa and her comrades had been turned to stone by a secret \nspell, and were sitting ducks in the conflict; fortunately, Denim \nmanaged to save the day, saving Festa's life in the process.  She \njoined Denim's troops afterward, and is currently fighting to \nbring an end to the war.\n<br><br><hr><br><br>\n<a href=\"/characters/apsala\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/tamuzu\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Festa Walstanian Due to her energy and wisdom, Festa was appointed by Duke Ronway to be the commander of the Second Infantry Unit of the Walsta Liberation Army. Once the Walsta Liberation Army began to gain power over th",
+  "plainText": "Festa Walstanian Due to her energy and wisdom, Festa was appointed by Duke Ronway to be the commander of the Second Infantry Unit of the Walsta Liberation Army. Once the Walsta Liberation Army began to gain power over the Gargastan Army, Festa was then reassigned to escort Leonard on some top-secret missions. She was very supportive of the neutrality treaty between the Walsta Liberation Army and the Roslolians--hence, she became very annoyed with Denim after he killed Oz, one of the higher-ranking Dark Knights, at the battle of Fort Bodo. Despite pleas from Leonard, Festa attacked Denim, calling him a traitor; in reality, she was very worried that the Roslolians would invade and massacre Walsta as a result of Oz's death. Denim and his troops caught up with Festa and her comrades at Fort Kadoriga, where the remaining Gargastan soldiers were putting up a fight. Festa and her comrades had been turned to stone by a secret spell, and were sitting ducks in the conflict; fortunately, Denim managed to save the day, saving Festa's life in the process. She joined Denim's troops afterward, and is currently fighting to bring an end to the war. Previous Character Back to the main report page Next Character"
+}

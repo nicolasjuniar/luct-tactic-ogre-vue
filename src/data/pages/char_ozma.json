@@ -1,0 +1,23 @@
+{
+  "slug": "ozma",
+  "route": "/characters/ozma",
+  "title": "Dark Knight Ozma",
+  "displayName": "Ozma Mow Gracious",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/ozma.gif",
+  "prevChar": {
+    "slug": "oz",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "volac",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Ozma Mow Gracious</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td>\n<img src=\"/assets/characters/ozma.gif\" loading=\"lazy\" alt=\"ozma\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nLike Oz, she is a member of the politicially significant family in Lodis, the\nGracious family.  She attended the finest magic school in Lodis, graduating at\nthe top of her class and particularly specializing in magic that debilitates\nand immobilizes enemies.  She and Oz were given the mission of eliminating the\nValeria Liberation Front, which the two do very efficiently.  She has even \nsaved the lives of Lans Tartare and Balzepho Rams.  A very loyal Commander to\nLodis.\n<br>\n<br>\n<hr>\n<br>\n<br>\n<a href=\"/characters/oz\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/volac\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n\n\n</span>",
+  "excerpt": "Ozma Mow Gracious Lodis Like Oz, she is a member of the politicially significant family in Lodis, the Gracious family. She attended the finest magic school in Lodis, graduating at the top of her class and particularly sp",
+  "plainText": "Ozma Mow Gracious Lodis Like Oz, she is a member of the politicially significant family in Lodis, the Gracious family. She attended the finest magic school in Lodis, graduating at the top of her class and particularly specializing in magic that debilitates and immobilizes enemies. She and Oz were given the mission of eliminating the Valeria Liberation Front, which the two do very efficiently. She has even saved the lives of Lans Tartare and Balzepho Rams. A very loyal Commander to Lodis. Previous Character Back to the main report page Next Character"
+}

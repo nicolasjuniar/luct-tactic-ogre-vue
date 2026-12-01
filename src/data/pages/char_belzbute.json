@@ -1,0 +1,23 @@
+{
+  "slug": "belzbute",
+  "route": "/characters/belzbute",
+  "title": "Demon Belzbute",
+  "displayName": "Belzbute",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Earth",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cearth.gif",
+  "spriteImg": "/assets/characters/belzbute.gif",
+  "prevChar": {
+    "slug": "vepar",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "mordiart",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Belzbute<br>\n<font color=\"AAAAAA\">Indistinct</font></span><br><br>\n<img src=\"/assets/characters/cearth.gif\" loading=\"lazy\" alt=\"cearth\"></td><td></td><td><img src=\"/assets/characters/belzbute.gif\" loading=\"lazy\" alt=\"belzbute\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nBelzbute may look like a normal human at first glance, but she is \nactually a demon in human form who serves the Dark God, Asmodeus.  \nIt is almost certain that she was summoned from the Dark World by a\npower-craving magician; she resides in Hell Gate, having sacrificed \nmany human souls to her lord.  Denim and his troops confront her on \nfloor B50 of Hell Gate, and put an end to her and her evil ways...\n<br><br><hr><br><br>\n<a href=\"/characters/vepar\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/mordiart\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n\n</span>",
+  "excerpt": "Belzbute Indistinct Belzbute may look like a normal human at first glance, but she is actually a demon in human form who serves the Dark God, Asmodeus. It is almost certain that she was summoned from the Dark World by a ",
+  "plainText": "Belzbute Indistinct Belzbute may look like a normal human at first glance, but she is actually a demon in human form who serves the Dark God, Asmodeus. It is almost certain that she was summoned from the Dark World by a power-craving magician; she resides in Hell Gate, having sacrificed many human souls to her lord. Denim and his troops confront her on floor B50 of Hell Gate, and put an end to her and her evil ways... Previous Character Back to the main report page Next Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "hauser",
+  "route": "/characters/hauser",
+  "title": "General Hauser",
+  "displayName": "Hauser",
+  "faction": "Indistinct",
+  "factionColor": "#94a3b8",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/hauser.gif",
+  "prevChar": {
+    "slug": "phoebe",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "ortega",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Hauser</span><br>\n<span style=\"color: #94a3b8\" class=\"wiki-display-text\">Indistinct</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td>\n<img src=\"/assets/characters/hauser.gif\" loading=\"lazy\" alt=\"hauser\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nHauser is from a region called the City-State, and he is the general of\nthe army of the capital, Muse.  He has excellent skills as a leader and as \na fighter, but he is known even more for his hard work and loyalty.  In his\nland he is thought of as being the consummate soldier.  <br><br>\nWhen the northern Highland region began to invade the City-State he became\none of the most important leaders of the resistance movement, especially\nsince Anabelle, the mayor of Muse, was assassinated during an invasion\nof the aforementioned town.  Along with Jess the Vice-Mayor, Hauser \nlead the troops of Muse.  Some time into the war between the City-State \nand the Highland Kingdom, Hauser unites with the bearer of the Bright \nShield Rune and works to bring the Dunan Unification War to an end.  \n<br><br><hr><br><br>\n<a href=\"/characters/phoebe\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/ortega\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Hauser Indistinct Hauser is from a region called the City-State, and he is the general of the army of the capital, Muse. He has excellent skills as a leader and as a fighter, but he is known even more for his hard work a",
+  "plainText": "Hauser Indistinct Hauser is from a region called the City-State, and he is the general of the army of the capital, Muse. He has excellent skills as a leader and as a fighter, but he is known even more for his hard work and loyalty. In his land he is thought of as being the consummate soldier. When the northern Highland region began to invade the City-State he became one of the most important leaders of the resistance movement, especially since Anabelle, the mayor of Muse, was assassinated during an invasion of the aforementioned town. Along with Jess the Vice-Mayor, Hauser lead the troops of Muse. Some time into the war between the City-State and the Highland Kingdom, Hauser unites with the bearer of the Bright Shield Rune and works to bring the Dunan Unification War to an end. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

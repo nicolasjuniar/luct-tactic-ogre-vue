@@ -1,0 +1,23 @@
+{
+  "slug": "beilev",
+  "route": "/characters/beilev",
+  "title": "Father Beilev",
+  "displayName": "Beilev",
+  "faction": "Walstanian",
+  "factionColor": "#38bdf8",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/beilev.gif",
+  "prevChar": {
+    "slug": "payton",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "apsala",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Beilev</span><br>\n<span style=\"color: #38bdf8\" class=\"wiki-display-text\">Walstanian</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td>\n<img src=\"/assets/characters/beilev.gif\" loading=\"lazy\" alt=\"beilev\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nAnother one of the high-ranking magicians in the Walsta Liberation Army, \nBeilev found himself on Duke Ronway's advisory board soon after Ronway \nreclaimed his role as leader of Walsta.  Beilev is known for his sense of \nhumor, and his ability to stay optimistic in even the worst situations.  After\nRonway was overthrown in Chapter 2 of the Law game, Beilev joins Apsala, \nPayton, and Vice during the diversion in Swanzi Forest.  He manages to escape \nfrom the battlefront before the remaining Walstanians are taken captive by \nZaebos.  After Denim liberates Amorika from Zaebos, Beilev returns and joins\nDenim's troops along with Mildain, Guildus, Vice, Payton, and Apsala.\n<br><br><hr><br><br>\n<a href=\"/characters/payton\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/apsala\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n</span>",
+  "excerpt": "Beilev Walstanian Another one of the high-ranking magicians in the Walsta Liberation Army, Beilev found himself on Duke Ronway's advisory board soon after Ronway reclaimed his role as leader of Walsta. Beilev is known fo",
+  "plainText": "Beilev Walstanian Another one of the high-ranking magicians in the Walsta Liberation Army, Beilev found himself on Duke Ronway's advisory board soon after Ronway reclaimed his role as leader of Walsta. Beilev is known for his sense of humor, and his ability to stay optimistic in even the worst situations. After Ronway was overthrown in Chapter 2 of the Law game, Beilev joins Apsala, Payton, and Vice during the diversion in Swanzi Forest. He manages to escape from the battlefront before the remaining Walstanians are taken captive by Zaebos. After Denim liberates Amorika from Zaebos, Beilev returns and joins Denim's troops along with Mildain, Guildus, Vice, Payton, and Apsala. Previous Character Back to the main report page Next Character"
+}

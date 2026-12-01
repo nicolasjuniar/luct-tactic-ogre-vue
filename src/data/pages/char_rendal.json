@@ -1,0 +1,20 @@
+{
+  "slug": "rendal",
+  "route": "/characters/rendal",
+  "title": "Gunner Rendal",
+  "displayName": "Rendal",
+  "faction": "Gargastan",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwind.gif",
+  "spriteImg": "/assets/characters/rendal.gif",
+  "prevChar": {
+    "slug": "deneb",
+    "label": "Previous Character"
+  },
+  "nextChar": null,
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Rendal<br>\n<font color=\"FFFF44\">Gargastan </font></span><br><br>\n<img src=\"/assets/characters/nwind.gif\" loading=\"lazy\" alt=\"nwind\"></td><td></td><td><img src=\"/assets/characters/rendal.gif\" loading=\"lazy\" alt=\"rendal\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nRendal is one of the few characters in Valeria that knows the workings and\ntrue potential of the \"gun.\"  He was trained in the southern continent of\nBarabauda, and he can use a gun as an ultimate long-distance attack weapon.\nHe lives in Grimby City, a small city that the Dark Knights were using as a\nbase to store the guns and other treasure that they found from excavations \nin sunken ships off of the coast of Valeria.<br><br>\nDue to the activities of some thieves operating in the nearby northern forest\nof Nimuraba, one of the strongest guns found by the Dark Knights ended up \nmissing.  The Roslolians were quick to blame Rendal and his fellow citizens\nfor the missing gun, and the Dark Knight Martym was sent along with some \nRoslolian troops to get the gun back at any cost.  He found Rendal and was\nabout to kill him when Denim and his forces arrived in Grimby City.  The \nLiberation fought off the Roslolians and rescued Rendal.<br><br>\nAfter Rendal told Denim the story about what happened, he asked to join the\nLiberation Army so that he would be safe from the Dark Knights if they should\nreturn to Grimby.  Denim welcomed him into the troops, and Rendal is currently\nusing his unique abilities to help bring an end to the war.\n<br><br><hr><br><br>\n<a href=\"/characters/deneb\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a>\n<br><br><hr><br><br>\n     </span>",
+  "excerpt": "Rendal Gargastan Rendal is one of the few characters in Valeria that knows the workings and true potential of the \"gun.\" He was trained in the southern continent of Barabauda, and he can use a gun as an ultimate long-dis",
+  "plainText": "Rendal Gargastan Rendal is one of the few characters in Valeria that knows the workings and true potential of the \"gun.\" He was trained in the southern continent of Barabauda, and he can use a gun as an ultimate long-distance attack weapon. He lives in Grimby City, a small city that the Dark Knights were using as a base to store the guns and other treasure that they found from excavations in sunken ships off of the coast of Valeria. Due to the activities of some thieves operating in the nearby northern forest of Nimuraba, one of the strongest guns found by the Dark Knights ended up missing. The Roslolians were quick to blame Rendal and his fellow citizens for the missing gun, and the Dark Knight Martym was sent along with some Roslolian troops to get the gun back at any cost. He found Rendal and was about to kill him when Denim and his forces arrived in Grimby City. The Liberation fought off the Roslolians and rescued Rendal. After Rendal told Denim the story about what happened, he asked to join the Liberation Army so that he would be safe from the Dark Knights if they should return to Grimby. Denim welcomed him into the troops, and Rendal is currently using his unique abilities to help bring an end to the war. Previous Character Back to the main report page"
+}

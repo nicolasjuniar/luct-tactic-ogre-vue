@@ -1,0 +1,23 @@
+{
+  "slug": "sean",
+  "route": "/characters/sean",
+  "title": "Sean",
+  "displayName": "Sean",
+  "faction": "Indistinct",
+  "factionColor": "#94a3b8",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/sean.gif",
+  "prevChar": {
+    "slug": "dion",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "reis",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Sean</span><br>\n<span style=\"color: #94a3b8\" class=\"wiki-display-text\">Indistinct</span><br><br>\n<img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td>\n<img src=\"/assets/characters/sean.gif\" loading=\"lazy\" alt=\"sean\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nSean is a grandson of the mighty Orakian hero Rhys. Sean's father is Ayn, who \nis Rhys' son and therefore of Orakian blood, and his mother is Thea, the \ndaughter of a well known Layan warrior named Lyle.  Lyle has the power to \nchange into a dragon, and as a matter of fact it was he that captured Rhys' \nlove Maia and triggered Rhys to go on a journey in the first place.<br><br>\n\nWhen he was an adventurer, Sean's father Ayn had to rescue Lyle's daughter\nThea because she had been captured by some rogues.  Sean fell in love with \nThea, and they were married and moved to the nearby satellite of Azura to\nstart over, once they had liberated it from an ancient cyborg named Siren.\n<br><br>\nSiren vowed revenge upon his defeat, and eventually got it as he managed to \ndestroy Azura sometime down the road.  Ayn and Thea couldn't bear to leave\nAzura and died with it, but they told Sean to escape and return to Landen,\nhis grandfather's homeland. Sean is currently recruiting allies and trying\nto uncover and defeat the dark force that is threatening to destroy Alisa III,\nhis home.\n<br><br><br><hr><br><br>\n<a href=\"/characters/dion\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/reis\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Sean Indistinct Sean is a grandson of the mighty Orakian hero Rhys. Sean's father is Ayn, who is Rhys' son and therefore of Orakian blood, and his mother is Thea, the daughter of a well known Layan warrior named Lyle. Ly",
+  "plainText": "Sean Indistinct Sean is a grandson of the mighty Orakian hero Rhys. Sean's father is Ayn, who is Rhys' son and therefore of Orakian blood, and his mother is Thea, the daughter of a well known Layan warrior named Lyle. Lyle has the power to change into a dragon, and as a matter of fact it was he that captured Rhys' love Maia and triggered Rhys to go on a journey in the first place. When he was an adventurer, Sean's father Ayn had to rescue Lyle's daughter Thea because she had been captured by some rogues. Sean fell in love with Thea, and they were married and moved to the nearby satellite of Azura to start over, once they had liberated it from an ancient cyborg named Siren. Siren vowed revenge upon his defeat, and eventually got it as he managed to destroy Azura sometime down the road. Ayn and Thea couldn't bear to leave Azura and died with it, but they told Sean to escape and return to Landen, his grandfather's homeland. Sean is currently recruiting allies and trying to uncover and defeat the dark force that is threatening to destroy Alisa III, his home. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

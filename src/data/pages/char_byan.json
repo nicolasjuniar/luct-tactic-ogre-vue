@@ -1,0 +1,23 @@
+{
+  "slug": "byan",
+  "route": "/characters/byan",
+  "title": "Magician Byan",
+  "displayName": "Byan Rozen Ohwn",
+  "faction": "Bacrum",
+  "factionColor": "#fb7185",
+  "element": "Earth",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nearth.gif",
+  "spriteImg": "/assets/characters/byan.gif",
+  "prevChar": {
+    "slug": "forcas",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "sisteena",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Byan Rozen Ohwn</span><br>\n<span style=\"color: #fb7185\" class=\"wiki-display-text\">Bacrum</span><br><br>\n<img src=\"/assets/characters/nearth.gif\" loading=\"lazy\" alt=\"nearth\"></td><td></td><td>\n<img src=\"/assets/characters/byan.gif\" loading=\"lazy\" alt=\"byan\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nLike Forcas, Byan is an extremely intelligent individual, and he was head of\nBacrum's top magic school.  However, he also had some conflicts with the\npolicies of Branta, and left to join the Valeria Liberation Front.  While on \na mission with Forcas, he is captured by pirates and held at Fort Kadoriga.\nAfter Denim rescues Forcas, Forcas takes Denim to Fort Kadoriga, where Byan is\nbeing held.  The battle to save Byan is extremely rough, since Byan is\nsurrounded by enemies and not able to take much physical punishment.  But \neventually Byan is saved, and he alerts the others to the fact that Sisteena, \ntheir other comrade, is being held hostage at Fort Damsa.  Forcas, Byan, and\nDenim's battalion go to Damsa and save Sisteena (if Denim so chooses), and\nas time passes, Byan too realizes that the Valeria Liberation Front is not for\nhim.  He eventually leaves as well.  \n<br><br><hr><br><br>\n<a href=\"/characters/forcas\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/sisteena\" data-wiki-link=\"true\">Next Character</a><br>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Byan Rozen Ohwn Bacrum Like Forcas, Byan is an extremely intelligent individual, and he was head of Bacrum's top magic school. However, he also had some conflicts with the policies of Branta, and left to join the Valeria",
+  "plainText": "Byan Rozen Ohwn Bacrum Like Forcas, Byan is an extremely intelligent individual, and he was head of Bacrum's top magic school. However, he also had some conflicts with the policies of Branta, and left to join the Valeria Liberation Front. While on a mission with Forcas, he is captured by pirates and held at Fort Kadoriga. After Denim rescues Forcas, Forcas takes Denim to Fort Kadoriga, where Byan is being held. The battle to save Byan is extremely rough, since Byan is surrounded by enemies and not able to take much physical punishment. But eventually Byan is saved, and he alerts the others to the fact that Sisteena, their other comrade, is being held hostage at Fort Damsa. Forcas, Byan, and Denim's battalion go to Damsa and save Sisteena (if Denim so chooses), and as time passes, Byan too realizes that the Valeria Liberation Front is not for him. He eventually leaves as well. Previous Character Back to the main report page Next Character"
+}

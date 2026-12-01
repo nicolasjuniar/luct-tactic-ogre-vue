@@ -1,0 +1,23 @@
+{
+  "slug": "andoras",
+  "route": "/characters/andoras",
+  "title": "Dark Knight Andoras",
+  "displayName": "Andoras Gafrun",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Wind",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwind.gif",
+  "spriteImg": "/assets/characters/andoras.gif",
+  "prevChar": {
+    "slug": "martym",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "oz",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Andoras Gafrun</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/nwind.gif\" loading=\"lazy\" alt=\"nwind\"></td><td></td><td>\n<img src=\"/assets/characters/andoras.gif\" loading=\"lazy\" alt=\"andoras\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nAndoras is a member of the Nirdum Royal Family, which was completely wiped out\nby Lodis during an invasion.  It is not known exactly why Andoras is on the \nside of the people who killed his family, but he claims that he is doing it\nfor the sake of his countrymen that are still alive, who he sees as \"hostages.\"\nHe goes along with Barbas's plan to get back at Lodis in some way.  He prefers\nto use claws rather than swords in battle, and he is well known for his genius\nin military planning. \n<br><br><hr><br><br>\n<a href=\"/characters/martym\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/oz\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Andoras Gafrun Lodis Andoras is a member of the Nirdum Royal Family, which was completely wiped out by Lodis during an invasion. It is not known exactly why Andoras is on the side of the people who killed his family, but",
+  "plainText": "Andoras Gafrun Lodis Andoras is a member of the Nirdum Royal Family, which was completely wiped out by Lodis during an invasion. It is not known exactly why Andoras is on the side of the people who killed his family, but he claims that he is doing it for the sake of his countrymen that are still alive, who he sees as \"hostages.\" He goes along with Barbas's plan to get back at Lodis in some way. He prefers to use claws rather than swords in battle, and he is well known for his genius in military planning. Previous Character Back to the main report page Next Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "felicia",
+  "route": "/characters/felicia",
+  "title": "Felicia",
+  "displayName": "Felicia",
+  "faction": "Walstanian",
+  "factionColor": "#38bdf8",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/felicia.gif",
+  "prevChar": {
+    "slug": "sara",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "aloser",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Felicia</span><br>\n<span style=\"color: #38bdf8\" class=\"wiki-display-text\">Walstanian</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td>\n<img src=\"/assets/characters/felicia.gif\" loading=\"lazy\" alt=\"felicia\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nFelicia is actually a long-time friend of Presance, the Walstanian Priest\nresponsible for overseeing Walsta's orphanages.  She assists him in his \nday-to-day tasks, and she has grown to love the children that she takes\ncare of.  <br><br>\nFor the most part, Denim will probably not meet Felicia, as she will take \ncare of the children while Presance is away fighting in the Liberation Army.\nIf Presance dies in the first battle at Krizar however, then she will appear\nalongside Sara and Voltel to assist Denim in his endeavors.\n<br><br><hr><br><br>\n<a href=\"/characters/sara\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/aloser\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Felicia Walstanian Felicia is actually a long-time friend of Presance, the Walstanian Priest responsible for overseeing Walsta's orphanages. She assists him in his day-to-day tasks, and she has grown to love the children",
+  "plainText": "Felicia Walstanian Felicia is actually a long-time friend of Presance, the Walstanian Priest responsible for overseeing Walsta's orphanages. She assists him in his day-to-day tasks, and she has grown to love the children that she takes care of. For the most part, Denim will probably not meet Felicia, as she will take care of the children while Presance is away fighting in the Liberation Army. If Presance dies in the first battle at Krizar however, then she will appear alongside Sara and Voltel to assist Denim in his endeavors. Previous Character Back to the main report page Next Character"
+}

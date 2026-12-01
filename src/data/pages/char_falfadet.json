@@ -1,0 +1,23 @@
+{
+  "slug": "falfadet",
+  "route": "/characters/falfadet",
+  "title": "Poisoner Falfadet",
+  "displayName": "Falfadet Geb Resmoaria",
+  "faction": "Bacrum",
+  "factionColor": "#e2e8f0",
+  "element": "Earth",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cearth.gif",
+  "spriteImg": "/assets/characters/vepar.gif",
+  "prevChar": {
+    "slug": "radlum",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "vepar",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td><span class=\"wiki-display-text\">Falfadet Geb Resmoaria<br>\n<font color=\"FF4444\">Bacrum</font><br>\n<img src=\"/assets/characters/cearth.gif\" loading=\"lazy\" alt=\"cearth\"></span></td><td><img src=\"/assets/characters/vepar.gif\" loading=\"lazy\" alt=\"vepar\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nFalfadet used to be a doctor in Bacrum-Valeria, but then developed an\ninterest in various kinds of poison; she changed from a doctor to a\n\"venefik\" or poison expert, and worked on her magic skills.  She was\nhired by Bishop Branta to lead a search party through Hell Gate in an\nattempt to find the legendary Dragon Magic.<br><br>\nDenim and his troops confronted Falfadet on the first floor of Hell \nGate, and defeated her unit with ease.  Falfadet lost her life during\nthe battle.   \n<br><br><hr><br><br>\n<a href=\"/characters/radlum\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/vepar\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Falfadet Geb Resmoaria Bacrum Falfadet used to be a doctor in Bacrum-Valeria, but then developed an interest in various kinds of poison; she changed from a doctor to a \"venefik\" or poison expert, and worked on her magic ",
+  "plainText": "Falfadet Geb Resmoaria Bacrum Falfadet used to be a doctor in Bacrum-Valeria, but then developed an interest in various kinds of poison; she changed from a doctor to a \"venefik\" or poison expert, and worked on her magic skills. She was hired by Bishop Branta to lead a search party through Hell Gate in an attempt to find the legendary Dragon Magic. Denim and his troops confronted Falfadet on the first floor of Hell Gate, and defeated her unit with ease. Falfadet lost her life during the battle. Previous Character Back to the main report page Next Character"
+}

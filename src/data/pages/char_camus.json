@@ -1,0 +1,23 @@
+{
+  "slug": "camus",
+  "route": "/characters/camus",
+  "title": "Knight Camus",
+  "displayName": "Camus",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/camus.gif",
+  "prevChar": {
+    "slug": "vincent",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "miklotov",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Camus<br><font color=\"AAAAAA\">Indistinct\n</font></span><br><br><img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td>\n<img src=\"/assets/characters/camus.gif\" loading=\"lazy\" alt=\"camus\"> </td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">Camus is a Knight that lives in the City-State of Jowston,\nand he is the former Captain of the Matilda Red Knight Battalion.  He\ngave his Knight's Oath to Lord Gorudo, the ruler of the State of \nMatilda, and served him loyally for some time.  <br><br>\nHowever, it became fairly obvious that Gorudo's priorities were not\nthe same as those of Camus and his fellow Knights after the nearby\nHighland Kingdom began to invade the City-State.  Shortly after the \ninvasion began the capital of the City-State, Muse, fell to the \nHighland soldiers because Gorudo refused to allow his Knights to get\ninvolved in the fighting.  Even after the remaining States of South\nWindow, Two River, and Tinto united to take on the Highland Army, all\nGorudo could do was surrender to the Highlanders.<br><br>\nCamus did not remain at Gorudo's side for that long, however.  His \nfriend Miklotov had left in order to investigate a rumour that the \ncitizens of Muse were being sacrificed to a monster.  After Miklotov\nreturned and shortly thereafter resigned from his position as Captain\nof the Matilda Blue Knight Battalion, Gorudo ordered Camus to arrest\nhim.  However, Camus also resigned from his position as Captain, and\ngathered about half of the forces of the Matilda Knights to join the\nCity-State in their war against the Highlanders.  He is currently \nfighting to end the war between Jowston and the Highland Kingdom. \n<br><br><hr><br><br>\n<a href=\"/characters/vincent\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/miklotov\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "CamusIndistinct Camus is a Knight that lives in the City-State of Jowston, and he is the former Captain of the Matilda Red Knight Battalion. He gave his Knight's Oath to Lord Gorudo, the ruler of the State of Matilda, an",
+  "plainText": "CamusIndistinct Camus is a Knight that lives in the City-State of Jowston, and he is the former Captain of the Matilda Red Knight Battalion. He gave his Knight's Oath to Lord Gorudo, the ruler of the State of Matilda, and served him loyally for some time. However, it became fairly obvious that Gorudo's priorities were not the same as those of Camus and his fellow Knights after the nearby Highland Kingdom began to invade the City-State. Shortly after the invasion began the capital of the City-State, Muse, fell to the Highland soldiers because Gorudo refused to allow his Knights to get involved in the fighting. Even after the remaining States of South Window, Two River, and Tinto united to take on the Highland Army, all Gorudo could do was surrender to the Highlanders. Camus did not remain at Gorudo's side for that long, however. His friend Miklotov had left in order to investigate a rumour that the citizens of Muse were being sacrificed to a monster. After Miklotov returned and shortly thereafter resigned from his position as Captain of the Matilda Blue Knight Battalion, Gorudo ordered Camus to arrest him. However, Camus also resigned from his position as Captain, and gathered about half of the forces of the Matilda Knights to join the City-State in their war against the Highlanders. He is currently fighting to end the war between Jowston and the Highland Kingdom. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

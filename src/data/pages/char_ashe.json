@@ -1,0 +1,23 @@
+{
+  "slug": "ashe",
+  "route": "/characters/ashe",
+  "title": "Knight Ashe",
+  "displayName": "Ashe",
+  "faction": "Zenobian",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/ashe.gif",
+  "prevChar": {
+    "slug": "hikash",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "previa",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Ashe<br>\n<font color=\"AAFFAA\">Zenobian</font></span><br><br>\n<img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td><img src=\"/assets/characters/ashe.gif\" loading=\"lazy\" alt=\"ashe\"></td></tr>\n</tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nBefore the reign of the Zeteginean Empire in the land of Zenobia, Ashe\nwas the lead Knight responsible for protecting the Zenobian Royal\nFamily.  However, shortly after Empress Endora's army conquered Zenobia,\nAshe apparently turned on the royal family, slaughtering the entire \nfamily except for the youngest son Tristan, who had been taken away \nfrom the Kingdom of Zenobia by a nurse named Banya.<br><br>\nAbsolutely irate by this inhuman act, General Debonair, who happened\nto be one of the Empress' protectors, imprisoned Ashe in the prison of\nBy' Roit, which is located in the northeastern mountains of the Kingdom\nof Zenobia.  Ten years passed before the rebellion movement began; by\nthat time, Ashe had simply been left to die at By 'Roit.  However, the\nrebels liberated By 'Roit and allowed Ashe to join them in their fight\nto drive away the Zeteginean Empire.<br><br>\nIt was later revealed that Ashe was not responsible for slaughtering \nthe Zenobian royal family--it had actually been the corrupted Prince\nGares (of the Highlands) who had committed the crime, using black \nmagic to disguise himself as Ashe.  Since joining the rebellion \nmovement Ashe has let the past go, and he has dedicated the remaining\nyears of his life to avenging the Zenobian royal family's death and\nrestoring peace and freedom to the Kingdom of Zenobia.   \n<br><br><hr><br><br>\n<a href=\"/characters/hikash\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/previa\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Ashe Zenobian Before the reign of the Zeteginean Empire in the land of Zenobia, Ashe was the lead Knight responsible for protecting the Zenobian Royal Family. However, shortly after Empress Endora's army conquered Zenobi",
+  "plainText": "Ashe Zenobian Before the reign of the Zeteginean Empire in the land of Zenobia, Ashe was the lead Knight responsible for protecting the Zenobian Royal Family. However, shortly after Empress Endora's army conquered Zenobia, Ashe apparently turned on the royal family, slaughtering the entire family except for the youngest son Tristan, who had been taken away from the Kingdom of Zenobia by a nurse named Banya. Absolutely irate by this inhuman act, General Debonair, who happened to be one of the Empress' protectors, imprisoned Ashe in the prison of By' Roit, which is located in the northeastern mountains of the Kingdom of Zenobia. Ten years passed before the rebellion movement began; by that time, Ashe had simply been left to die at By 'Roit. However, the rebels liberated By 'Roit and allowed Ashe to join them in their fight to drive away the Zeteginean Empire. It was later revealed that Ashe was not responsible for slaughtering the Zenobian royal family--it had actually been the corrupted Prince Gares (of the Highlands) who had committed the crime, using black magic to disguise himself as Ashe. Since joining the rebellion movement Ashe has let the past go, and he has dedicated the remaining years of his life to avenging the Zenobian royal family's death and restoring peace and freedom to the Kingdom of Zenobia. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

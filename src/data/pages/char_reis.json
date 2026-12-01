@@ -1,0 +1,23 @@
+{
+  "slug": "reis",
+  "route": "/characters/reis",
+  "title": "Dragoner Reis",
+  "displayName": "Reis Dular",
+  "faction": "Ivalian",
+  "factionColor": "#55aa55",
+  "element": "Fire",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nfire.gif",
+  "spriteImg": "/assets/characters/reis.gif",
+  "prevChar": {
+    "slug": "sean",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "edgar",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Reis Dular</span><br>\n<span style=\"color: #55aa55\" class=\"wiki-display-text\">Ivalian</span><br><br>\n<img src=\"/assets/characters/nfire.gif\" loading=\"lazy\" alt=\"nfire\"></td><td></td><td>\n<img src=\"/assets/characters/reis.gif\" loading=\"lazy\" alt=\"reis\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nReis is the true love of Beowulf, who was one of the most respected Knights \nof the Church of Glabados.  There was a priest named Buremonda who also loved\nReis, and became very jealous when she declared her love for Beowulf; as a \nresult, he put a curse on Reis that turned her into a Dragon.  Buremonda also\nworked to get Beowulf excommunicated from the Church of Glabados--it was easy\nto do after Beowulf found out about Buremonda's actions and went after him.\n<br><br>\nExiled from the church, Beowulf became a monster hunter and traveled all over\nIvalice to find his long lost love, Reis.  Reis wasn't just any dragon, \nthough--due to the purity of her soul, she became the legendary Holy Dragon.\nBeowulf searched high and low for the Holy Dragon, and arrived just in time\nto help Reis fend off an angry demon.  <br><br>\nAfter a bit more journeying, Beowulf got a hold of the Cancer Stone, which\nis one of the Twelve Zodiac Stones of Ivalian mythology.  He used the powers\nof the stone on Reis at Nelveska Temple to lift her curse and restore her\nhuman form.  Although Reis is now a human again, she retained some of the \npower that she had as the Holy Dragon; along with Beowulf, Reis is currently \naiding Ramza Beoulve in his quest to save his sister.   \n<br><br><hr><br><br>\n<a href=\"/characters/sean\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/edgar\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Reis Dular Ivalian Reis is the true love of Beowulf, who was one of the most respected Knights of the Church of Glabados. There was a priest named Buremonda who also loved Reis, and became very jealous when she declared ",
+  "plainText": "Reis Dular Ivalian Reis is the true love of Beowulf, who was one of the most respected Knights of the Church of Glabados. There was a priest named Buremonda who also loved Reis, and became very jealous when she declared her love for Beowulf; as a result, he put a curse on Reis that turned her into a Dragon. Buremonda also worked to get Beowulf excommunicated from the Church of Glabados--it was easy to do after Beowulf found out about Buremonda's actions and went after him. Exiled from the church, Beowulf became a monster hunter and traveled all over Ivalice to find his long lost love, Reis. Reis wasn't just any dragon, though--due to the purity of her soul, she became the legendary Holy Dragon. Beowulf searched high and low for the Holy Dragon, and arrived just in time to help Reis fend off an angry demon. After a bit more journeying, Beowulf got a hold of the Cancer Stone, which is one of the Twelve Zodiac Stones of Ivalian mythology. He used the powers of the stone on Reis at Nelveska Temple to lift her curse and restore her human form. Although Reis is now a human again, she retained some of the power that she had as the Holy Dragon; along with Beowulf, Reis is currently aiding Ramza Beoulve in his quest to save his sister. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "balzepho",
+  "route": "/characters/balzepho",
+  "title": "Dark Knight Balzepho",
+  "displayName": "Balzepho Van Rams",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/balzepho.gif",
+  "prevChar": {
+    "slug": "tartare",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "barbas",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Balzepho Van Rams</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td><img src=\"/assets/characters/balzepho.gif\" loading=\"lazy\" alt=\"balzepho\">\n</td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nBehind Lans Tartare, Balzepho is second in command of the Roslolian \nDark Knights in Valeria.  He is the eldest son of Volgras Van Rams, one of \nLodis's top generals--it was this, along with Balzepho's strong connections \nthat allowed the Roslolians to be freed from the control of the Lodis Senior \nCommittee.  However, the truth is that he is actually responsible for the death\nof his parents, which his younger brother Haborym was blamed, blinded, and\nexiled for.  Throughout the game, Balzepho shows his ability to lead the Dark\nKnights while Lans Tartare is away on diplomacy missions. \n<br><br><hr><br><br>\n<a href=\"/characters/tartare\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/barbas\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Balzepho Van Rams Lodis Behind Lans Tartare, Balzepho is second in command of the Roslolian Dark Knights in Valeria. He is the eldest son of Volgras Van Rams, one of Lodis's top generals--it was this, along with Balzepho",
+  "plainText": "Balzepho Van Rams Lodis Behind Lans Tartare, Balzepho is second in command of the Roslolian Dark Knights in Valeria. He is the eldest son of Volgras Van Rams, one of Lodis's top generals--it was this, along with Balzepho's strong connections that allowed the Roslolians to be freed from the control of the Lodis Senior Committee. However, the truth is that he is actually responsible for the death of his parents, which his younger brother Haborym was blamed, blinded, and exiled for. Throughout the game, Balzepho shows his ability to lead the Dark Knights while Lans Tartare is away on diplomacy missions. Previous Character Back to the main report page Next Character"
+}

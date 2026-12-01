@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Academy",
+    "primaryRoute": "/academy",
+    "links": [
+      {
+        "label": "Academy",
+        "route": "/academy"
+      }
+    ],
+    "sprite": "/assets/characters/zapan.gif",
+    "description": "Zapan: So you're training to become a warrior, huh? Well, here is where you'll be able to learn about many of the different classes that you can become or work with!",
+    "updated": "May 15, 2003"
+  },
+  {
+    "title": "Inquisition",
+    "primaryRoute": "/inquisition",
+    "links": [
+      {
+        "label": "Inquisition",
+        "route": "/inquisition"
+      }
+    ],
+    "sprite": "/assets/characters/ishtar.gif",
+    "description": "Ishtar: At the very beginning of the game, you have to answer a series of questions asked by the four elemental goddesses. If you've ever wondered about the significance of your responses, this section analyzes it in detail!",
+    "updated": "January 1, 2005"
+  },
+  {
+    "title": "Walkthrough",
+    "primaryRoute": "/valeria",
+    "links": [
+      {
+        "label": "Walkthrough",
+        "route": "/valeria"
+      }
+    ],
+    "sprite": "/assets/characters/denim.gif",
+    "description": "Denim: This section of the guide is dedicated to walking you through all three routes of the game. The walkthrough is split into chapters (including sub-guides for Hell Gate and Eden), and contains information on the locations of buried treasure!",
+    "updated": "January 1, 2007"
+  },
+  {
+    "title": "Warren Report",
+    "primaryRoute": "/report",
+    "links": [
+      {
+        "label": "Warren Report",
+        "route": "/report"
+      }
+    ],
+    "sprite": "/assets/characters/warren.gif",
+    "description": "Warren: Curious about who someone is or how they affect the story? You'll likely find what you're looking for here, in my special report. This section is also home to the \"Mystery Character\" contest, where you can identify and learn about characters from other games!",
+    "updated": "May 15, 2003"
+  },
+  {
+    "title": "Mysteries",
+    "primaryRoute": "/mystery",
+    "links": [
+      {
+        "label": "Mysteries",
+        "route": "/mystery"
+      }
+    ],
+    "sprite": "/assets/characters/forcas.gif",
+    "description": "Forcas: This section deals with some of the more subtle aspects of the game, such as the effects of AGI/DEX on status spells, the loyalty system, and Chaos Frame.",
+    "updated": "November 7, 2002"
+  },
+  {
+    "title": "Tips and Tricks",
+    "primaryRoute": "/tips",
+    "links": [
+      {
+        "label": "Tips and Tricks",
+        "route": "/tips"
+      }
+    ],
+    "sprite": "/assets/characters/vice2.gif",
+    "description": "Vice: Here, you'll find information on almost all of the secrets in the game, such as recruiting those hard-to-find characters, acquiring those hard-to-get items, and winning those hard-to-win battles. It is organized in such a way that allows for easy access to the information you want!",
+    "updated": "November 7, 2002"
+  },
+  {
+    "title": "Weapons / Armor / Items / Magic / Abilities",
+    "primaryRoute": "/weapons",
+    "links": [
+      {
+        "label": "Weapons",
+        "route": "/weapons"
+      },
+      {
+        "label": "Armor",
+        "route": "/armor"
+      },
+      {
+        "label": "Items",
+        "route": "/items"
+      },
+      {
+        "label": "Magic",
+        "route": "/magic"
+      },
+      {
+        "label": "Abilities",
+        "route": "/abilities"
+      }
+    ],
+    "sprite": "/assets/characters/tartare.gif",
+    "description": "Lans: In order to fight effectively in battle, you must have an understanding of the various equipment and abilities available to you. Here, my fellow Dark Knights will give you a briefing on the different types of weapons, armor, items, magic, and special abilities available in Tactics Ogre.",
+    "updated": "July 4, 2005"
+  },
+  {
+    "title": "GameShark",
+    "primaryRoute": "/ogreshark",
+    "links": [
+      {
+        "label": "GameShark",
+        "route": "/ogreshark"
+      }
+    ],
+    "sprite": "/assets/characters/zaebos.gif",
+    "description": "Zaebos: Well, well, well...I suppose you're looking for some sort of shortcut, aren't you? If you insist on using it, then this is the place to be. Only time will tell--if you're good enough, you can even get ME to join your party!",
+    "updated": "March 12, 2005"
+  },
+  {
+    "title": "Pro Action Replay",
+    "primaryRoute": "/par",
+    "links": [
+      {
+        "label": "Pro Action Replay",
+        "route": "/par"
+      }
+    ],
+    "sprite": "/assets/characters/camus.gif",
+    "description": "Camus: Well, hello there! Courtesy of the Matilda Knights, Tactics Ogre gameplay enhancement is no longer limited to those playing the PSX version of the game. Here you will find Pro Action Replay (PAR) codes for the original Super Famicom version of the game.",
+    "updated": "January 12, 2011"
+  },
+  {
+    "title": "Dojo",
+    "primaryRoute": "/dojo",
+    "links": [
+      {
+        "label": "Dojo",
+        "route": "/dojo"
+      }
+    ],
+    "sprite": "/assets/characters/wiegraf.gif",
+    "description": "Wiegraf: A key strategy to developing a winning team is to diversify your characters' training, so that their weak points are not as prevalent--that's where the Death Corps went wrong. I've been studying the art of training and gaining power, and you can see what I've come up with here. It's an interesting read complete with sample characters, and it is probably the first attempt anyone's made to analyze the Tactics Ogre training system in an academic context!",
+    "updated": "May 16, 2005"
+  },
+  {
+    "title": "Realm of Death",
+    "primaryRoute": "/death",
+    "links": [
+      {
+        "label": "Realm of Death",
+        "route": "/death"
+      }
+    ],
+    "sprite": "/assets/characters/nybbas.gif",
+    "description": "Nybbas: I'm Nybbas Obderhode, the most powerful Necromancer in all the land! Won't you stop by my lovely Realm of Death and take a look at some of my work? You would find it most interesting...",
+    "updated": "November 7, 2002"
+  },
+  {
+    "title": "FAQ",
+    "primaryRoute": "/faq",
+    "links": [
+      {
+        "label": "FAQ",
+        "route": "/faq"
+      }
+    ],
+    "sprite": "/assets/characters/radlum.gif",
+    "description": "Radlum: Have a question related to the game that isn't answered in any of the previous sections? Read this section before sending your questions in--it will cover questions that your fellow Tactics Ogre fans had.",
+    "updated": "January 12, 2011"
+  },
+  {
+    "title": "Links",
+    "primaryRoute": "/links",
+    "links": [
+      {
+        "label": "Links",
+        "route": "/links"
+      }
+    ],
+    "sprite": "/assets/characters/nicetry.gif",
+    "description": "Seggal: Perhaps all of this isn't enough for you... Do you long for interaction with other fans of Tactics Ogre? Check out the Tactics Ogre Forum - it's not Serpent's Hold or anything like that, but it'll give you a chance to be heard! Just don't talk about me getting my ass kicked by that crusty old wizard...you'll make me cry!",
+    "updated": "August 24, 2007"
+  },
+  {
+    "title": "About the Author",
+    "primaryRoute": "/author",
+    "links": [
+      {
+        "label": "About the Author",
+        "route": "/author"
+      }
+    ],
+    "sprite": "/assets/characters/chris.gif",
+    "description": "Chris: Want to know more about me, the mastermind behind this guide? This section is the place to go!",
+    "updated": "August 17, 2004"
+  }
+]

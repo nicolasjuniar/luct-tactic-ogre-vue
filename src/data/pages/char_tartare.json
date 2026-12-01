@@ -1,0 +1,23 @@
+{
+  "slug": "tartare",
+  "route": "/characters/tartare",
+  "title": "Dark Knight Lans",
+  "displayName": "Lans Tartare",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/tartare.gif",
+  "prevChar": {
+    "slug": "guildus",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "balzepho",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Lans Tartare</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td><img src=\"/assets/characters/tartare.gif\" loading=\"lazy\" alt=\"tartare\">\n</td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nLans Tartare is the leader of the Roslolian Dark \nKnights in Valeria.  He holds the title of \"Death Templar,\" which is \nthe highest order of Knights in the country of Lodis--a title that only\n sixteen Knights in all of Lodis hold.  Throughout the game, he has a \nsignificant role as being the negotiator of the Dark Knights.  He is \nvery diplomatic, and would rather talk than fight; however, he is an\nexcellent warrior in battle as well, being rumored to have the \npower of a hundred Knights.  \n<br><br><hr><br><br>\n<a href=\"/characters/guildus\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the main report\npage</a><br>\n<a href=\"/characters/balzepho\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Lans Tartare Lodis Lans Tartare is the leader of the Roslolian Dark Knights in Valeria. He holds the title of \"Death Templar,\" which is the highest order of Knights in the country of Lodis--a title that only sixteen Knig",
+  "plainText": "Lans Tartare Lodis Lans Tartare is the leader of the Roslolian Dark Knights in Valeria. He holds the title of \"Death Templar,\" which is the highest order of Knights in the country of Lodis--a title that only sixteen Knights in all of Lodis hold. Throughout the game, he has a significant role as being the negotiator of the Dark Knights. He is very diplomatic, and would rather talk than fight; however, he is an excellent warrior in battle as well, being rumored to have the power of a hundred Knights. Previous Character Back to the main report page Next Character"
+}

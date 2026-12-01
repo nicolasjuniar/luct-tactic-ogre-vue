@@ -1,0 +1,23 @@
+{
+  "slug": "orias",
+  "route": "/characters/orias",
+  "title": "Monk Orias",
+  "displayName": "Orias Obderhode",
+  "faction": "Gargastan",
+  "factionColor": "#ffff44",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/orias.gif",
+  "prevChar": {
+    "slug": "nybbas",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "debordes",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Orias Obderhode</span><br>\n<span style=\"color: #ffff44\" class=\"wiki-display-text\">Gargastan</span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td>\n<img src=\"/assets/characters/orias.gif\" loading=\"lazy\" alt=\"orias\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nAlthough she is the daughter of Necromancer Nybbas, Orias Obderhode could not\nbe more different than her father.  While Nybbas desperately tries to perfect\nhis art, Orias is a holy monk who serves the gods.  She despises her father\nfor his unholy acts, but she particularly hates him because through his \nexperiments, he condemned her brother Debordes to an existence worse than\ndeath--a soulless existence.  Although Orias cannot stand seeing her brother\nin his condition, she takes care of him as if he were alive.  Denim comes \nacross Orias only in the Neutral game (Chapter 3), when he saves her and her \nbrother from the zombified Guildus.  If she survives the battle, she joins \nDenim's forces, vowing to send her father to Hell for his atrocities.     \n<br><br><hr><br><br>\n<a href=\"/characters/nybbas\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/debordes\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Orias Obderhode Gargastan Although she is the daughter of Necromancer Nybbas, Orias Obderhode could not be more different than her father. While Nybbas desperately tries to perfect his art, Orias is a holy monk who serve",
+  "plainText": "Orias Obderhode Gargastan Although she is the daughter of Necromancer Nybbas, Orias Obderhode could not be more different than her father. While Nybbas desperately tries to perfect his art, Orias is a holy monk who serves the gods. She despises her father for his unholy acts, but she particularly hates him because through his experiments, he condemned her brother Debordes to an existence worse than death--a soulless existence. Although Orias cannot stand seeing her brother in his condition, she takes care of him as if he were alive. Denim comes across Orias only in the Neutral game (Chapter 3), when he saves her and her brother from the zombified Guildus. If she survives the battle, she joins Denim's forces, vowing to send her father to Hell for his atrocities. Previous Character Back to the main report page Next Character"
+}

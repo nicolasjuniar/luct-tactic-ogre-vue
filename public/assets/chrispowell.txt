@@ -1,0 +1,253 @@
+This file contains the appearance and moveset information for Chris Powell, my custom 
+wrestler in SmackDown!: Shut Your Mouth.
+
+----------------------------------------------------------------------------------------------------
+
+APPEARANCE
+
+1. Skin Type 4
+2. Face Edit 20, Model 17
+3. Eyes 23: Color (-97, -3), Shade 0
+4. Eyebrows 20: Transparency 26, Color (-91, -100), Shade 0
+5. Hair 20: Color (-74, -3), Shade 6
+6. Tights Blank 1: Length 100, Transparency 100, Color (25, -54), Shade -100
+7. Shoes One Point 21: Length -22, Color (18, -98), Shade -100
+8. Socks Others 8: Transparency 100, Color (29, -100), Shade -100
+9. No Sleeves Blank 8 (Push O once): Transparency 100, Color (-20, -38), Shade 0
+
+Now, we'll make the design for the tights.  If you find this too complicated, feel free 
+to use Chris Jericho's "lightning design" tights, changing the color of the lightning from 
+pink to green.
+
+10. (Body) Pattern Simple 25 (Reduce once): Transparency 100, Color (-11, -19), 
+       Shade 0.  Move across waist and center on side of the right thigh.
+11. (Body) Pattern Simple 25 (Reduce once, Rotate twice): Transparency 100, 
+       Color (-11, -19), Shade 0.  Move across waist and center on side of the left thigh.
+12. (Body) Pattern Simple 25 (Reduce once): Transparency 100, Color (-11, 19), 
+       Shade 0.  Move pattern so that it completely covers the pattern from step 10.  From 
+       here, move the pattern two spaces down and two to the right, creating a "shadow" 
+       effect.
+13. (Body) Pattern Simple 25 (Reduce once, Rotate twice): Transparency 100, 
+       Color (-11, 19), Shade 0.  Move pattern so that it completely covers the pattern 
+       from step 11.  From here, move the pattern two spaces down and two to the left, 
+       creating a "shadow" effect.
+14. (Body) Pattern WWE 19 (Reduce once): Transparency 100, Color (40, -1), Shade 0.
+       Center this over the pattern created by steps 10 & 12.
+15. (Body) Pattern WWE 19 (Reduce once): Transparency 100, Color (40, -1), Shade 0.
+       Center this over the pattern created by steps 11 & 13.
+16. (Right Leg) Pattern Simple 25 (Reduce once): Transparency 100, Color (-11, -19), 
+       Shade 0.  Center on side of right leg, above kneepad--this should be directly below 
+       the pattern from step 10.
+17. (Right Leg) Pattern Simple 25 (Reduce once): Transparency 100, Color (-11, 19), 
+       Shade 0.  Move pattern so that it completely covers the pattern from step 16.  From 
+       here, move the pattern two spaces down and two to the right, creating a "shadow" 
+       effect.
+18. (Right Leg) Pattern WWE 19 (Reduce once): Transparency 100, Color (40, -1), 
+       Shade 0.  Center this over the pattern created by steps 16 & 17.
+19. (Left Leg) Pattern Simple 25 (Reduce once, Rotate twice): Transparency 100, 
+       Color (-11, -19), Shade 0.  Center on side of left leg, above kneepad--this should be 
+       directly below the pattern from step 11.
+20. (Left Leg) Pattern Simple 25 (Reduce once, Rotate twice): Transparency 100, 
+       Color (-11, 19), Shade 0.  Move pattern so that it completely covers the pattern 
+       from step 19.  From here, move the pattern two spaces down and two to the left, 
+       creating a "shadow" effect.
+21. (Left Leg) Pattern WWE 19 (Reduce once): Transparency 100, Color (40, -1), 
+       Shade 0.  Center this over the pattern created by steps 19 & 20.
+
+In summary, the tights should be black with two copies of "the pattern" on each leg.  
+"The pattern" is the shadowed Pattern Simple 25 covered by Pattern WWE 19 (the 
+Y2J logo).  The two copies on each leg should be spaced evenly between the waistline 
+and the kneepad.  The design looks really cool if you can do it!  Anyway, on to the next 
+phase... 
+
+Skin Color 3: Color (-93, 0), Shade -10
+Figure Form:
+	Head: Size -45, Height 79
+	Neck: Width -66, Thickness -29, Height -59
+	Chest: Width -2, Thickness 0
+	Shoulders: Width -62, Thickness -24, Height -2
+	Abdomen: Width -9, Thickness 6, Height 36
+	Arms: Width -21, Thickness -21, Height -29
+	Forearms: Width -20, Thickness -20, Height -94
+	Hands: Width -92, Thickness -12, Height -16
+	Waist: Width 22, Thickness -36
+	Thighs: Width -7, Thickness -6, Height -3
+	Legs: Width -6, Thickness -6, Height -6
+	Ankles: Width -47, Thickness -36
+Figure Height: 6' 0"
+
+        
+PROFILE
+
+Name: Chris Powell
+Ring Name: Mr. Submission
+Nick Name: Chris
+Biography:
+	Gender: Male
+	Size: Cruiserweight
+	Face/Heel: Face
+	Call Name: Mister Submission
+
+
+ABILITY
+
+Attack:
+	Powerful: 3
+	Technique: 3
+	Speedy: 3
+	Roughneck: 2
+
+Defense:
+	Powerful: 3
+	Technique: 3
+	Speedy: 3
+	Roughneck: 2
+
+Logic 1: Submission
+Logic 2: Balanced
+
+----------------------------------------------------------------------------------------------------
+
+MOVES
+
+Bases:
+	Ring In: Jumping
+	Ring Out: Quick
+	Taunt:	Taunt Chris Benoit 2
+		Stepping Around
+		Taunt Brother 4
+		Taunt Chris Jericho 3
+		Taunt RVD 8
+
+	Fighting Style: Wrestling 3
+	Walking Style: Normal
+	Running Style: Normal
+	Winning Move: Chris Jericho
+
+	Entrance Moves: Chris Jericho
+	Entrance Movie: Chris Jericho
+	Entrance Music: Chris Benoit
+
+Ready Moves:
+	Attack:	Rolling Wheel Kick
+		Spinning Wheel Kick 3
+		Shuffle Side Kick 3
+		Feint Kick & Sweep
+		Jump Spin Back Kick 1
+		Elbow Smash 2
+	
+	Grapple:	Double Wrist Suplex Pin
+		Flash Back 1
+		Hurracanrana 3
+		Reverse Armbar
+		Rolling Leg Lock (G1)
+		STO 1 (G1)
+		Rolling Butterfly Lock (G1)
+		STK (G1)
+		Samoan Driver (G2)
+		Reverse Knee Lock (G2)
+		Flash Magic 8 (G2)
+		Northern Lights Suplex (G2)
+	
+	Behind:	Flash Back 2
+		Dragon Suplex Pin
+		Snapmare 4
+		Back Tazzmission 2
+		Spinningout Powerbomb 2 (G)
+		Tiger Suplex Pin (G)
+		Pendulum Backbreaker 2 (G)
+		Sleeper Hold & Scissors (G)
+	
+	Cell:	It Thrusts Down
+		It Thrusts Down
+		It Thrusts Down
+		It Thrusts Down
+
+Ground Moves:
+	Attack:	Spiral Leg Drop
+		Flip Splash
+		Hogan Elbow Drop
+	
+	Grapple:	Rear Headlock (Head)
+		Rings of Saturn 2 (Head)
+		Rings of Saturn 1	(Head)
+		Anklelock (Legs)
+		Texas Cloverleaf 2 (Legs)
+		Edgecator (Legs)
+
+Turnbuckle Moves:
+	Attack:	Flash Magic 2
+		On The Top Rope
+		Turnbuckle Dropkick 2 (Down)
+
+	Grapple:	Monkey Flip
+		Whisper In The Wind 2
+		Figure 4 Neck Lock 
+		Super Armbar Takedown
+		Pushes Turnbuckle (Down)
+
+	Behind:	Mexican Stretch 1
+		Ninja
+		Spider Suplex
+		Rolling Powerbomb
+
+Rope Moves:
+	Rope Down: Running Knee Strike
+	Rebound Attack:	RVD Springboard Kick (Opponent Standing)
+			Lionsault (Opponent On Ground)
+			Jeff Body Press (Opponent Outside Ring)
+	Jump Down Over: 619
+
+Aerial Moves:	Diving Hurracanrana (Opponent Standing)
+		RVD Diving Kick (Opponent Standing)
+		Whisper In The Wind 1 (Opponent On Ground)
+		Shooting Star Press 1 (Opponent On Ground)
+		Frog Splash Pin 1 (Opponent On Ground)
+
+Running Moves:
+	Attack:	Flying Forearm Smash 1
+		Spinning Wheel Kick 5
+	
+	Grapple:	Headscissor Takedown 2
+		Flipping Armbar 3
+
+	Behind:	Hurricane Neckbreaker
+		Snapmare 4
+
+	Squatting Attack:	Flip Senton Attack	
+			Running Flip Splash
+
+	Counter: Rolling Boston Crab
+		 Flash Magic 9
+		 Flapjack 1
+
+Double Team Moves:
+	Standing: Double Flapjack
+		  Flash Magic 1
+		  Double Suplex 2
+		  STO & Sweep
+		  German Suplex & STO
+
+	Turnbuckle: Super Double Powerbomb 1
+		      Spine & Neckbreaker
+		      Dudley Device
+		      Sidewalk & Reverse DDT
+
+Special Moves:	Emerald Fusion 3 (I call it the "Meridian Shift")
+		Back Tazzmission 1 (I call it the "Dragon Clutch")
+
+Favorite Moves:	Northern Lights Suplex
+		Reverse Armbar
+		Texas Cloverleaf 2
+
+Weapon Moves:	Vandaminator
+		Vandaminator
+
+Combination Moves: Quick Kick (Flipped)
+		       Tajiri Spinning Kick
+		       Spinning To Face
+
+--------------------------------------------------------------------------------------------------
+And there you have it, my custom wrestler Chris Powell.  He is quite effective, 
+especially once his submission holds start taking their toll on his opponents.  I hope you 
+find him useful!  	

@@ -1,0 +1,23 @@
+{
+  "slug": "presance",
+  "route": "/characters/presance",
+  "title": "Father Presance",
+  "displayName": "Donald Presance",
+  "faction": "Walstanian",
+  "factionColor": "#38bdf8",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/presance.gif",
+  "prevChar": {
+    "slug": "leonard",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "voltel",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Donald Presance</span><br>\n<span style=\"color: #38bdf8\" class=\"wiki-display-text\">Walstanian</span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td>\n<img src=\"/assets/characters/presance.gif\" loading=\"lazy\" alt=\"presance\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nA high-order priest of Walsta, Presance was in charge of an orphanage based\nin Krizar.  Along with his assistants, he performed many good deeds; together,\nthey were instrumental in minimizing the famine and homelessness in Walsta.\nOne time while Presance and his main assistants were away, the Gargastans \ninvaded and burned the orphanage to the ground, killing everyone inside.  When\nPresance returned to find his life's work completely destroyed, he joined the\nWalsta Liberation Army and vowed to avenge those who died in the burning\norphanage.   \n<br><br><hr><br><br>\n<a href=\"/characters/leonard\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/voltel\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Donald Presance Walstanian A high-order priest of Walsta, Presance was in charge of an orphanage based in Krizar. Along with his assistants, he performed many good deeds; together, they were instrumental in minimizing th",
+  "plainText": "Donald Presance Walstanian A high-order priest of Walsta, Presance was in charge of an orphanage based in Krizar. Along with his assistants, he performed many good deeds; together, they were instrumental in minimizing the famine and homelessness in Walsta. One time while Presance and his main assistants were away, the Gargastans invaded and burned the orphanage to the ground, killing everyone inside. When Presance returned to find his life's work completely destroyed, he joined the Walsta Liberation Army and vowed to avenge those who died in the burning orphanage. Previous Character Back to the main report page Next Character"
+}

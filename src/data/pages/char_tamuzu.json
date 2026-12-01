@@ -1,0 +1,23 @@
+{
+  "slug": "tamuzu",
+  "route": "/characters/tamuzu",
+  "title": "Tamuzu",
+  "displayName": "Tamuzu",
+  "faction": "Walstanian",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/tamuzu.gif",
+  "prevChar": {
+    "slug": "festa",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "kamos",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Tamuzu<br>\n<font color=\"sky blue\">Walstanian</font></span><br><br>\n<img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td><img src=\"/assets/characters/tamuzu.gif\" loading=\"lazy\" alt=\"tamuzu\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nAfter Vice broke away from the Liberation Army, Tamuzu was appointed \nas his successor, as the leader of the Third Guerilla Unit of the\nWalsta Liberation Army.  After some time, he was also appointed as \none of Leonard's assistants, responsible for completing various \ntop-secret missions.  <br><br>\nHe was one of the assistants chosen to deal with the Gargastan \nrebellion at Fort Kadoriga, along with Festa and Kamos; they didn't \nhave enough reinforcements though, so they were captured by the \nGargastan guerillas and turned into stone.  Fortunately, Denim and \nhis troops arrived in time to save them--after the rescue, Tamuzu, \nalong with his comrades, joined Denim's troops.  He is currently \nfighting to end the war.\n<br><br><hr><br><br>\n<a href=\"/characters/festa\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/kamos\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Tamuzu Walstanian After Vice broke away from the Liberation Army, Tamuzu was appointed as his successor, as the leader of the Third Guerilla Unit of the Walsta Liberation Army. After some time, he was also appointed as o",
+  "plainText": "Tamuzu Walstanian After Vice broke away from the Liberation Army, Tamuzu was appointed as his successor, as the leader of the Third Guerilla Unit of the Walsta Liberation Army. After some time, he was also appointed as one of Leonard's assistants, responsible for completing various top-secret missions. He was one of the assistants chosen to deal with the Gargastan rebellion at Fort Kadoriga, along with Festa and Kamos; they didn't have enough reinforcements though, so they were captured by the Gargastan guerillas and turned into stone. Fortunately, Denim and his troops arrived in time to save them--after the rescue, Tamuzu, along with his comrades, joined Denim's troops. He is currently fighting to end the war. Previous Character Back to the main report page Next Character"
+}

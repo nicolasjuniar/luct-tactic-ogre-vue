@@ -1,0 +1,23 @@
+{
+  "slug": "guildus",
+  "route": "/characters/guildus",
+  "title": "White Knight Guildus",
+  "displayName": "Guildus W. Burn",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Variable",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lnone.gif",
+  "spriteImg": "/assets/characters/guildus.gif",
+  "prevChar": {
+    "slug": "mildain",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "tartare",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td><span class=\"wiki-display-text\">Guildus W. Burn</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/lnone.gif\" loading=\"lazy\" alt=\"lnone\">\n</td><td><img src=\"/assets/characters/guildus.gif\" loading=\"lazy\" alt=\"guildus\"></td></tr></tbody></table></div><br>\n<span class=\"wiki-lead-text\">\nLike Mildain, the Xanadu-born Guildus is one of the White Knights \nsent along to help Lans, Warren, and Canopus on their journey.  \nDuring the attack on Rime, Guildus fought bravely against the Dark Knight, \nMartym, but was eventually captured.<br><br>\n<font color=\"yellow\">In the Neutral Route, Guildus died at Rime either by the \nhand of Martym or by some other unknown cause, and is resurrected as a Death \nKnight by Necromancer Nybbas.  Denim, Mildain, and Canopus release his soul.  \n<i>The battle against Guildus as a Death Knight at Fort Damsa was another of \nthe most painful moments of the game for me, next to Vice's execution in the C \ngame.  Mildain and Guildus are a team, and the loss of Guildus was a tremendous\nloss that was rather unnecessary.  </i></font><br><br>\nIn both of the other games, Guildus is imprisoned in the Rime concentration \ncamp with Mildain and Warren, but escapes along with the other two to be \nreunited with Denim's Battalion.  Guildus is a very light-hearted person who \nthinks that the world would end if it weren't for good wine and girls.  He and\nhis buddy Mildain follow the Holy Knight Lans everywhere.  \n<br><br><hr><br><br>\n<a href=\"/characters/mildain\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/tartare\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n\n\n\n\n</span>",
+  "excerpt": "Guildus W. Burn Zenobian Like Mildain, the Xanadu-born Guildus is one of the White Knights sent along to help Lans, Warren, and Canopus on their journey. During the attack on Rime, Guildus fought bravely against the Dark",
+  "plainText": "Guildus W. Burn Zenobian Like Mildain, the Xanadu-born Guildus is one of the White Knights sent along to help Lans, Warren, and Canopus on their journey. During the attack on Rime, Guildus fought bravely against the Dark Knight, Martym, but was eventually captured. In the Neutral Route, Guildus died at Rime either by the hand of Martym or by some other unknown cause, and is resurrected as a Death Knight by Necromancer Nybbas. Denim, Mildain, and Canopus release his soul. The battle against Guildus as a Death Knight at Fort Damsa was another of the most painful moments of the game for me, next to Vice's execution in the C game. Mildain and Guildus are a team, and the loss of Guildus was a tremendous loss that was rather unnecessary. In both of the other games, Guildus is imprisoned in the Rime concentration camp with Mildain and Warren, but escapes along with the other two to be reunited with Denim's Battalion. Guildus is a very light-hearted person who thinks that the world would end if it weren't for good wine and girls. He and his buddy Mildain follow the Holy Knight Lans everywhere. Previous Character Back to main report page Next Character"
+}

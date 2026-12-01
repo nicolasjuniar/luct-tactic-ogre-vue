@@ -1,0 +1,23 @@
+{
+  "slug": "oz",
+  "route": "/characters/oz",
+  "title": "Dark Knight Oz",
+  "displayName": "Oz Mow Gracious",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/oz.gif",
+  "prevChar": {
+    "slug": "andoras",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "ozma",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Oz Mow Gracious</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td>\n<img src=\"/assets/characters/oz.gif\" loading=\"lazy\" alt=\"oz\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nOz and his sister Ozma are members of the Gracious family, a rich, powerful,\nand influential family in Lodis.  Oz attended the top military academy in \nLodis, and graduated at the top of his class.  He and his sister are well\ntrusted Commanders of the Roslolians, and are given the task of eliminating the\nValeria Liberation Front, which they do very well.\n<br><br><hr><br><br>\n<a href=\"/characters/andoras\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/ozma\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Oz Mow Gracious Lodis Oz and his sister Ozma are members of the Gracious family, a rich, powerful, and influential family in Lodis. Oz attended the top military academy in Lodis, and graduated at the top of his class. He",
+  "plainText": "Oz Mow Gracious Lodis Oz and his sister Ozma are members of the Gracious family, a rich, powerful, and influential family in Lodis. Oz attended the top military academy in Lodis, and graduated at the top of his class. He and his sister are well trusted Commanders of the Roslolians, and are given the task of eliminating the Valeria Liberation Front, which they do very well. Previous Character Back to the main report page Next Character"
+}

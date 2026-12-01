@@ -1,0 +1,23 @@
+{
+  "slug": "martym",
+  "route": "/characters/martym",
+  "title": "Dark Knight Martym",
+  "displayName": "Martym Nowmas",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Water",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cwater.gif",
+  "spriteImg": "/assets/characters/martym.gif",
+  "prevChar": {
+    "slug": "barbas",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "andoras",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Martym Nowmas</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/cwater.gif\" loading=\"lazy\" alt=\"cwater\"></td><td></td><td>\n<img src=\"/assets/characters/martym.gif\" loading=\"lazy\" alt=\"martym\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nWhile not as violent as Barbas, Martym has a tendency to sit back and watch \nothers do the dirty work, and then take all of the credit for any success that\nmay occur.  He also disobeyed Balzepho's orders at Rime, attacking the White\nKnight Guildus.  He is the Dark Knight that was placed in charge of collecting\nthe treasures from Grimby city, including a few guns.  Once Bacrum is defeated,\nMartym also goes with Barbas to Eden, to break the seal on the Chaos Gate...\n<br><br><hr><br><br>\n<a href=\"/characters/barbas\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/andoras\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Martym Nowmas Lodis While not as violent as Barbas, Martym has a tendency to sit back and watch others do the dirty work, and then take all of the credit for any success that may occur. He also disobeyed Balzepho's order",
+  "plainText": "Martym Nowmas Lodis While not as violent as Barbas, Martym has a tendency to sit back and watch others do the dirty work, and then take all of the credit for any success that may occur. He also disobeyed Balzepho's orders at Rime, attacking the White Knight Guildus. He is the Dark Knight that was placed in charge of collecting the treasures from Grimby city, including a few guns. Once Bacrum is defeated, Martym also goes with Barbas to Eden, to break the seal on the Chaos Gate... Previous Character Back to the main report page Next Character"
+}

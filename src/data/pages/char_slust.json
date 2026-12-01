@@ -1,0 +1,23 @@
+{
+  "slug": "slust",
+  "route": "/characters/slust",
+  "title": "High Knight Slust",
+  "displayName": "Slust the Red",
+  "faction": "Zenobian",
+  "factionColor": "#e2e8f0",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/slust.gif",
+  "prevChar": {
+    "slug": "cyan",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "fogel",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Slust the Red<br>\n<font color=\"AAFFAA\">Zenobian </font></span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td><img src=\"/assets/characters/slust.gif\" loading=\"lazy\" alt=\"slust\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nLike Fenril, Slust the Red is one of the three High Knights who, along\nwith the twelve White Wizards, saved the world from the ogres and the \ndemons who were supporting them.  Out of the three High Knights, Slust\nis the most happy-go-lucky, the least disciplined, and he is quite the \nladies' man; because of this, there are some (particularly monks of \nthe Roshian faith) who doubt that he should be one of the High Knights \nwho represent the gods.  Those people tend to be quickly silenced \nthough, once Slust wields his blessed sword, \"Zanzibar.\"  A skilled\nand brave warrior, he has been able to defend the world and the gods'\nhonor valiantly.  <br><br>\nWhen the evil mage Rashidi began to gain influence, Slust was the first\nof the High Knights to fall under his spell.  The change was almost \ninstantaneous, as Slust began attacking the rebel army as soon as they\narrived at Muspelm, the sky island where he resides.  His fight against\nthe rebels was long and hard, but the rebels finally defeated him, \nbreaking the spell that Rashidi had cast on him.  He then joined the\nrebels, and went on to play a significant part in the overthrow of the\nZeteginean Empire.  He has since returned to Muspelm, his home in the\nheavens, until his power should again be needed.   \n<br><br><hr><br><br>\n<a href=\"/characters/cyan\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/fogel\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Slust the Red Zenobian Like Fenril, Slust the Red is one of the three High Knights who, along with the twelve White Wizards, saved the world from the ogres and the demons who were supporting them. Out of the three High K",
+  "plainText": "Slust the Red Zenobian Like Fenril, Slust the Red is one of the three High Knights who, along with the twelve White Wizards, saved the world from the ogres and the demons who were supporting them. Out of the three High Knights, Slust is the most happy-go-lucky, the least disciplined, and he is quite the ladies' man; because of this, there are some (particularly monks of the Roshian faith) who doubt that he should be one of the High Knights who represent the gods. Those people tend to be quickly silenced though, once Slust wields his blessed sword, \"Zanzibar.\" A skilled and brave warrior, he has been able to defend the world and the gods' honor valiantly. When the evil mage Rashidi began to gain influence, Slust was the first of the High Knights to fall under his spell. The change was almost instantaneous, as Slust began attacking the rebel army as soon as they arrived at Muspelm, the sky island where he resides. His fight against the rebels was long and hard, but the rebels finally defeated him, breaking the spell that Rashidi had cast on him. He then joined the rebels, and went on to play a significant part in the overthrow of the Zeteginean Empire. He has since returned to Muspelm, his home in the heavens, until his power should again be needed. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

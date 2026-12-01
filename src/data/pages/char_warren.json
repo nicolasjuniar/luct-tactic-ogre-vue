@@ -1,0 +1,23 @@
+{
+  "slug": "warren",
+  "route": "/characters/warren",
+  "title": "Astrologist Warren",
+  "displayName": "Warren Moon",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Variable",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lnone.gif",
+  "spriteImg": "/assets/characters/warren.gif",
+  "prevChar": {
+    "slug": "lans",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "canopus",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td>\n<span class=\"wiki-display-text\">Warren Moon</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/lnone.gif\" loading=\"lazy\" alt=\"lnone\">\n</td><td><img src=\"/assets/characters/warren.gif\" loading=\"lazy\" alt=\"warren\"></td></tr></tbody></table></div><br>\n<span class=\"wiki-lead-text\"><br>\nWarren Moon is one of the veterans from Ogre Battle.\n  Being King Tristan's Chief Advisor, he was sent along with Lans on the \nsecret mission to retrieve Fenril's Holy Sword, the Brunhild, under the guise \nthat they had been exiled and had become mercenaries. \nAlong with Lans and the White Knights, Warren valiantly defended Rime during \nBacrum's attack on Rime.  He was eventually overcome though, and he was \nimprisoned in a concentration camp in Rime with Mildain and Guildus.  The three\nof them managed to escape, although Warren was seriously wounded.  He spent a \nlarge part of the remaining chapter unconscious in bed, waking up towards the \nend and telling Denim about the Zenobians' true purpose.  At the very end, he\nappears and saves Denim and his army from certain destruction.\n<br><br><hr><br><br>\n<a href=\"/characters/lans\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/canopus\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Warren Moon Zenobian Warren Moon is one of the veterans from Ogre Battle. Being King Tristan's Chief Advisor, he was sent along with Lans on the secret mission to retrieve Fenril's Holy Sword, the Brunhild, under the gui",
+  "plainText": "Warren Moon Zenobian Warren Moon is one of the veterans from Ogre Battle. Being King Tristan's Chief Advisor, he was sent along with Lans on the secret mission to retrieve Fenril's Holy Sword, the Brunhild, under the guise that they had been exiled and had become mercenaries. Along with Lans and the White Knights, Warren valiantly defended Rime during Bacrum's attack on Rime. He was eventually overcome though, and he was imprisoned in a concentration camp in Rime with Mildain and Guildus. The three of them managed to escape, although Warren was seriously wounded. He spent a large part of the remaining chapter unconscious in bed, waking up towards the end and telling Denim about the Zenobians' true purpose. At the very end, he appears and saves Denim and his army from certain destruction. Previous Character Back to main report page Next Character"
+}

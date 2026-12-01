@@ -1,0 +1,23 @@
+{
+  "slug": "nybbas",
+  "route": "/characters/nybbas",
+  "title": "Necromancer Nybbas",
+  "displayName": "Nybbas Obderhode",
+  "faction": "Gargastan",
+  "factionColor": "#ffff44",
+  "element": "Earth",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cearth.gif",
+  "spriteImg": "/assets/characters/nybbas.gif",
+  "prevChar": {
+    "slug": "zapan",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "orias",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Nybbas Obderhode</span><br>\n<span style=\"color: #ffff44\" class=\"wiki-display-text\">Gargastan</span><br><br>\n<img src=\"/assets/characters/cearth.gif\" loading=\"lazy\" alt=\"cearth\"></td><td></td><td>\n<img src=\"/assets/characters/nybbas.gif\" loading=\"lazy\" alt=\"nybbas\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nNybbas is definitely one of the unique characters of the game.  Unlike his \nfellow Gargastans, he doesn't really care at all about the ethnic war between\nWalsta and Gargastan.  He is not a very sociable person, and he tends to keep\nto himself; his servant do most of his dirty work, and thus he rarely shows \nhis face.  Denim first encounters Nybbas in Chapter 1 after saving Leonard, who\nwas ordered by Duke Ronway to hunt down the Necromancer.  Throughout the game, \nNybbas has only one goal--to be the best Necromancer in the land.  He is \nwilling to sacrifice anything--morals, dignity, and even other people, for the\nsake of his work.  His son Debordes was executed by the Cardinal for being \nin an anti-Barbatos group, but Nybbas did nothing to the Cardinal because it \nmight interfere with his work.  Instead, he used his dead son as one of the \nsubjects for his unholy experiments; as a result, Debordes was resurrected as\na member of the living dead--he is alive physically, but he lacks his soul.  \nIn Chapter 4, Denim and his troops encounter Nybbas again, but this time in his\nhideout, Hell Gate.  Over the course of the game, Nybbas uses some other people\nin his experiments--Leonard and Zaebos in the Law and Chaos games, and Guildus\nin the Neutral game.  After Nybbas is killed, he is resurrected by the power\nof the Undead Ring and gains great new powers.  However, he is killed for good\nby Denim and his troops on the bottom level of Hell Gate.\n<br><br><hr><br><br>\n<a href=\"/characters/zapan\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/orias\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Nybbas Obderhode Gargastan Nybbas is definitely one of the unique characters of the game. Unlike his fellow Gargastans, he doesn't really care at all about the ethnic war between Walsta and Gargastan. He is not a very so",
+  "plainText": "Nybbas Obderhode Gargastan Nybbas is definitely one of the unique characters of the game. Unlike his fellow Gargastans, he doesn't really care at all about the ethnic war between Walsta and Gargastan. He is not a very sociable person, and he tends to keep to himself; his servant do most of his dirty work, and thus he rarely shows his face. Denim first encounters Nybbas in Chapter 1 after saving Leonard, who was ordered by Duke Ronway to hunt down the Necromancer. Throughout the game, Nybbas has only one goal--to be the best Necromancer in the land. He is willing to sacrifice anything--morals, dignity, and even other people, for the sake of his work. His son Debordes was executed by the Cardinal for being in an anti-Barbatos group, but Nybbas did nothing to the Cardinal because it might interfere with his work. Instead, he used his dead son as one of the subjects for his unholy experiments; as a result, Debordes was resurrected as a member of the living dead--he is alive physically, but he lacks his soul. In Chapter 4, Denim and his troops encounter Nybbas again, but this time in his hideout, Hell Gate. Over the course of the game, Nybbas uses some other people in his experiments--Leonard and Zaebos in the Law and Chaos games, and Guildus in the Neutral game. After Nybbas is killed, he is resurrected by the power of the Undead Ring and gains great new powers. However, he is killed for good by Denim and his troops on the bottom level of Hell Gate. Previous Character Back to the main report page Next Character"
+}

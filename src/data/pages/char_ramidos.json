@@ -1,0 +1,23 @@
+{
+  "slug": "ramidos",
+  "route": "/characters/ramidos",
+  "title": "Summoner Ramidos",
+  "displayName": "Ramidos",
+  "faction": "Walstanian",
+  "factionColor": "#e2e8f0",
+  "element": "Fire",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nfire.gif",
+  "spriteImg": "/assets/characters/vepar.gif",
+  "prevChar": {
+    "slug": "mordiart",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "brutakox",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Ramidos\n<br>\n<font color=\"sky blue\">Walstanian</font></span><br><br>\n<img src=\"/assets/characters/nfire.gif\" loading=\"lazy\" alt=\"nfire\"></td><td></td><td><img src=\"/assets/characters/vepar.gif\" loading=\"lazy\" alt=\"vepar\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nRamidos is a trained Summoner, and he has the power to call forth the\nundead, much like Necromancer Nybbas.  With his undead army, Ramidos \nhas the ability to hold his own with just about any band of Knights; \nhowever, he has a strange obsession with money, and is more of a bounty\nhunter than a high-level magician.  <br><br>\nShortly after Denim rebelled against Duke Ronway by refusing to \nparticipate in the Baramus Massacre, the Duke hired Ramidos (along with\njust about anyone he could get) to hunt Denim down and kill him so \nthat the Duke could just blame the Massacre on Denim himself, should \nword get out that it was not the Gargastans' fault.<br><br>\nTowards the end of Chapter 2C, Zapan abducted Kachua, leading Denim\non a chase to Amorika Castle.  Along the way however, Ramidos and his\nbuddies ambushed Denim in hopes of beating him and collecting a massive\nreward.  Denim turned out to be a bit too much for Ramidos and his \nundead cronies, and as a result, Ramidos never has to worry about his\nbills again...\n<br><br><hr><br><br>\n<a href=\"/characters/mordiart\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/brutakox\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Ramidos Walstanian Ramidos is a trained Summoner, and he has the power to call forth the undead, much like Necromancer Nybbas. With his undead army, Ramidos has the ability to hold his own with just about any band of Kni",
+  "plainText": "Ramidos Walstanian Ramidos is a trained Summoner, and he has the power to call forth the undead, much like Necromancer Nybbas. With his undead army, Ramidos has the ability to hold his own with just about any band of Knights; however, he has a strange obsession with money, and is more of a bounty hunter than a high-level magician. Shortly after Denim rebelled against Duke Ronway by refusing to participate in the Baramus Massacre, the Duke hired Ramidos (along with just about anyone he could get) to hunt Denim down and kill him so that the Duke could just blame the Massacre on Denim himself, should word get out that it was not the Gargastans' fault. Towards the end of Chapter 2C, Zapan abducted Kachua, leading Denim on a chase to Amorika Castle. Along the way however, Ramidos and his buddies ambushed Denim in hopes of beating him and collecting a massive reward. Denim turned out to be a bit too much for Ramidos and his undead cronies, and as a result, Ramidos never has to worry about his bills again... Previous Character Back to the main report page Next Character"
+}

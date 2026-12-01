@@ -1,0 +1,23 @@
+{
+  "slug": "escad",
+  "route": "/characters/escad",
+  "title": "Warrior Escad",
+  "displayName": "Escad",
+  "faction": "Indistinct",
+  "factionColor": "#94a3b8",
+  "element": "Fire",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nfire.gif",
+  "spriteImg": "/assets/characters/escad.gif",
+  "prevChar": {
+    "slug": "aron",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "garland",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Escad</span><br>\n<span style=\"color: #94a3b8\" class=\"wiki-display-text\">Indistinct</span><br><br>\n<img src=\"/assets/characters/nfire.gif\" loading=\"lazy\" alt=\"nfire\"></td><td></td><td>\n<img src=\"/assets/characters/escad.gif\" loading=\"lazy\" alt=\"escad\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nEscad is a powerful swordsman who is known throughout his native land for his \ncourage, skill, and ego to match.  While he is sometimes a bit overconfident\nabout his abilities, he has a good heart and is very loyal to and protective\nof his friends.  He is from a region called the Gato Grottoes, which is a \nsacred place in his homeland.  <br><br>\nOne of his best friends while growing up was a priestess named Matilda.  \nMatilda somehow fell in love with a demon named Irwin (who also grew up with\nEscad and Matilda), who eventually began to drain her life energy.  As a \nresult, she aged rapidly as her life force started to decay.  While Matilda \nhad no problem with this, Escad was enraged by the actions of Irwin--he vowed \nrevenge against the demon, despite pleas from Matilda to forgive and forget.\n<br><br>\nThus began Escad's mission to kill Irwin.  It was very difficult for him at \nfirst, because Irwin had the help of the faeries, who also hated the human \nrace.  Eventually Escad met up with a hero of legend whose name was lost in \nthe passage of time, and he was able to achieve his goal after a long and \nhard fight.<br><br>\nCurrently he is among the hero's comrades, assisting the hero in the daunting \ntask of restoring order to the land.\n<br><br><hr><br><br>\n<a href=\"/characters/aron\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/garland\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n\n\n</span>",
+  "excerpt": "Escad Indistinct Escad is a powerful swordsman who is known throughout his native land for his courage, skill, and ego to match. While he is sometimes a bit overconfident about his abilities, he has a good heart and is v",
+  "plainText": "Escad Indistinct Escad is a powerful swordsman who is known throughout his native land for his courage, skill, and ego to match. While he is sometimes a bit overconfident about his abilities, he has a good heart and is very loyal to and protective of his friends. He is from a region called the Gato Grottoes, which is a sacred place in his homeland. One of his best friends while growing up was a priestess named Matilda. Matilda somehow fell in love with a demon named Irwin (who also grew up with Escad and Matilda), who eventually began to drain her life energy. As a result, she aged rapidly as her life force started to decay. While Matilda had no problem with this, Escad was enraged by the actions of Irwin--he vowed revenge against the demon, despite pleas from Matilda to forgive and forget. Thus began Escad's mission to kill Irwin. It was very difficult for him at first, because Irwin had the help of the faeries, who also hated the human race. Eventually Escad met up with a hero of legend whose name was lost in the passage of time, and he was able to achieve his goal after a long and hard fight. Currently he is among the hero's comrades, assisting the hero in the daunting task of restoring order to the land. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

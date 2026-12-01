@@ -1,0 +1,2035 @@
+{
+  "ability": {
+    "slug": "ability",
+    "route": "/abilities",
+    "title": "Special Abilities In Tactics Ogre",
+    "category": "Database",
+    "group": "Equipment & Magic",
+    "toc": [
+      {
+        "id": "tornado",
+        "label": "Tornado"
+      },
+      {
+        "id": "thunder",
+        "label": "Thunder"
+      },
+      {
+        "id": "crimson",
+        "label": "Crimson"
+      },
+      {
+        "id": "fire",
+        "label": "Fire"
+      },
+      {
+        "id": "dragos",
+        "label": "Dragos"
+      },
+      {
+        "id": "poison",
+        "label": "Poison"
+      },
+      {
+        "id": "petrify",
+        "label": "Petrify"
+      },
+      {
+        "id": "spiral",
+        "label": "Spiral"
+      },
+      {
+        "id": "ice",
+        "label": "Ice"
+      },
+      {
+        "id": "banish",
+        "label": "Banish"
+      },
+      {
+        "id": "holybolt",
+        "label": "HolyBolt"
+      },
+      {
+        "id": "jihad",
+        "label": "Jihad"
+      },
+      {
+        "id": "abyss",
+        "label": "Abyss"
+      },
+      {
+        "id": "toxic",
+        "label": "Toxic"
+      },
+      {
+        "id": "evileyes",
+        "label": "EvilEyes"
+      },
+      {
+        "id": "eddy",
+        "label": "Eddy"
+      },
+      {
+        "id": "typhoon",
+        "label": "Typhoon"
+      },
+      {
+        "id": "cariban",
+        "label": "Cariban"
+      },
+      {
+        "id": "summon-e",
+        "label": "Summon-E"
+      },
+      {
+        "id": "summon-h",
+        "label": "Summon-H"
+      },
+      {
+        "id": "summon-z",
+        "label": "Summon-Z"
+      },
+      {
+        "id": "summon-b",
+        "label": "Summon-B"
+      },
+      {
+        "id": "summon-g",
+        "label": "Summon-G"
+      },
+      {
+        "id": "summon-i",
+        "label": "Summon-I"
+      },
+      {
+        "id": "summon-a",
+        "label": "Summon-A"
+      },
+      {
+        "id": "pray-h",
+        "label": "Pray-H"
+      },
+      {
+        "id": "pray-z",
+        "label": "Pray-Z"
+      },
+      {
+        "id": "pray-b",
+        "label": "Pray-B"
+      },
+      {
+        "id": "pray-g",
+        "label": "Pray-G"
+      },
+      {
+        "id": "fudo",
+        "label": "Fudo"
+      },
+      {
+        "id": "agony",
+        "label": "Agony"
+      },
+      {
+        "id": "dracul",
+        "label": "Dracul"
+      },
+      {
+        "id": "relic",
+        "label": "Relic"
+      },
+      {
+        "id": "rampower",
+        "label": "RamPower"
+      },
+      {
+        "id": "devilcry",
+        "label": "DevilCry"
+      },
+      {
+        "id": "soulwave",
+        "label": "SoulWave"
+      },
+      {
+        "id": "firewave",
+        "label": "FireWave"
+      },
+      {
+        "id": "megabolt",
+        "label": "MegaBolt"
+      },
+      {
+        "id": "rage",
+        "label": "Rage"
+      },
+      {
+        "id": "reaper",
+        "label": "Reaper"
+      },
+      {
+        "id": "avenger",
+        "label": "Avenger"
+      },
+      {
+        "id": "venom",
+        "label": "Venom"
+      },
+      {
+        "id": "riotburn",
+        "label": "RiotBurn"
+      },
+      {
+        "id": "thundax",
+        "label": "Thundax"
+      },
+      {
+        "id": "evilrose",
+        "label": "EvilRose"
+      },
+      {
+        "id": "darkcell",
+        "label": "DarkCell"
+      },
+      {
+        "id": "oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "50heal",
+        "label": "50 Heal"
+      },
+      {
+        "id": "100heal",
+        "label": "100 Heal"
+      },
+      {
+        "id": "150heal",
+        "label": "150 Heal"
+      },
+      {
+        "id": "maxheal",
+        "label": "Max Heal"
+      },
+      {
+        "id": "25mp",
+        "label": "25 MP"
+      },
+      {
+        "id": "50mp",
+        "label": "50 MP"
+      },
+      {
+        "id": "100mp",
+        "label": "100 MP"
+      },
+      {
+        "id": "maxmp",
+        "label": "Max MP"
+      },
+      {
+        "id": "restore",
+        "label": "Restore"
+      },
+      {
+        "id": "100percent",
+        "label": "100%"
+      },
+      {
+        "id": "revive",
+        "label": "Revive"
+      },
+      {
+        "id": "antidote",
+        "label": "Antidote"
+      },
+      {
+        "id": "ambrosia",
+        "label": "Ambrosia"
+      },
+      {
+        "id": "awake",
+        "label": "Awake"
+      },
+      {
+        "id": "remedy",
+        "label": "Remedy"
+      },
+      {
+        "id": "double",
+        "label": "Double"
+      },
+      {
+        "id": "bodygrab",
+        "label": "BodyGrab"
+      },
+      {
+        "id": "windshot",
+        "label": "WindShot"
+      },
+      {
+        "id": "glowball",
+        "label": "GlowBall"
+      },
+      {
+        "id": "x-zone",
+        "label": "X-Zone"
+      },
+      {
+        "id": "hazard",
+        "label": "Hazard"
+      },
+      {
+        "id": "calmsong",
+        "label": "CalmSong"
+      },
+      {
+        "id": "sadsong",
+        "label": "SadSong"
+      },
+      {
+        "id": "cutekiss",
+        "label": "CuteKiss"
+      },
+      {
+        "id": "deepkiss",
+        "label": "DeepKiss"
+      },
+      {
+        "id": "lifesuck",
+        "label": "LifeSuck"
+      },
+      {
+        "id": "prophecy",
+        "label": "Prophecy"
+      },
+      {
+        "id": "pumpkin",
+        "label": "Pumpkin"
+      },
+      {
+        "id": "brainfry",
+        "label": "BrainFry"
+      },
+      {
+        "id": "yasaiwar",
+        "label": "YasaiWar"
+      },
+      {
+        "id": "squash-x",
+        "label": "Squash-X"
+      },
+      {
+        "id": "colicdio",
+        "label": "ColicDio"
+      },
+      {
+        "id": "exdio",
+        "label": "Ex Dio"
+      },
+      {
+        "id": "torutos",
+        "label": "Torutos"
+      },
+      {
+        "id": "derupt",
+        "label": "Derupt"
+      },
+      {
+        "id": "pondors",
+        "label": "Pondors"
+      },
+      {
+        "id": "kusogaki",
+        "label": "Kusogaki"
+      },
+      {
+        "id": "radius",
+        "label": "Radius"
+      },
+      {
+        "id": "umbra",
+        "label": "Umbra"
+      },
+      {
+        "id": "strup",
+        "label": "STR Up"
+      },
+      {
+        "id": "vitup",
+        "label": "VIT Up"
+      },
+      {
+        "id": "intup",
+        "label": "INT Up"
+      },
+      {
+        "id": "menup",
+        "label": "MEN Up"
+      },
+      {
+        "id": "quit",
+        "label": "Quit"
+      }
+    ],
+    "excerpt": "Tactics Ogre Special Ability Guide Oz: In addition to weapons, armor, magic, and items, certain characters in Tactics Ogre have special abilities that they can use in battle. Some abilities cost their"
+  },
+  "academy": {
+    "slug": "academy",
+    "route": "/academy",
+    "title": "The Academy",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [],
+    "excerpt": "Leonard: Welcome. I'm your personal trainer, Leonard. In Tactics Ogre, there are a large number of classes. Here is where you can learn about the different classes available and their strengths, so th"
+  },
+  "advanced": {
+    "slug": "advanced",
+    "route": "/academy/advanced",
+    "title": "Advanced Male Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-dragoon",
+        "label": "Dragoon"
+      },
+      {
+        "id": "class-sword-master",
+        "label": "Sword Master"
+      },
+      {
+        "id": "class-terror-knight",
+        "label": "Terror Knight"
+      },
+      {
+        "id": "class-warlock",
+        "label": "Warlock"
+      },
+      {
+        "id": "class-exorcist",
+        "label": "Exorcist"
+      },
+      {
+        "id": "class-gunner",
+        "label": "Gunner"
+      }
+    ],
+    "excerpt": "Advanced Male Classes Lans: Hello. I am Lans Hamilton, the Holy Knight of Zenobia. Once you've trained for a while as basic classes, you'll be strong enough to upgrade to the more advanced classes. Yo"
+  },
+  "arena": {
+    "slug": "arena",
+    "route": "/arena",
+    "title": "Winner's Arena",
+    "category": "Lore",
+    "group": "Winner's Arena",
+    "toc": [],
+    "excerpt": "The Winner's Arena Chris: Welcome to the Winner's Arena, the place which is dedicated to the people who are witty enough to identify the Mystery Characters that appear from time to time in the Warren "
+  },
+  "armor": {
+    "slug": "armor",
+    "route": "/armor",
+    "title": "Tactics Ogre Armor",
+    "category": "Database",
+    "group": "Equipment & Magic",
+    "toc": [
+      {
+        "id": "armor",
+        "label": "Armor"
+      },
+      {
+        "id": "robes",
+        "label": "Robes"
+      },
+      {
+        "id": "helmets",
+        "label": "Helmets"
+      },
+      {
+        "id": "necklaces",
+        "label": "Necklaces"
+      },
+      {
+        "id": "boots",
+        "label": "Boots"
+      },
+      {
+        "id": "shields",
+        "label": "Shields"
+      },
+      {
+        "id": "gauntlets",
+        "label": "Gauntlets"
+      },
+      {
+        "id": "rings",
+        "label": "Rings"
+      }
+    ],
+    "excerpt": "Tactics Ogre Armor Guide Volac: They say that the best offense is a good defense. I heard that somewhere... Anyway, I will educate you about the various types of armor that are available to be used in"
+  },
+  "author": {
+    "slug": "author",
+    "route": "/author",
+    "title": "About The Author",
+    "category": "Meta",
+    "group": "FAQ & Info",
+    "toc": [],
+    "excerpt": "Welcome to the \"About Me\" page! I am Chris Gonzalez, the author of http://luct.tacticsogre.com. As its title implies, the purpose of this section is to give you an idea of who I am--it is aimed to ser"
+  },
+  "bacrum": {
+    "slug": "bacrum",
+    "route": "/treasure/bacrum",
+    "title": "Valeria: The Bacrum Region",
+    "category": "Treasure",
+    "group": "Valeria Regions",
+    "toc": [
+      {
+        "id": "sfiduc",
+        "label": "South FiducNote: This is the site of a story battle in Chapter..."
+      },
+      {
+        "id": "wfiduc",
+        "label": "West Fiduc"
+      },
+      {
+        "id": "lanbees",
+        "label": "Lanbees Hill"
+      },
+      {
+        "id": "yomlahaba",
+        "label": "Yomlahaba Ravine"
+      },
+      {
+        "id": "william",
+        "label": "William City"
+      },
+      {
+        "id": "gerdo",
+        "label": "Fort Gerdo"
+      },
+      {
+        "id": "banisha",
+        "label": "Banisha Castle Entrance"
+      },
+      {
+        "id": "boulder",
+        "label": "Boulder Desert"
+      },
+      {
+        "id": "heigm",
+        "label": "South HeigmNote: This is the site of a story battle in Chapter..."
+      },
+      {
+        "id": "grimby",
+        "label": "Grimby City"
+      },
+      {
+        "id": "gekko",
+        "label": "Fort Gekko"
+      },
+      {
+        "id": "nimuraba",
+        "label": "Nimuraba Forest"
+      }
+    ],
+    "excerpt": "The Bacrum Region Branta: I don't know why you would think that someone of my status would help someone like you, but since you're here, allow me to show you my domain--the beautiful country of Bacrum"
+  },
+  "basic": {
+    "slug": "basic",
+    "route": "/academy/basic",
+    "title": "Basic Male Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-soldier",
+        "label": "Soldier"
+      },
+      {
+        "id": "class-ninja",
+        "label": "Ninja"
+      },
+      {
+        "id": "class-beast-tamer",
+        "label": "Beast Tamer"
+      },
+      {
+        "id": "class-knight",
+        "label": "Knight"
+      },
+      {
+        "id": "class-wizard",
+        "label": "Wizard"
+      },
+      {
+        "id": "class-berzerker",
+        "label": "Berzerker"
+      }
+    ],
+    "excerpt": "Basic Male Classes Canopus: How's it going? I'm Canopus, the Wind Rider. In a way, the most critical point in your training will be the very beginning. Screw up, and you'll really regret it later! So "
+  },
+  "beast": {
+    "slug": "beast",
+    "route": "/academy/beast",
+    "title": "Beast Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-gryphon",
+        "label": "Gryphon"
+      }
+    ],
+    "excerpt": "Beast Classes Ganb: On this page you'll find descriptions of the Beast Classes, along with other non-dragon L-size classes. Here is a little reminder in case you forgot what's going on. Please note th"
+  },
+  "death": {
+    "slug": "death",
+    "route": "/death",
+    "title": "Necromancer Nybbas's Realm of Death",
+    "category": "Secrets",
+    "group": "Realm of Death",
+    "toc": [
+      {
+        "id": "chapter-one",
+        "label": "Chapter One"
+      },
+      {
+        "id": "chapter-two-chaos-route",
+        "label": "Chapter Two, Chaos Route"
+      },
+      {
+        "id": "chapter-two-law-route",
+        "label": "Chapter Two, Law Route"
+      },
+      {
+        "id": "chapter-three-chaos-route",
+        "label": "Chapter Three, Chaos Route"
+      },
+      {
+        "id": "chapter-three-neutral-route",
+        "label": "Chapter Three, Neutral Route"
+      },
+      {
+        "id": "chapter-three-law-route",
+        "label": "Chapter Three, Law Route"
+      },
+      {
+        "id": "chapter-four",
+        "label": "Chapter Four"
+      }
+    ],
+    "excerpt": "Necromancer Nybbas's Realm of Death Nybbas: Ah! So glad you could join me. In case you don't quite have the ideas behind Necromancy down, I'll explain them to you. Basically, my goal in experimenting "
+  },
+  "dojo": {
+    "slug": "dojo",
+    "route": "/dojo",
+    "title": "Training Dojo",
+    "category": "Secrets",
+    "group": "Codes & Dojo",
+    "toc": [
+      {
+        "id": "training-dojo",
+        "label": "Training Dojo"
+      }
+    ],
+    "excerpt": "Training Dojo Wiegraf: Have you ever wondered about what the best way to train your characters is? I'm sure you have, as I and probably everyone else who has played Tactics Ogre long enough to care ha"
+  },
+  "dragon": {
+    "slug": "dragon",
+    "route": "/academy/dragon",
+    "title": "Dragon Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-earth-dragon",
+        "label": "Earth Dragon"
+      },
+      {
+        "id": "class-red-dragon",
+        "label": "Red Dragon"
+      },
+      {
+        "id": "class-blue-dragon",
+        "label": "Blue Dragon"
+      },
+      {
+        "id": "class-thunder-dragon",
+        "label": "Thunder Dragon"
+      },
+      {
+        "id": "class-white-dragon",
+        "label": "White Dragon"
+      },
+      {
+        "id": "class-black-dragon",
+        "label": "Black Dragon"
+      },
+      {
+        "id": "class-holy-dragon",
+        "label": "Holy Dragon"
+      },
+      {
+        "id": "class-tiamat",
+        "label": "Tiamat"
+      },
+      {
+        "id": "class-hydra",
+        "label": "Hydra"
+      }
+    ],
+    "excerpt": "Dragon Classes Oxyones: Hello! I'm Oxyones Lavin, a master Dragon Tamer from Bask Village. I've tamed some tough dragons, and I will share my knowledge of the Dragon Classes with you. Here's a quick b"
+  },
+  "eden": {
+    "slug": "eden",
+    "route": "/walkthrough/eden",
+    "title": "Eden Guide",
+    "category": "Walkthrough",
+    "group": "Dungeons",
+    "toc": [
+      {
+        "id": "2F",
+        "label": "2F: Water Snake Spine"
+      },
+      {
+        "id": "3F",
+        "label": "3F: Fisted Man"
+      },
+      {
+        "id": "4F",
+        "label": "4F: Stomping Woman"
+      },
+      {
+        "id": "5F",
+        "label": "5F: Jewel Tear"
+      },
+      {
+        "id": "6F",
+        "label": "6F: Blue Loop"
+      },
+      {
+        "id": "7F",
+        "label": "7F: Hair in the Wind"
+      },
+      {
+        "id": "8F",
+        "label": "8F: Orgasmic Dream"
+      },
+      {
+        "id": "9F",
+        "label": "9F: Wine Altar"
+      },
+      {
+        "id": "10F",
+        "label": "10F: Honeymoon"
+      },
+      {
+        "id": "11F",
+        "label": "11F: Growling Bastard"
+      },
+      {
+        "id": "12F",
+        "label": "12F: Red Loop"
+      },
+      {
+        "id": "13F",
+        "label": "13F: Color of Time"
+      },
+      {
+        "id": "14F",
+        "label": "14F: Loyal Room"
+      },
+      {
+        "id": "15F",
+        "label": "15F: Star Gazer"
+      },
+      {
+        "id": "16F",
+        "label": "16F: Black Loop"
+      },
+      {
+        "id": "17F",
+        "label": "17F: White Loop"
+      },
+      {
+        "id": "18F",
+        "label": "18F: Heaven and Hell"
+      }
+    ],
+    "excerpt": "The Eden Guide Payton: You've done quite well to make it this far! You're nearing the home stretches of the game, and it is more important than ever that you defeat the Dark Knights here at Eden. Of c"
+  },
+  "fadvanced": {
+    "slug": "fadvanced",
+    "route": "/academy/fadvanced",
+    "title": "Advanced Female Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-priest",
+        "label": "Priest"
+      },
+      {
+        "id": "class-valkyrie",
+        "label": "Valkyrie"
+      },
+      {
+        "id": "class-siren",
+        "label": "Siren"
+      },
+      {
+        "id": "class-dragon-tamer",
+        "label": "Dragon Tamer"
+      }
+    ],
+    "excerpt": "Advanced Female Classes Guildus: Hello...ladies! I get to explain to you what you can become once you've trained for a while in the basic ranks. There are some tough-ass females on this page! Men, fee"
+  },
+  "faq": {
+    "slug": "faq",
+    "route": "/faq",
+    "title": "Frequently Asked Questions",
+    "category": "Meta",
+    "group": "FAQ & Info",
+    "toc": [],
+    "excerpt": "Radlum: Here, we'll take a look at some of the questions that are not necessarily related to gameplay, but are still asked frequently by Tactics Ogre players. If you know of any questions that should "
+  },
+  "fbasic": {
+    "slug": "fbasic",
+    "route": "/academy/fbasic",
+    "title": "Basic Female Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-amazon",
+        "label": "Amazon"
+      },
+      {
+        "id": "class-cleric",
+        "label": "Cleric"
+      },
+      {
+        "id": "class-witch",
+        "label": "Witch"
+      },
+      {
+        "id": "class-archer",
+        "label": "Archer"
+      }
+    ],
+    "excerpt": "Basic Female Classes Mildain: Hello--I'm Mildain Walhorn, a Zenobian Knight. I'm pleased to make your acquaintance. I will explain the basic female classes to you, so that you can get the most out of "
+  },
+  "four": {
+    "slug": "four",
+    "route": "/walkthrough/four",
+    "title": "Chapter Four",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene41",
+        "label": "Scene 41: Heigm Castle"
+      },
+      {
+        "id": "scene42",
+        "label": "Scene 42: Fiduc Castle"
+      },
+      {
+        "id": "scenenu",
+        "label": "Scene Nu: Amorika Castle"
+      },
+      {
+        "id": "scene43",
+        "label": "Scene 43: Vahanna Plateau"
+      },
+      {
+        "id": "scene44",
+        "label": "Scene 44: Brigantes Castle"
+      },
+      {
+        "id": "scene45",
+        "label": "Scene 45: Mount Hedon"
+      },
+      {
+        "id": "scene46",
+        "label": "Scene 46: Banhamuba Shrine"
+      },
+      {
+        "id": "scene47",
+        "label": "Scene 47: Heigm Castle"
+      },
+      {
+        "id": "scene48",
+        "label": "Scene 48: Fiduc Castle"
+      },
+      {
+        "id": "scenemu",
+        "label": "Scene Mu: Baramus"
+      },
+      {
+        "id": "scenetau",
+        "label": "Scene Tau: Fort Kadoriga"
+      },
+      {
+        "id": "scenezeta",
+        "label": "Scene Zeta: Griate"
+      },
+      {
+        "id": "scenesigma",
+        "label": "Scene Sigma: The Hell Gate Sidequest"
+      },
+      {
+        "id": "scenerho",
+        "label": "Scene Rho: Brumor Plateau"
+      },
+      {
+        "id": "scenegemma",
+        "label": "Scene Gemma: Amorika"
+      },
+      {
+        "id": "scene49",
+        "label": "Scene 49: Lanbees Hill"
+      },
+      {
+        "id": "scene50",
+        "label": "Scene 50: Banisha Castle"
+      },
+      {
+        "id": "scene51",
+        "label": "Scene 51: Fiduc Castle"
+      },
+      {
+        "id": "sceneiota",
+        "label": "Scene Iota: Grimby City"
+      },
+      {
+        "id": "scenexi",
+        "label": "Scene Xi: Nimuraba Forest"
+      },
+      {
+        "id": "sceneeta",
+        "label": "Scene Eta: Coritani Castle"
+      },
+      {
+        "id": "scenepsi",
+        "label": "Scene Psi: Fort Damsa"
+      },
+      {
+        "id": "scenephi",
+        "label": "Scene Phi: Fort Bodo"
+      },
+      {
+        "id": "sceneupsilon",
+        "label": "Scene Upsilon: Fort Gerdo"
+      },
+      {
+        "id": "scenepi",
+        "label": "Scene Pi: Fort Gekko"
+      },
+      {
+        "id": "scene52",
+        "label": "Scene 52: Yomlahaba Ravine"
+      },
+      {
+        "id": "scene53",
+        "label": "Scene 53: William City"
+      },
+      {
+        "id": "scenechi",
+        "label": "Scene Chi: Fiduc Castle"
+      },
+      {
+        "id": "sceneomega",
+        "label": "Scene Omega: Boulder Desert"
+      },
+      {
+        "id": "scene54",
+        "label": "Scene 54: Heigm Castle"
+      },
+      {
+        "id": "scene55",
+        "label": "Scene 55: Heigm Castle"
+      },
+      {
+        "id": "scenelambda",
+        "label": "Scene Lambda: Krizar"
+      },
+      {
+        "id": "scene56",
+        "label": "Scene 56: Eden"
+      },
+      {
+        "id": "scene57",
+        "label": "Scene 57: Beyond Eden"
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame"
+      }
+    ],
+    "excerpt": "Chapter Four: Hand in Hand Table of Contents Introduction Scene 48: Fiduc Castle Scene 51: Fiduc Castle Scene 53: William City Scene 41: Heigm Castle Scene Mu: Baramus Scene Iota: Grimby City Scene Ch"
+  },
+  "gargastan": {
+    "slug": "gargastan",
+    "route": "/treasure/gargastan",
+    "title": "Valeria: The Gargastan Region",
+    "category": "Treasure",
+    "group": "Valeria Regions",
+    "toc": [
+      {
+        "id": "zodo",
+        "label": "Zodo Marsh"
+      },
+      {
+        "id": "rime",
+        "label": "RimeNote: This map is the site of a story battle in Chapter 1-..."
+      },
+      {
+        "id": "ashton",
+        "label": "Ashton"
+      },
+      {
+        "id": "coritani",
+        "label": "Coritani Castle"
+      },
+      {
+        "id": "wyoburi",
+        "label": "Wyoburi Volcano"
+      },
+      {
+        "id": "hedon",
+        "label": "Mount Hedon"
+      },
+      {
+        "id": "vahanna",
+        "label": "Vahanna Plateau"
+      },
+      {
+        "id": "swanzi",
+        "label": "Swanzi Forest"
+      },
+      {
+        "id": "damsa",
+        "label": "Fort Damsa"
+      },
+      {
+        "id": "bodo",
+        "label": "Fort Bodo"
+      },
+      {
+        "id": "sbrigantes",
+        "label": "South BrigantesNote: This map is the site of story battles in ..."
+      },
+      {
+        "id": "wbrigantes",
+        "label": "West Brigantes"
+      }
+    ],
+    "excerpt": "The Gargastan Region Barbatos: In this section, you'll find some information about the various areas of the Gargastan region of Valeria. Hidden treasure locations will be pointed out on the maps; unde"
+  },
+  "hell": {
+    "slug": "hell",
+    "route": "/walkthrough/hell",
+    "title": "Valeria: The Hell Gate Guide",
+    "category": "Walkthrough",
+    "group": "Dungeons",
+    "toc": [
+      {
+        "id": "hell-b1",
+        "label": "Hell Gate B1"
+      },
+      {
+        "id": "hell-b2",
+        "label": "Hell Gate B2"
+      },
+      {
+        "id": "hell-b3",
+        "label": "Hell Gate B3"
+      },
+      {
+        "id": "hell-b4",
+        "label": "Hell Gate B4 (Law and Chaos Routes)"
+      },
+      {
+        "id": "hell-b5",
+        "label": "Hell Gate B5"
+      },
+      {
+        "id": "hell-b6",
+        "label": "Hell Gate B6"
+      },
+      {
+        "id": "hell-b10",
+        "label": "Hell Gate B10"
+      },
+      {
+        "id": "hell-b15",
+        "label": "Hell Gate B15"
+      },
+      {
+        "id": "hell-b20",
+        "label": "Hell Gate B20"
+      },
+      {
+        "id": "hell-b25",
+        "label": "Hell Gate B25"
+      },
+      {
+        "id": "hell-b30",
+        "label": "Hell Gate B30"
+      },
+      {
+        "id": "hell-b35",
+        "label": "Hell Gate B35"
+      },
+      {
+        "id": "hell-b40",
+        "label": "Hell Gate B40"
+      },
+      {
+        "id": "hell-b45",
+        "label": "Hell Gate B45"
+      },
+      {
+        "id": "hell-b50",
+        "label": "Hell Gate B50"
+      },
+      {
+        "id": "hell-b55",
+        "label": "Hell Gate B55"
+      },
+      {
+        "id": "hell-b60",
+        "label": "Hell Gate B60"
+      },
+      {
+        "id": "hell-b65",
+        "label": "Hell Gate B65"
+      },
+      {
+        "id": "hell-b70",
+        "label": "Hell Gate B70"
+      },
+      {
+        "id": "hell-b75",
+        "label": "Hell Gate B75"
+      },
+      {
+        "id": "hell-b80",
+        "label": "Hell Gate B80"
+      },
+      {
+        "id": "hell-b85",
+        "label": "Hell Gate B85"
+      },
+      {
+        "id": "hell-b90",
+        "label": "Hell Gate B90"
+      },
+      {
+        "id": "hell-b95",
+        "label": "Hell Gate B95"
+      }
+    ],
+    "excerpt": "The Hell Gate Guide Blacmore: Now that you've made it to Hell Gate, the real fun begins! Hell Gate is a shrine dedicated to the Dark God Asmodeus, and all of his disciples go there to seek enlightenme"
+  },
+  "home": {
+    "slug": "home",
+    "route": "/",
+    "title": "Tactics Ogre: Let Us Cling Together",
+    "category": "Overview",
+    "group": "Home",
+    "toc": [],
+    "excerpt": "Tactics Ogre Let Us Cling Together Chris: In case you're wondering, yes this is \"that one Princeton guy's site.\" Many thanks to Austin and Landon, the owners of www.tacticsogre.com, for providing a ho"
+  },
+  "inquisition": {
+    "slug": "inquisition",
+    "route": "/inquisition",
+    "title": "The Divine Inquisition",
+    "category": "Mechanics",
+    "group": "Character Creation",
+    "toc": [],
+    "excerpt": "The Divine Inquisition Hahnela: I welcome you, great Chosen One who is going to save the land of Valeria. In this section, my goal is to help you develop a better understanding of how your responses t"
+  },
+  "item": {
+    "slug": "item",
+    "route": "/items",
+    "title": "Tactics Ogre Items",
+    "category": "Database",
+    "group": "Equipment & Magic",
+    "toc": [],
+    "excerpt": "Tactics Ogre Item Guide Andoras: As I'm sure you can imagine, there are numerous items that you can obtain throughout the game of Tactics Ogre. To assist you I have compiled a list of the items you ca"
+  },
+  "links": {
+    "slug": "links",
+    "route": "/links",
+    "title": "Links",
+    "category": "Meta",
+    "group": "FAQ & Info",
+    "toc": [],
+    "excerpt": "T T Tactics Ogre-Related Websites Tactics Ogre - Wikipedia - Wikipedia page Tactics Ogre: Let Us Cling Together/Gallery | Ogre Battle Saga Wiki | Fandom - contains official artwork for the game Tactic"
+  },
+  "magic": {
+    "slug": "magic",
+    "route": "/magic",
+    "title": "Tactics Ogre Magic",
+    "category": "Database",
+    "group": "Equipment & Magic",
+    "toc": [
+      {
+        "id": "zoshonell-s-magic",
+        "label": "Zoshonell's Magic"
+      },
+      {
+        "id": "bartha-s-magic",
+        "label": "Bartha's Magic"
+      },
+      {
+        "id": "gurza-s-magic",
+        "label": "Gurza's Magic"
+      },
+      {
+        "id": "hahnela-s-magic",
+        "label": "Hahnela's Magic"
+      },
+      {
+        "id": "ishtar-s-magic",
+        "label": "Ishtar's Magic"
+      },
+      {
+        "id": "asmodeus-s-magic",
+        "label": "Asmodeus's Magic"
+      },
+      {
+        "id": "dragon-magic",
+        "label": "Dragon Magic"
+      }
+    ],
+    "excerpt": "Tactics Ogre Magic Guide Ozma: I probably shouldn't be helping you, but what the hell...let's go over the various spells that you will come across in Tactics Ogre. But first, let's cover the basics. T"
+  },
+  "misc": {
+    "slug": "misc",
+    "route": "/academy/misc",
+    "title": "Miscellaneous Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-faerie",
+        "label": "Faerie"
+      },
+      {
+        "id": "class-gremlin",
+        "label": "Gremlin"
+      },
+      {
+        "id": "class-lizard-man",
+        "label": "Lizard Man"
+      },
+      {
+        "id": "class-hawk-man",
+        "label": "Hawk Man"
+      },
+      {
+        "id": "class-gorgon",
+        "label": "Gorgon"
+      },
+      {
+        "id": "class-goblin",
+        "label": "Goblin"
+      },
+      {
+        "id": "class-pumpkin-head",
+        "label": "Pumpkin Head"
+      },
+      {
+        "id": "class-ghost",
+        "label": "Ghost"
+      },
+      {
+        "id": "class-skeleton",
+        "label": "Skeleton"
+      }
+    ],
+    "excerpt": "Miscellaneous Classes Presance: Greetings. I'm Donald Presance, a Walstanian priest. As you train to be great male and female warriors, it is easy to overlook some of the other classes. However, in Go"
+  },
+  "mystery": {
+    "slug": "mystery",
+    "route": "/mystery",
+    "title": "Unsolved Mysteries...",
+    "category": "Lore",
+    "group": "Mystery Contest",
+    "toc": [],
+    "excerpt": "Unsolved Mysteries Forcas: Welcome. I am Forcas Rhende, a graduate of the Bacrum Military Academy and former member of the Valeria Liberation Front. In this section, various phenomena of Tactics Ogre "
+  },
+  "ogreshark": {
+    "slug": "ogreshark",
+    "route": "/ogreshark",
+    "title": "GameShark And Tactics Ogre",
+    "category": "Secrets",
+    "group": "Codes & Dojo",
+    "toc": [],
+    "excerpt": "GameShark Section Chris: For the sake of improving this guide even more, I've decided to add a section that is dedicated to using the GameShark with Tactics Ogre. Just when you thought that you had do"
+  },
+  "one": {
+    "slug": "one",
+    "route": "/walkthrough/one",
+    "title": "Chapter One",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene1",
+        "label": "Scene 1: Griate"
+      },
+      {
+        "id": "scene2",
+        "label": "Scene 2: Amorika Castle"
+      },
+      {
+        "id": "scene3",
+        "label": "Scene 3: Tanmas Hill"
+      },
+      {
+        "id": "scene4",
+        "label": "Scene 4: Krizar"
+      },
+      {
+        "id": "scenealpha",
+        "label": "Scene Alpha: Fort Kadoriga"
+      },
+      {
+        "id": "scene5",
+        "label": "Scene 5: Amorika"
+      },
+      {
+        "id": "scene6",
+        "label": "Scene 6: Gruborza Plains"
+      },
+      {
+        "id": "scene7",
+        "label": "Scene 7: Rime"
+      },
+      {
+        "id": "scene8",
+        "label": "Scene 8: Fiduc Castle"
+      },
+      {
+        "id": "scene9",
+        "label": "Scene 9: Amorika Castle"
+      },
+      {
+        "id": "scene10",
+        "label": "Scene 10: Bordo Lakeside"
+      },
+      {
+        "id": "scene11",
+        "label": "Scene 11: Zodo Marsh"
+      },
+      {
+        "id": "scene12",
+        "label": "Scene 12: Baramus"
+      }
+    ],
+    "excerpt": "Chapter One: Are you telling me to stain my hands? Table of Contents Introduction Scene 6: Gruborza Plains Scene 1: Griate Scene 7: Rime Scene 2: Amorika Castle Scene 8: Fiduc Castle Scene 3: Tanmas H"
+  },
+  "par": {
+    "slug": "par",
+    "route": "/par",
+    "title": "Tactics Ogre PAR Codes",
+    "category": "Secrets",
+    "group": "Codes & Dojo",
+    "toc": [],
+    "excerpt": "Pro Action Replay (PAR) Codes Camus: Greetings to you, lords and ladies. PAR is the equivalent to GameShark for Super Famicom games--it is similar to Game Genie for Super Nintendo games. Some time ago"
+  },
+  "report": {
+    "slug": "report",
+    "route": "/report",
+    "title": "The Warren Report",
+    "category": "Lore",
+    "group": "Warren Report",
+    "toc": [
+      {
+        "id": "characters",
+        "label": "Characters"
+      },
+      {
+        "id": "mystery-characters",
+        "label": "Mystery Characters"
+      }
+    ],
+    "excerpt": "The Warren Report Warren: Greetings. I am Warren Moon, and the general reporter for Tactics Ogre. In this report, you will find information on all kinds of characters, even ones that aren't normally l"
+  },
+  "restricted": {
+    "slug": "restricted",
+    "route": "/academy/restricted",
+    "title": "Restricted Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-templar-knight",
+        "label": "Templar Knight"
+      }
+    ],
+    "excerpt": "Restricted Classes Tristan: Greetings, brave warrior--in this section we will look at some of the \"restricted\" classes in Tactics Ogre. These classes are not normally accessible to you; in fact, you c"
+  },
+  "special": {
+    "slug": "special",
+    "route": "/academy/special",
+    "title": "Special Classes",
+    "category": "Academy",
+    "group": "Classes",
+    "toc": [
+      {
+        "id": "class-angel-knight",
+        "label": "Angel Knight"
+      },
+      {
+        "id": "class-lich",
+        "label": "Lich"
+      }
+    ],
+    "excerpt": "Special Classes Deneb: Hello, cutie! On this page, I'll go over some of the Special Classes with you, some of which are attainable and some of which are not. Usually these classes are restricted to a "
+  },
+  "threec": {
+    "slug": "threec",
+    "route": "/walkthrough/threec",
+    "title": "Chapter Three, Chaos Route",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene25",
+        "label": "Scene 25C: Fiduc Castle"
+      },
+      {
+        "id": "scene26",
+        "label": "Scene 26C: Ashton"
+      },
+      {
+        "id": "scene27",
+        "label": "Scene 27C: Zodo Marsh"
+      },
+      {
+        "id": "scene28",
+        "label": "Scene 28C: Coritani Castle"
+      },
+      {
+        "id": "scene29",
+        "label": "Scene 29C: Vahanna Plateau"
+      },
+      {
+        "id": "scene30",
+        "label": "Scene 30: Heigm"
+      },
+      {
+        "id": "scene31",
+        "label": "Scene 31C: Brigantes Castle"
+      },
+      {
+        "id": "scene32",
+        "label": "Scene 32C: Vahanna Plateau"
+      },
+      {
+        "id": "scene33",
+        "label": "Scene 33C: Coritani Castle"
+      },
+      {
+        "id": "scene34",
+        "label": "Scene 34C: Wyoburi Volcano"
+      },
+      {
+        "id": "scene35",
+        "label": "Scene 35C: Griate"
+      },
+      {
+        "id": "scene36",
+        "label": "Scene 36C: Rime"
+      },
+      {
+        "id": "scene37",
+        "label": "Scene 37C: Amorika Castle"
+      },
+      {
+        "id": "scenedelta",
+        "label": "Scene Delta: Fort Bodo"
+      },
+      {
+        "id": "scene38",
+        "label": "Scene 38C: Fiduc Castle"
+      }
+    ],
+    "excerpt": "Chapter Three: Ambition and desire is the motivation. Losers are called dogs and hogs. Table of Contents Introduction Scene 32C: Vahanna Plateau Scene 25C: Fiduc Castle Scene 33C: Coritani Castle Scen"
+  },
+  "threel": {
+    "slug": "threel",
+    "route": "/walkthrough/threel",
+    "title": "Chapter Three, Law Route",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene22",
+        "label": "Scene 22L: Fiduc Castle"
+      },
+      {
+        "id": "scene23",
+        "label": "Scene 23L: Amorika Castle"
+      },
+      {
+        "id": "scenetheta",
+        "label": "Scene Theta: Amorika Castle"
+      },
+      {
+        "id": "scene24",
+        "label": "Scene 24L: Madra Ice Field"
+      },
+      {
+        "id": "scene25",
+        "label": "Scene 25L: Brigantes Castle"
+      },
+      {
+        "id": "scene26",
+        "label": "Scene 26L: Vahanna Plateau"
+      },
+      {
+        "id": "scene27",
+        "label": "Scene 27L: Coritani Castle"
+      },
+      {
+        "id": "scene28",
+        "label": "Scene 28L: Krizar"
+      },
+      {
+        "id": "scene29",
+        "label": "Scene 29L: Return From Coritani"
+      },
+      {
+        "id": "scene30",
+        "label": "Scene 30L: Tanmas Hill"
+      },
+      {
+        "id": "scene31",
+        "label": "Scene 31L: Griate"
+      },
+      {
+        "id": "sceneomnicron",
+        "label": "Scene Omnicron: Fort Bodo"
+      },
+      {
+        "id": "scene32",
+        "label": "Scene 32L: Amorika Castle"
+      },
+      {
+        "id": "scene33",
+        "label": "Scene 33L: Wyoburi Volcano"
+      },
+      {
+        "id": "scene34",
+        "label": "Scene 34L: Heigm"
+      },
+      {
+        "id": "scene35",
+        "label": "Scene 35L: Rime"
+      },
+      {
+        "id": "scene36",
+        "label": "Scene 36L: Fiduc Castle"
+      }
+    ],
+    "excerpt": "Chapter Three: Betrayed Table of Contents Introduction Scene 29L: Return From Coritani Scene 22L: Fiduc Castle Scene 30L: Tanmas Hill Scene 23L: Amorika Castle Scene 31L: Griate Scene Theta: Amorika C"
+  },
+  "threen": {
+    "slug": "threen",
+    "route": "/walkthrough/threen",
+    "title": "Chapter Three, Neutral Route",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene25",
+        "label": "Scene 25N: Fiduc Castle"
+      },
+      {
+        "id": "scene26",
+        "label": "Scene 26N: Amorika Castle"
+      },
+      {
+        "id": "scene27",
+        "label": "Scene 27N: Fort Bodo"
+      },
+      {
+        "id": "scene28",
+        "label": "Scene 28N: Amorika Castle"
+      },
+      {
+        "id": "scene29",
+        "label": "Scene 29N: Tanmas Hill"
+      },
+      {
+        "id": "scenegamma",
+        "label": "Scene Gamma: Krizar"
+      },
+      {
+        "id": "sceneepsilon",
+        "label": "Scene Epsilon: Fort Kadoriga"
+      },
+      {
+        "id": "scene30",
+        "label": "Scene 30N: Ashton"
+      },
+      {
+        "id": "scene31",
+        "label": "Scene 31N: Mount Hedon"
+      },
+      {
+        "id": "scene32",
+        "label": "Scene 32N: Banhamuba Shrine"
+      },
+      {
+        "id": "scene33",
+        "label": "Scene 33N: Fort Damsa"
+      },
+      {
+        "id": "scene34",
+        "label": "Scene 34N: Griate"
+      },
+      {
+        "id": "scene35",
+        "label": "Scene 35N: Amorika Castle"
+      },
+      {
+        "id": "scenekappa",
+        "label": "Scene Kappa: Griate"
+      },
+      {
+        "id": "scene36",
+        "label": "Scene 36N: Coritani Castle"
+      },
+      {
+        "id": "scene37",
+        "label": "Scene 37N: Wyoburi Volcano"
+      },
+      {
+        "id": "scene38",
+        "label": "Scene 38N: Rime"
+      },
+      {
+        "id": "scene39",
+        "label": "Scene 39N: Amorika Castle"
+      },
+      {
+        "id": "scene40",
+        "label": "Scene 40N: Fiduc Castle"
+      }
+    ],
+    "excerpt": "Chapter Three: Could not save him... Table of Contents Introduction Scene 32N: Banhamuba Shrine Scene 25N: Fiduc Castle Scene 33N: Fort Damsa Scene 26N: Amorika Castle Scene 34N: Griate Scene 27N: For"
+  },
+  "tips": {
+    "slug": "tips",
+    "route": "/tips",
+    "title": "Tactics Ogre Random Tips",
+    "category": "Mechanics",
+    "group": "Tips & Tricks",
+    "toc": [
+      {
+        "id": "random-tips-and-tricks-for-tactics-ogre",
+        "label": "Random Tips And Tricks For Tactics Ogre"
+      },
+      {
+        "id": "top",
+        "label": "Top"
+      },
+      {
+        "id": "tips-tricks-and-stuff",
+        "label": "Tips, Tricks, and Stuff"
+      },
+      {
+        "id": "levels",
+        "label": "Gaining Levels For Lazy People"
+      },
+      {
+        "id": "necroretissue",
+        "label": "Necroretissue"
+      },
+      {
+        "id": "equip",
+        "label": "Equip"
+      },
+      {
+        "id": "sisteena",
+        "label": "Sisteena"
+      },
+      {
+        "id": "jenounes",
+        "label": "Jenounes"
+      },
+      {
+        "id": "oxyones",
+        "label": "Oxyones"
+      },
+      {
+        "id": "haboleon",
+        "label": "Haboleon"
+      },
+      {
+        "id": "persuasion",
+        "label": "Persuasion"
+      },
+      {
+        "id": "auction",
+        "label": "Auction"
+      },
+      {
+        "id": "selye",
+        "label": "Selye"
+      },
+      {
+        "id": "shelley",
+        "label": "Shelley"
+      },
+      {
+        "id": "zapan",
+        "label": "Zapan"
+      },
+      {
+        "id": "olivia",
+        "label": "Olivia"
+      },
+      {
+        "id": "hell",
+        "label": "Hell"
+      },
+      {
+        "id": "fireseal",
+        "label": "Fireseal"
+      },
+      {
+        "id": "moruba",
+        "label": "Moruba"
+      },
+      {
+        "id": "rendal",
+        "label": "Rendal"
+      },
+      {
+        "id": "ganb",
+        "label": "Ganb"
+      },
+      {
+        "id": "deneb",
+        "label": "Deneb"
+      },
+      {
+        "id": "shotgun",
+        "label": "Shotgun"
+      },
+      {
+        "id": "dolgare",
+        "label": "Dolgare"
+      }
+    ],
+    "excerpt": "Random Tips And Tricks For Tactics Ogre Vice: Now here's the section that everyone's been waiting for!! Throughout the game of Tactics Ogre, there are many small things that the inexperienced warrior "
+  },
+  "tutorial": {
+    "slug": "tutorial",
+    "route": "/tutorial",
+    "title": "The School, okay?",
+    "category": "Mechanics",
+    "group": "Tutorial",
+    "toc": [],
+    "excerpt": "A Little Tutorial Chris: Here's an explanation of what all of the statistic abbreviations mean and what they do. This measures someone's \"Hit Points,\" or the amount of damage they can take. When someo"
+  },
+  "twoc": {
+    "slug": "twoc",
+    "route": "/walkthrough/twoc",
+    "title": "Chapter Two, Chaos Route",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene13",
+        "label": "Scene 13C: Ashton"
+      },
+      {
+        "id": "scene14",
+        "label": "Scene 14C: Zodo Marsh"
+      },
+      {
+        "id": "scene15",
+        "label": "Scene 15C: Bordo Lakeside"
+      },
+      {
+        "id": "scene16",
+        "label": "Scene 16C: Tanmas Hill"
+      },
+      {
+        "id": "scene17",
+        "label": "Scene 17C: Krizar"
+      },
+      {
+        "id": "scene18",
+        "label": "Scene 18: Fort Kadoriga"
+      },
+      {
+        "id": "scene19",
+        "label": "Scene 19C: Fort Damsa"
+      },
+      {
+        "id": "scene20",
+        "label": "Scene 20C: Griate"
+      },
+      {
+        "id": "scene21",
+        "label": "Scene 21C: Fort Bodo"
+      },
+      {
+        "id": "scenebeta",
+        "label": "Scene Beta: Coritani Castle"
+      },
+      {
+        "id": "scene22",
+        "label": "Scene 22C: Rime"
+      },
+      {
+        "id": "scene23",
+        "label": "Scene 23C: Gruborza Plains"
+      },
+      {
+        "id": "scene24",
+        "label": "Scene 24C: Amorika Castle"
+      }
+    ],
+    "excerpt": "Chapter Two: Just because things don't turn out like you expected, I won't give up. Table of Contents Introduction Scene 19C: Fort Damsa Scene 13C: Ashton Scene 20C: Griate Scene 14C: Zodo Marsh Scene"
+  },
+  "twol": {
+    "slug": "twol",
+    "route": "/walkthrough/twol",
+    "title": "Chapter Two, Law Route",
+    "category": "Walkthrough",
+    "group": "Chapters",
+    "toc": [
+      {
+        "id": "table-of-contents",
+        "label": "Table of Contents"
+      },
+      {
+        "id": "intro",
+        "label": "Introduction"
+      },
+      {
+        "id": "scene13",
+        "label": "Scene 13L: Baramus"
+      },
+      {
+        "id": "scene14",
+        "label": "Scene 14L: Zodo Marsh"
+      },
+      {
+        "id": "scene15",
+        "label": "Scene 15L: Ashton"
+      },
+      {
+        "id": "scene16",
+        "label": "Scene 16L: Fort Kadoriga"
+      },
+      {
+        "id": "scene17",
+        "label": "Scene 17L: Tanmas Hill"
+      },
+      {
+        "id": "scene18",
+        "label": "Scene 18L: Amorika"
+      },
+      {
+        "id": "scene19",
+        "label": "Scene 19L: Gruborza Plains"
+      },
+      {
+        "id": "scene20",
+        "label": "Scene 20L: Rime"
+      },
+      {
+        "id": "scene21",
+        "label": "Scene 21L: Amorika Castle"
+      }
+    ],
+    "excerpt": "Chapter Two: Nobody should blame me Table of Contents Introduction Scene 17L: Tanmas Hill Scene 13L: Baramus Scene 18L: Amorika Castle Scene 14L: Zodo Marsh Scene 19L: Gruborza Plains Scene 15L: Ashto"
+  },
+  "unknown": {
+    "slug": "unknown",
+    "route": "/treasure/unknown",
+    "title": "Valeria: The Unknown Territories",
+    "category": "Treasure",
+    "group": "Valeria Regions",
+    "toc": [
+      {
+        "id": "madra",
+        "label": "Madra Ice Field"
+      },
+      {
+        "id": "brumor",
+        "label": "Brumor Plateau"
+      },
+      {
+        "id": "botegen",
+        "label": "Botegen Plains"
+      },
+      {
+        "id": "hellgate",
+        "label": "Hellgate"
+      }
+    ],
+    "excerpt": "The Unknown Territories Blacmore: You've now entered the Unknown Territories, which is where the Hell Gate Sidequest takes place. You can get to Hell Gate after you rescue Moruba in Chapter Four and r"
+  },
+  "valeria": {
+    "slug": "valeria",
+    "route": "/valeria",
+    "title": "Valeria",
+    "category": "Walkthrough",
+    "group": "Valeria Hub",
+    "toc": [],
+    "excerpt": "The Land of Valeria Denim: Hello there. This section covers the land of Valeria itself, and here is where you'll find a walkthrough of Tactics Ogre along with maps of every battlefield in the game. I'"
+  },
+  "walsta": {
+    "slug": "walsta",
+    "route": "/treasure/walsta",
+    "title": "Valeria: The Walsta Region",
+    "category": "Treasure",
+    "group": "Valeria Regions",
+    "toc": [
+      {
+        "id": "griate",
+        "label": "Griate"
+      },
+      {
+        "id": "amorika",
+        "label": "Amorika Castle"
+      },
+      {
+        "id": "tanmas",
+        "label": "Tanmas Hill"
+      },
+      {
+        "id": "krizar",
+        "label": "Krizar"
+      },
+      {
+        "id": "kadoriga",
+        "label": "Fort Kadoriga"
+      },
+      {
+        "id": "gruborza",
+        "label": "Gruborza Plains"
+      },
+      {
+        "id": "bordo",
+        "label": "Bordo Lakeside"
+      },
+      {
+        "id": "baramus",
+        "label": "Baramus Note: This map is the site of a story battle in Chapte..."
+      }
+    ],
+    "excerpt": "The Walsta Region Ronway: Welcome to the Walsta Region of Valeria, which is under my jurisdiction. There are quite a few events that take place in this region during the game, so why don't we take a l"
+  },
+  "weapon": {
+    "slug": "weapon",
+    "route": "/weapons",
+    "title": "Tactics Ogre Weapons",
+    "category": "Database",
+    "group": "Equipment & Magic",
+    "toc": [
+      {
+        "id": "swords",
+        "label": "Swords"
+      },
+      {
+        "id": "axes",
+        "label": "Axes"
+      },
+      {
+        "id": "spears",
+        "label": "Spears"
+      },
+      {
+        "id": "hammers",
+        "label": "Hammers"
+      },
+      {
+        "id": "claws",
+        "label": "Claws"
+      },
+      {
+        "id": "staffs",
+        "label": "Staffs"
+      },
+      {
+        "id": "whips",
+        "label": "Whips"
+      },
+      {
+        "id": "guns",
+        "label": "Guns"
+      },
+      {
+        "id": "bows",
+        "label": "Bows"
+      },
+      {
+        "id": "crossbows",
+        "label": "Crossbows"
+      }
+    ],
+    "excerpt": "Tactics Ogre Weapon Guide Oz: I don't know why I'm helping you, but shucks...why don't we go over the various weapons that are available to be used in combat in Tactics Ogre? Before I say anything abo"
+  }
+}

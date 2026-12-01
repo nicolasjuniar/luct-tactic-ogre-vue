@@ -1,0 +1,23 @@
+{
+  "slug": "olivia",
+  "route": "/characters/olivia",
+  "title": "Water Olivia",
+  "displayName": "Olivia Foriner",
+  "faction": "Bacrum",
+  "factionColor": "#fb7185",
+  "element": "Water",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwater.gif",
+  "spriteImg": "/assets/characters/olivia.gif",
+  "prevChar": {
+    "slug": "selye",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "shelley",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Olivia Foriner</span><br>\n<span style=\"color: #fb7185\" class=\"wiki-display-text\">Bacrum</span><br><br>\n<img src=\"/assets/characters/lwater.gif\" loading=\"lazy\" alt=\"lwater\"></td><td></td><td>\n<img src=\"/assets/characters/olivia.gif\" loading=\"lazy\" alt=\"olivia\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nOut of the High Priest Moruba's four daughters, Olivia is the youngest and\nmost admired by the people.  While her other three sisters left in their own\nrespective ways, Olivia stayed with her father and continued to serve as a \npriest of the Filaha Order.  Her righteous acts as a leading official of the\nFilaha Order earned her a lot of trust and respect from the people.  It is \nunder her leadership that the Filaha Order was able to rescue Denim's father\nPlancy from the Dark Knights after he had been taken hostage during the \nmassacre at Fort Bodo.  After Denim comes to see his father during his last \nbreaths, Olivia tells Denim about his true identity--that his last name is\nMown and that he is Bacrumese, not Walstanian.  Olivia then joins Denim's \ntroops, and goes to Banhamuba Temple to find her father...\n<br><br><hr><br><br>\n<a href=\"/characters/selye\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/shelley\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n</span>",
+  "excerpt": "Olivia Foriner Bacrum Out of the High Priest Moruba's four daughters, Olivia is the youngest and most admired by the people. While her other three sisters left in their own respective ways, Olivia stayed with her father ",
+  "plainText": "Olivia Foriner Bacrum Out of the High Priest Moruba's four daughters, Olivia is the youngest and most admired by the people. While her other three sisters left in their own respective ways, Olivia stayed with her father and continued to serve as a priest of the Filaha Order. Her righteous acts as a leading official of the Filaha Order earned her a lot of trust and respect from the people. It is under her leadership that the Filaha Order was able to rescue Denim's father Plancy from the Dark Knights after he had been taken hostage during the massacre at Fort Bodo. After Denim comes to see his father during his last breaths, Olivia tells Denim about his true identity--that his last name is Mown and that he is Bacrumese, not Walstanian. Olivia then joins Denim's troops, and goes to Banhamuba Temple to find her father... Previous Character Back to the main report page Next Character"
+}

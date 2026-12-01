@@ -1,0 +1,2654 @@
+Tactics ogre PAR codes
+
+********character info 1-30
+Lord 
+7eb2ac	image
+7eb2ad	pic
+7eb2f2	alignment
+7eb2f3	pedra
+7eb338	level
+7eb339	experience
+7eb37e	current hp
+7eb37f	""
+7eb3e4	max hp
+7eb3e5	""
+7eb40a	current mp
+7eb40b	""
+7eb450	max mp
+7eb451	""
+7eb496	strength
+7eb497	""
+7eb4dc	vitality
+7eb4dd	""
+7eb522	intelligence
+7eb523	""
+7eb568	mentality
+7eb569	""
+7eb5ae	agility
+7eb5af	""
+7eb5f4	dexterity
+7eb5f5	""
+7eb63a	luck
+7eb63b	""
+7eb680	union
+7eb681	race
+7eb6c6	item 1
+7eb6c7	item 2
+7eb70c	item 3
+7eb70d	item 4
+7eb752	magic 1
+7eb753	magic 2
+7eb798	magic 3
+7eb799	magic 4
+
+character 2
+7eb2ae	image
+7eb2af	pic
+7eb2f4	alignment
+7eb2f5	pedra
+7eb33a	level
+7eb33b	experience
+7eb380	current hp
+7eb381	""
+7eb3e6	max hp
+7eb3e7	""
+7eb40c	current mp
+7eb40d	""
+7eb452	max mp
+7eb453	""
+7eb498	strength
+7eb499	""
+7eb4de	vitality
+7eb4df	""
+7eb524	intelligence
+7eb525	""
+7eb56a	mentality
+7eb56b	""
+7eb5b0	agility
+7eb5b1	""
+7eb5f6	dexterity
+7eb5f7	""
+7eb63c	luck
+7eb63d	""
+7eb682	union
+7eb683	race
+7eb6c8	item 1
+7eb6c9	item 2
+7eb70e	item 3
+7eb70f	item 4
+7eb754	magic 1
+7eb755	magic 2
+7eb79a	magic 3
+7eb79b	magic 4
+
+character 3
+7eb2b0	image
+7eb2b1	pic
+7eb2f6	alignment
+7eb2f7	pedra
+7eb33c	level
+7eb33d	experience
+7eb382	current hp
+7eb383	""
+7eb3e8	max hp
+7eb3e9	""
+7eb40e	current mp
+7eb40f	""
+7eb454	max mp
+7eb455	""
+7eb49a	strength
+7eb49b	""
+7eb4e0	vitality
+7eb4e1	""
+7eb526	intelligence
+7eb527	""
+7eb56c	mentality
+7eb56d	""
+7eb5b2	agility
+7eb5b3	""
+7eb5f8	dexterity
+7eb5f9	""
+7eb63e	luck
+7eb63f	""
+7eb684	union
+7eb685	race
+7eb6ca	item 1
+7eb6cb	item 2
+7eb710	item 3
+7eb711	item 4
+7eb756	magic 1
+7eb757	magic 2
+7eb79c	magic 3
+7eb79d	magic 4
+
+character 4
+7eb2b2	image
+7eb2b3	pic
+7eb2f8	alignment
+7eb2f9	pedra
+7eb33e	level
+7eb33f	experience
+7eb384	current hp
+7eb385	""
+7eb3ea	max hp
+7eb3eb	""
+7eb410	current mp
+7eb411	""
+7eb456	max mp
+7eb457	""
+7eb49c	strength
+7eb49d	""
+7eb4e2	vitality
+7eb4e3	""
+7eb528	intelligence
+7eb529	""
+7eb56e	mentality
+7eb56f	""
+7eb5b4	agility
+7eb5b5	""
+7eb5fa	dexterity
+7eb5fb	""
+7eb640	luck
+7eb641	""
+7eb686	union
+7eb687	race
+7eb6cc	item 1
+7eb6cd	item 2
+7eb712	item 3
+7eb713	item 4
+7eb758	magic 1
+7eb759	magic 2
+7eb79e	magic 3
+7eb79f	magic 4
+
+character 5
+7eb2b4	image
+7eb2b5	pic
+7eb2fa	alignment
+7eb2fb	pedra
+7eb340	level
+7eb341	experience
+7eb386	current hp
+7eb387	""
+7eb3ec	max hp
+7eb3ed	""
+7eb412	current mp
+7eb413	""
+7eb458	max mp
+7eb459	""
+7eb49e	strength
+7eb49f	""
+7eb4e4	vitality
+7eb4e5	""
+7eb52a	intelligence
+7eb52b	""
+7eb570	mentality
+7eb571	""
+7eb5b6	agility
+7eb5b7	""
+7eb5fc	dexterity
+7eb5fd	""
+7eb642	luck
+7eb643	""
+7eb688	union
+7eb689	race
+7eb6ce	item 1
+7eb6cf	item 2
+7eb714	item 3
+7eb715	item 4
+7eb75a	magic 1
+7eb75b	magic 2
+7eb7a0	magic 3
+7eb7a1	magic 4
+
+character 6
+7eb2b6	image
+7eb2b7	pic
+7eb2fc	alignment
+7eb2fd	pedra
+7eb342	level
+7eb343	experience
+7eb388	current hp
+7eb389	""
+7eb3ee	max hp
+7eb3ef	""
+7eb414	current mp
+7eb415	""
+7eb45a	max mp
+7eb45b	""
+7eb4a0	strength
+7eb4a1	""
+7eb4e6	vitality
+7eb4e7	""
+7eb52c	intelligence
+7eb52d	""
+7eb572	mentality
+7eb573	""
+7eb5b8	agility
+7eb5b9	""
+7eb5fe	dexterity
+7eb5ff	""
+7eb644	luck
+7eb645	""
+7eb68a	union
+7eb68b	race
+7eb6d0	item 1
+7eb6d1	item 2
+7eb716	item 3
+7eb717	item 4
+7eb75c	magic 1
+7eb75d	magic 2
+7eb7a2	magic 3
+7eb7a3	magic 4
+
+character 7
+7eb2b8	image
+7eb2b9	pic
+7eb2fe	alignment
+7eb2ff	pedra
+7eb344	level
+7eb345	experience
+7eb38a	current hp
+7eb38b	""
+7eb3d0	max hp
+7eb3d1	""
+7eb416	current mp
+7eb417	""
+7eb45c	max mp
+7eb45d	""
+7eb4a2	strength
+7eb4a3	""
+7eb4e8	vitality
+7eb4e9	""
+7eb52e	intelligence
+7eb52f	""
+7eb574	mentality
+7eb575	""
+7eb5ba	agility
+7eb5bb	""
+7eb600	dexterity
+7eb601	""
+7eb646	luck
+7eb647	""
+7eb68c	union
+7eb68d	race
+7eb6d2	item 1
+7eb6d3	item 2
+7eb718	item 3
+7eb719	item 4
+7eb75e	magic 1
+7eb75f	magic 2
+7eb7a4	magic 3
+7eb7a5	magic 4
+		
+character 8
+7eb2ba	image
+7eb2bb	pic
+7eb300	alignment
+7eb301	pedra
+7eb346	level
+7eb347	experience
+7eb38c	current hp
+7eb38d	""
+7eb3d2	max hp
+7eb3d3	""
+7eb418	current mp
+7eb419	""
+7eb45e	max mp
+7eb45f	""
+7eb4a4	strength
+7eb4a5	""
+7eb4ea	vitality
+7eb4eb	""
+7eb530	intelligence
+7eb531	""
+7eb576	mentality
+7eb577	""
+7eb5bc	agility
+7eb5bd	""
+7eb602	dexterity
+7eb603	""
+7eb648	luck
+7eb649	""
+7eb68e	union
+7eb68f	race
+7eb6d4	item 1
+7eb6d5	item 2
+7eb71a	item 3
+7eb71b	item 4
+7eb760	magic 1
+7eb761	magic 2
+7eb7a6	magic 3
+7eb7a7	magic 4
+
+character 9
+7eb2bc	image
+7eb2bd	pic
+7eb302	alignment
+7eb303	pedra
+7eb348	level
+7eb349	experience
+7eb38e	current hp
+7eb38f	""
+7eb3d4	max hp
+7eb3d5	""
+7eb41a	current mp
+7eb41b	""
+7eb460	max mp
+7eb461	""
+7eb4a6	strength
+7eb4a7	""
+7eb4ec	vitality
+7eb4ed	""
+7eb532	intelligence
+7eb533	""
+7eb578	mentality
+7eb579	""
+7eb5be	agility
+7eb5bf	""
+7eb604	dexterity
+7eb605	""
+7eb64a	luck
+7eb64b	""
+7eb690	union
+7eb691	race
+7eb6d6	item 1
+7eb6d7	item 2
+7eb71c	item 3
+7eb71d	item 4
+7eb762	magic 1
+7eb763	magic 2
+7eb7a8	magic 3
+7eb7a9	magic 4
+
+character 10
+46H b/w stats
+7eb2be	pic lower left (actual type in battle!)
+7eb2bf	pic of character (not type though!)
+7eb304	alignment (01 law, 02 chaos, 00 neutral)
+7eb305	second bit is pedra
+7eb34a	level
+7eb34b	experience
+7eb390	hp cur
+7eb391	""
+7eb3d6	hp total
+7eb3d7	""
+7eb41c 	MP cur
+7eb41d	""
+7eb462	MP max
+7eb463	""
+7eb4a8	str
+7eb4a9	""
+7eb4ee	vit
+7eb4ef	""
+7eb534	int
+7eb535	""
+7eb57a	men
+7eb57b	""
+7eb5c0	agi
+7eb5c1	""
+7eb606	dex
+7eb607	""
+7eb64c	luck
+7eb64d	""
+7eb692	union (ff is enemy)
+7eb693	race
+7eb6d8	item 1
+7eb6d9	item 2
+7eb71e	item 3
+7eb71f	item 4
+7eb764  magic 1
+7eb765	magic 2
+7eb7aa	magic 3
+7eb7ab	magic 4
+
+character 11
+7eb2c0	image
+7eb2c1	pic
+7eb306	alignment
+7eb307	pedra
+7eb34c	level
+7eb34d	experience
+7eb392	current hp
+7eb393	""
+7eb3d8	max hp
+7eb3d9	""
+7eb41e	current mp
+7eb41f	""
+7eb464	max mp
+7eb465	""
+7eb4aa	strength
+7eb4ab	""
+7eb4f0	vitality
+7eb4f1	""
+7eb536	intelligence
+7eb537	""
+7eb57c	mentality
+7eb57d	""
+7eb5c2	agility
+7eb5c3	""
+7eb608	dexterity
+7eb609	""
+7eb64e	luck
+7eb64f	""
+7eb694	union
+7eb695	race
+7eb6da	item 1
+7eb6db	item 2
+7eb720	item 3
+7eb721	item 4
+7eb766	magic 1
+7eb767	magic 2
+7eb7ac	magic 3
+7eb7ad	magic 4
+
+character 12
+7eb2c2	image
+7eb2c3	pic
+7eb308	alignment
+7eb309	pedra
+7eb34e	level
+7eb34f	experience
+7eb394	current hp
+7eb395	""
+7eb3da	max hp
+7eb3db	""
+7eb420	current mp
+7eb421	""
+7eb466	max mp
+7eb467	""
+7eb4ac	strength
+7eb4ad	""
+7eb4f2	vitality
+7eb4f3	""
+7eb538	intelligence
+7eb539	""
+7eb57e	mentality
+7eb57f	""
+7eb5c4	agility
+7eb5c5	""
+7eb60a	dexterity
+7eb60b	""
+7eb650	luck
+7eb651	""
+7eb696	union
+7eb697	race
+7eb6dc	item 1
+7eb6dd	item 2
+7eb722	item 3
+7eb723	item 4
+7eb768	magic 1
+7eb769	magic 2
+7eb7ae	magic 3
+7eb7af	magic 4
+
+character 13
+7eb2c4	image
+7eb2c5	pic
+7eb30a	alignment
+7eb30b	pedra
+7eb350	level
+7eb351	experience
+7eb396	current hp
+7eb397	""
+7eb3dc	max hp
+7eb3dd	""
+7eb422	current mp
+7eb423	""
+7eb468	max mp
+7eb469	""
+7eb4ae	strength
+7eb4af	""
+7eb4f4	vitality
+7eb4f5	""
+7eb53a	intelligence
+7eb53b	""
+7eb580	mentality
+7eb581	""
+7eb5c6	agility
+7eb5c7	""
+7eb60c	dexterity
+7eb60d	""
+7eb652	luck
+7eb653	""
+7eb698	union
+7eb699	race
+7eb6de	item 1
+7eb6df	item 2
+7eb724	item 3
+7eb725	item 4
+7eb76a	magic 1
+7eb76b	magic 2
+7eb7b0	magic 3
+7eb7b1	magic 4
+
+character 14
+7eb2c6	image
+7eb2c7	pic
+7eb30c	alignment
+7eb30d	pedra
+7eb352	level
+7eb353	experience
+7eb398	current hp
+7eb399	""
+7eb3de	max hp
+7eb3df	""
+7eb424	current mp
+7eb425	""
+7eb46a	max mp
+7eb46b	""
+7eb4b0	strength
+7eb4b1	""
+7eb4f6	vitality
+7eb4f7	""
+7eb53c	intelligence
+7eb53d	""
+7eb582	mentality
+7eb583	""
+7eb5c8	agility
+7eb5c9	""
+7eb60e	dexterity
+7eb60f	""
+7eb654	luck
+7eb655	""
+7eb69a	union
+7eb69b	race
+7eb6e0	item 1
+7eb6e1	item 2
+7eb726	item 3
+7eb727	item 4
+7eb76c	magic 1
+7eb76d	magic 2
+7eb7b2	magic 3
+7eb7b3	magic 4
+
+character 15
+7eb2c8	image
+7eb2c9	pic
+7eb30e	alignment
+7eb30f	pedra
+7eb354	level
+7eb355	experience
+7eb39a	current hp
+7eb39b	""
+7eb3e0	max hp
+7eb3e1	""
+7eb426	current mp
+7eb427	""
+7eb46c	max mp
+7eb46d	""
+7eb4b2	strength
+7eb4b3	""
+7eb4f8	vitality
+7eb4f9	""
+7eb53e	intelligence
+7eb53f	""
+7eb584	mentality
+7eb585	""
+7eb5ca	agility
+7eb5cb	""
+7eb610	dexterity
+7eb611	""
+7eb656	luck
+7eb657	""
+7eb69c	union
+7eb69d	race
+7eb6e2	item 1
+7eb6e3	item 2
+7eb728	item 3
+7eb729	item 4
+7eb76e	magic 1
+7eb76f	magic 2
+7eb7b4	magic 3
+7eb7b5	magic 4
+
+character 16
+7eb2ca	image
+7eb2cb	pic
+7eb310	alignment
+7eb311	pedra
+7eb356	level
+7eb357	experience
+7eb39c	current hp
+7eb39d	""
+7eb3e2	max hp
+7eb3e3	""
+7eb428	current mp
+7eb429	""
+7eb46e	max mp
+7eb46f	""
+7eb4b4	strength
+7eb4b5	""
+7eb4fa	vitality
+7eb4fb	""
+7eb540	intelligence
+7eb541	""
+7eb586	mentality
+7eb587	""
+7eb5cc	agility
+7eb5cd	""
+7eb612	dexterity
+7eb613	""
+7eb658	luck
+7eb659	""
+7eb69e	union
+7eb69f	race
+7eb6e4	item 1
+7eb6e5	item 2
+7eb72a	item 3
+7eb72b	item 4
+7eb770	magic 1
+7eb771	magic 2
+7eb7b6	magic 3
+7eb7b7	magic 4
+
+character 17
+7eb2cc	image
+7eb2cd	pic
+7eb312	alignment
+7eb313	pedra
+7eb358	level
+7eb359	experience
+7eb39e	current hp
+7eb39f	""
+7eb3e4	max hp
+7eb3e5	""
+7eb42a	current mp
+7eb42b	""
+7eb470	max mp
+7eb471	""
+7eb4b6	strength
+7eb4b7	""
+7eb4fc	vitality
+7eb4fd	""
+7eb542	intelligence
+7eb543	""
+7eb588	mentality
+7eb589	""
+7eb5ce	agility
+7eb5cf	""
+7eb614	dexterity
+7eb615	""
+7eb65a	luck
+7eb65b	""
+7eb6a0	union
+7eb6a1	race
+7eb6e6	item 1
+7eb6e7	item 2
+7eb72c	item 3
+7eb72d	item 4
+7eb772	magic 1
+7eb773	magic 2
+7eb7b8	magic 3
+7eb7b9	magic 4
+
+character 18
+7eb2ce	image
+7eb2cf	pic
+7eb314	alignment
+7eb315	pedra
+7eb35a	level
+7eb35b	experience
+7eb3a0	current hp
+7eb3a1	""
+7eb3e6	max hp
+7eb3e7	""
+7eb42c	current mp
+7eb42d	""
+7eb472	max mp
+7eb473	""
+7eb4b8	strength
+7eb4b9	""
+7eb4fe	vitality
+7eb4ff	""
+7eb544	intelligence
+7eb545	""
+7eb58a	mentality
+7eb58b	""
+7eb5d0	agility
+7eb5d1	""
+7eb616	dexterity
+7eb617	""
+7eb65c	luck
+7eb65d	""
+7eb6a2	union
+7eb6a3	race
+7eb6e8	item 1
+7eb6e9	item 2
+7eb72e	item 3
+7eb72f	item 4
+7eb774	magic 1
+7eb775	magic 2
+7eb7ba	magic 3
+7eb7bb	magic 4
+
+character 19
+7eb2d0	image
+7eb2d1	pic
+7eb316	alignment
+7eb317	pedra
+7eb35c	level
+7eb35d	experience
+7eb3a2	current hp
+7eb3a3	""
+7eb3e8	max hp
+7eb3e9	""
+7eb42e	current mp
+7eb42f	""
+7eb474	max mp
+7eb475	""
+7eb4ba	strength
+7eb4bb	""
+7eb500	vitality
+7eb501	""
+7eb546	intelligence
+7eb547	""
+7eb58c	mentality
+7eb58d	""
+7eb5d2	agility
+7eb5d3	""
+7eb618	dexterity
+7eb619	""
+7eb65e	luck
+7eb65f	""
+7eb6a4	union
+7eb6a5	race
+7eb6ea	item 1
+7eb6eb	item 2
+7eb730	item 3
+7eb731	item 4
+7eb776	magic 1
+7eb777	magic 2
+7eb7bc	magic 3
+7eb7bd	magic 4
+
+character 20
+7eb2d2	image
+7eb2d3	pic
+7eb318	alignment
+7eb319	pedra
+7eb35e	level
+7eb35f	experience
+7eb3a4	current hp
+7eb3a5	""
+7eb3ea	max hp
+7eb3eb	""
+7eb430	current mp
+7eb431	""
+7eb476	max mp
+7eb477	""
+7eb4bc	strength
+7eb4bd	""
+7eb502	vitality
+7eb503	""
+7eb548	intelligence
+7eb549	""
+7eb58e	mentality
+7eb58f	""
+7eb5d4	agility
+7eb5d5	""
+7eb61a	dexterity
+7eb61b	""
+7eb660	luck
+7eb661	""
+7eb6a6	union
+7eb6a7	race
+7eb6ec	item 1
+7eb6ed	item 2
+7eb732	item 3
+7eb733	item 4
+7eb778	magic 1
+7eb779	magic 2
+7eb7be	magic 3
+7eb7bf	magic 4
+
+character 21
+7eb2d4	image
+7eb2d5	pic
+7eb31a	alignment
+7eb31b	pedra
+7eb360	level
+7eb361	experience
+7eb3a6	current hp
+7eb3a7	""
+7eb3ec	max hp
+7eb3ed	""
+7eb432	current mp
+7eb433	""
+7eb478	max mp
+7eb479	""
+7eb4be	strength
+7eb4bf	""
+7eb504	vitality
+7eb505	""
+7eb54a	intelligence
+7eb54b	""
+7eb590	mentality
+7eb591	""
+7eb5d6	agility
+7eb5d7	""
+7eb61c	dexterity
+7eb61d	""
+7eb662	luck
+7eb663	""
+7eb6a8	union
+7eb6a9	race
+7eb6ee	item 1
+7eb6ef	item 2
+7eb734	item 3
+7eb735	item 4
+7eb77a	magic 1
+7eb77b	magic 2
+7eb7c0	magic 3
+7eb7c1	magic 4
+
+character 22
+7eb2d6	image
+7eb2d7	pic
+7eb31c	alignment
+7eb31d	pedra
+7eb362	level
+7eb363	experience
+7eb3a8	current hp
+7eb3a9	""
+7eb3ee	max hp
+7eb3ef	""
+7eb434	current mp
+7eb435	""
+7eb47a	max mp
+7eb47b	""
+7eb4c0	strength
+7eb4c1	""
+7eb506	vitality
+7eb507	""
+7eb54c	intelligence
+7eb54d	""
+7eb592	mentality
+7eb593	""
+7eb5d8	agility
+7eb5d9	""
+7eb61e	dexterity
+7eb61f	""
+7eb664	luck
+7eb665	""
+7eb6aa	union
+7eb6ab	race
+7eb6f0	item 1
+7eb6f1	item 2
+7eb736	item 3
+7eb737	item 4
+7eb77c	magic 1
+7eb77d	magic 2
+7eb7c2	magic 3
+7eb7c3	magic 4
+
+character 23
+7eb2d8	image
+7eb2d9	pic
+7eb31e	alignment
+7eb31f	pedra
+7eb364	level
+7eb365	experience
+7eb3aa	current hp
+7eb3ab	""
+7eb3f0	max hp
+7eb3f1	""
+7eb436	current mp
+7eb437	""
+7eb47c	max mp
+7eb47d	""
+7eb4c2	strength
+7eb4c3	""
+7eb508	vitality
+7eb509	""
+7eb54e	intelligence
+7eb54f	""
+7eb594	mentality
+7eb595	""
+7eb5da	agility
+7eb5db	""
+7eb620	dexterity
+7eb621	""
+7eb666	luck
+7eb667	""
+7eb6ac	union
+7eb6ad	race
+7eb6f2	item 1
+7eb6f3	item 2
+7eb738	item 3
+7eb739	item 4
+7eb77e	magic 1
+7eb77f	magic 2
+7eb7c4	magic 3
+7eb7c5	magic 4
+
+character 24
+7eb2da	image
+7eb2db	pic
+7eb320	alignment
+7eb321	pedra
+7eb366	level
+7eb367	experience
+7eb3ac	current hp
+7eb3ad	""
+7eb3f2	max hp
+7eb3f3	""
+7eb438	current mp
+7eb439	""
+7eb47e	max mp
+7eb47f	""
+7eb4c4	strength
+7eb4c5	""
+7eb50a	vitality
+7eb50b	""
+7eb550	intelligence
+7eb551	""
+7eb596	mentality
+7eb597	""
+7eb5dc	agility
+7eb5dd	""
+7eb622	dexterity
+7eb623	""
+7eb668	luck
+7eb669	""
+7eb6ae	union
+7eb6af	race
+7eb6f4	item 1
+7eb6f5	item 2
+7eb73a	item 3
+7eb73b	item 4
+7eb780	magic 1
+7eb781	magic 2
+7eb7c6	magic 3
+7eb7c7	magic 4
+
+character 25
+7eb2dc	image
+7eb2dd	pic
+7eb322	alignment
+7eb323	pedra
+7eb368	level
+7eb369	experience
+7eb3ae	current hp
+7eb3af	""
+7eb3f4	max hp
+7eb3f5	""
+7eb43a	current mp
+7eb43b	""
+7eb480	max mp
+7eb481	""
+7eb4c6	strength
+7eb4c7	""
+7eb50c	vitality
+7eb50d	""
+7eb552	intelligence
+7eb553	""
+7eb598	mentality
+7eb599	""
+7eb5de	agility
+7eb5df	""
+7eb624	dexterity
+7eb625	""
+7eb66a	luck
+7eb66b	""
+7eb6b0	union
+7eb6b1	race
+7eb6f6	item 1
+7eb6f7	item 2
+7eb73c	item 3
+7eb73d	item 4
+7eb782	magic 1
+7eb783	magic 2
+7eb7c8	magic 3
+7eb7c9	magic 4
+
+character 26
+7eb2de	image
+7eb2df	pic
+7eb324	alignment
+7eb325	pedra
+7eb36a	level
+7eb36b	experience
+7eb3b0	current hp
+7eb3b1	""
+7eb3f6	max hp
+7eb3f7	""
+7eb43c	current mp
+7eb43d	""
+7eb482	max mp
+7eb483	""
+7eb4c8	strength
+7eb4c9	""
+7eb50e	vitality
+7eb50f	""
+7eb554	intelligence
+7eb555	""
+7eb59a	mentality
+7eb59b	""
+7eb5e0	agility
+7eb5e1	""
+7eb626	dexterity
+7eb627	""
+7eb66c	luck
+7eb66d	""
+7eb6b2	union
+7eb6b3	race
+7eb6f8	item 1
+7eb6f9	item 2
+7eb73e	item 3
+7eb73f	item 4
+7eb784	magic 1
+7eb785	magic 2
+7eb7ca	magic 3
+7eb7cb	magic 4
+
+character 27
+7eb2e0	image
+7eb2e1	pic
+7eb326	alignment
+7eb327	pedra
+7eb36c	level
+7eb36d	experience
+7eb3b2	current hp
+7eb3b3	""
+7eb3f8	max hp
+7eb3f9	""
+7eb43e	current mp
+7eb43f	""
+7eb484	max mp
+7eb485	""
+7eb4ca	strength
+7eb4cb	""
+7eb510	vitality
+7eb511	""
+7eb556	intelligence
+7eb557	""
+7eb59c	mentality
+7eb59d	""
+7eb5e2	agility
+7eb5e3	""
+7eb628	dexterity
+7eb629	""
+7eb66e	luck
+7eb66f	""
+7eb6b4	union
+7eb6b5	race
+7eb6fa	item 1
+7eb6fb	item 2
+7eb740	item 3
+7eb741	item 4
+7eb786	magic 1
+7eb787	magic 2
+7eb7cc	magic 3
+7eb7cd	magic 4
+
+character 28
+7eb2e2	image
+7eb2e3	pic
+7eb328	alignment
+7eb329	pedra
+7eb36e	level
+7eb36f	experience
+7eb3b4	current hp
+7eb3b5	""
+7eb3fa	max hp
+7eb3fb	""
+7eb440	current mp
+7eb441	""
+7eb486	max mp
+7eb487	""
+7eb4cc	strength
+7eb4cd	""
+7eb512	vitality
+7eb513	""
+7eb558	intelligence
+7eb559	""
+7eb59e	mentality
+7eb59f	""
+7eb5e4	agility
+7eb5e5	""
+7eb62a	dexterity
+7eb62b	""
+7eb670	luck
+7eb671	""
+7eb6b6	union
+7eb6b7	race
+7eb6fc	item 1
+7eb6fd	item 2
+7eb742	item 3
+7eb743	item 4
+7eb788	magic 1
+7eb789	magic 2
+7eb7ce	magic 3
+7eb7cf	magic 4
+
+character 29
+7eb2e4	image
+7eb2e5	pic
+7eb32a	alignment
+7eb32b	pedra
+7eb370	level
+7eb371	experience
+7eb3b6	current hp
+7eb3b7	""
+7eb3fc	max hp
+7eb3fd	""
+7eb442	current mp
+7eb443	""
+7eb488	max mp
+7eb489	""
+7eb4ce	strength
+7eb4cf	""
+7eb514	vitality
+7eb515	""
+7eb55a	intelligence
+7eb55b	""
+7eb5a0	mentality
+7eb5a1	""
+7eb5e6	agility
+7eb5e7	""
+7eb62c	dexterity
+7eb62d	""
+7eb672	luck
+7eb673	""
+7eb6b8	union
+7eb6b9	race
+7eb6fe	item 1
+7eb6ff	item 2
+7eb744	item 3
+7eb745	item 4
+7eb78a	magic 1
+7eb78b	magic 2
+7eb7d0	magic 3
+7eb7d1	magic 4
+
+character 30
+7eb2e6	image
+7eb2e7	pic
+7eb32c	alignment
+7eb32d	pedra
+7eb372	level
+7eb373	experience
+7eb3b8	current hp
+7eb3b9	""
+7eb3fe	max hp
+7eb3ff	""
+7eb444	current mp
+7eb445	""
+7eb48a	max mp
+7eb48b	""
+7eb4d0	strength
+7eb4d1	""
+7eb516	vitality
+7eb517	""
+7eb55c	intelligence
+7eb55d	""
+7eb5a2	mentality
+7eb5a3	""
+7eb5e8	agility
+7eb5e9	""
+7eb62e	dexterity
+7eb62f	""
+7eb674	luck
+7eb675	""
+7eb6ba	union
+7eb6bb	race
+7eb700	item 1
+7eb701	item 2
+7eb746	item 3
+7eb747	item 4
+7eb78c	magic 1
+7eb78d	magic 2
+7eb7d2	magic 3
+7eb7d3	magic 4
+-
+NPC's
+
+1st NPC
+7eb2e8	image
+7eb2e9	pic
+7eb32e	alignment
+7eb32f	pedra
+7eb374	level
+7eb375	experience
+7eb3ba	current hp
+7eb3bb	""
+7eb400	max hp
+7eb401	""
+7eb446	current mp
+7eb447	""
+7eb48c	max mp
+7eb48d	""
+7eb4d2	strength
+7eb4d3	""
+7eb518	vitality
+7eb519	""
+7eb55e	intelligence
+7eb55f	""
+7eb5a4	mentality
+7eb5a5	""
+7eb5ea	agility
+7eb5eb	""
+7eb630	dexterity
+7eb631	""
+7eb676	luck
+7eb677	""
+7eb6bc	union
+7eb6bd	race
+7eb702	item 1
+7eb703	item 2
+7eb748	item 3
+7eb749	item 4
+7eb78e	magic 1
+7eb78f	magic 2
+7eb7d4	magic 3
+7eb7d5	magic 4
+
+2nd NPC
+7eb2ea	image
+7eb2eb	pic
+7eb330	alignment
+7eb331	pedra
+7eb376	level
+7eb377	experience
+7eb3bc	current hp
+7eb3bd	""
+7eb402	max hp
+7eb403	""
+7eb448	current mp
+7eb449	""
+7eb48e	max mp
+7eb48f	""
+7eb4d4	strength
+7eb4d5	""
+7eb51a	vitality
+7eb51b	""
+7eb560	intelligence
+7eb561	""
+7eb5a6	mentality
+7eb5a7	""
+7eb5ec	agility
+7eb5ed	""
+7eb632	dexterity
+7eb633	""
+7eb678	luck
+7eb679	""
+7eb6be	union
+7eb6bf	race
+7eb704	item 1
+7eb705	item 2
+7eb74a	item 3
+7eb74b	item 4
+7eb790	magic 1
+7eb791	magic 2
+7eb7d6	magic 3
+7eb7d7	magic 4
+
+3rd NPC
+7eb2ec	image
+7eb2ed	pic
+7eb332	alignment
+7eb333	pedra
+7eb378	level
+7eb379	experience
+7eb3be	current hp
+7eb3bf	""
+7eb404	max hp
+7eb405	""
+7eb44a	current mp
+7eb44b	""
+7eb490	max mp
+7eb491	""
+7eb4d6	strength
+7eb4d7	""
+7eb51c	vitality
+7eb51d	""
+7eb562	intelligence
+7eb563	""
+7eb5a8	mentality
+7eb5a9	""
+7eb5ee	agility
+7eb5ef	""
+7eb634	dexterity
+7eb635	""
+7eb67a	luck
+7eb67b	""
+7eb6c0	union
+7eb6c1	race
+7eb706	item 1
+7eb707	item 2
+7eb74c	item 3
+7eb74d	item 4
+7eb792	magic 1
+7eb793	magic 2
+7eb7d8	magic 3
+7eb7d9	magic 4
+
+4th NPC
+7eb2ee	image
+7eb2ef	pic
+7eb334	alignment
+7eb335	pedra
+7eb37a	level
+7eb37b	experience
+7eb3c0	current hp
+7eb3c1	""
+7eb406	max hp
+7eb407	""
+7eb44c	current mp
+7eb44d	""
+7eb492	max mp
+7eb493	""
+7eb4d8	strength
+7eb4d9	""
+7eb51e	vitality
+7eb51f	""
+7eb564	intelligence
+7eb565	""
+7eb5aa	mentality
+7eb5ab	""
+7eb5f0	agility
+7eb5f1	""
+7eb636	dexterity
+7eb637	""
+7eb67c	luck
+7eb67d	""
+7eb6c2	union
+7eb6c3	race
+7eb708	item 1
+7eb709	item 2
+7eb74e	item 3
+7eb74f	item 4
+7eb794	magic 1
+7eb795	magic 2
+7eb7da	magic 3
+7eb7db	magic 4
+
+5th NPC
+7eb2f0	image
+7eb2f1	pic
+7eb336	alignment
+7eb337	pedra
+7eb37c	level
+7eb37d	experience
+7eb3c2	current hp
+7eb3c3	""
+7eb408	max hp
+7eb409	""
+7eb44e	current mp
+7eb44f	""
+7eb494	max mp
+7eb495	""
+7eb4da	strength
+7eb4db	""
+7eb520	vitality
+7eb521	""
+7eb566	intelligence
+7eb567	""
+7eb5ac	mentality
+7eb5ad	""
+7eb5f2	agility
+7eb5f3	""
+7eb638	dexterity
+7eb639	""
+7eb67e	luck
+7eb67f	""
+7eb6c4	union
+7eb6c5	race
+7eb70a	item 1
+7eb70b	item 2
+7eb750	item 3
+7eb751	item 4
+7eb796	magic 1 for Kachua NPC
+7eb797	magic 2	magic 1+2 known
+7eb7dc	magic 3
+7eb7dd	magic 4
+*********************
+to make these codes permenantly change your stats simply save the game.
+********************* 
+name character 1 (lord)
+7eb824
+7eb825
+7eb826
+7eb827
+7eb828
+7eb829
+7eb82a
+7eb82b
+7eb82c
+7eb82d
+7eb82e
+7eb82f
+7eb830
+7eb831
+7eb832
+7eb833
+
+name character 2
+7eb835
+7eb836
+7eb837
+7eb838
+7eb839
+7eb83a
+7eb83b
+7eb83c
+7eb83d
+7eb83e
+7eb83f
+7eb840
+7eb841
+7eb842
+7eb843
+7eb844
+
+name character 3
+7eb846
+7eb847
+7eb848
+7eb849
+7eb84a
+7eb84b
+7eb84c
+7eb84d
+7eb84e
+7eb84f
+7eb850
+7eb851
+7eb852
+7eb853
+7eb854
+7eb855
+
+name character 4
+7eb857
+7eb858
+7eb859
+7eb85a
+7eb85b
+7eb85c
+7eb85d
+7eb85e
+7eb85f
+7eb860
+7eb861
+7eb862
+7eb863
+7eb864
+7eb865
+7eb866
+
+name character 5
+7eb868
+7eb869
+7eb86a
+7eb86b
+7eb86c
+7eb86d
+7eb86e
+7eb86f
+7eb870
+7eb871
+7eb872
+7eb873
+7eb874
+7eb875
+7eb876
+7eb877
+
+name character 6
+7eb879
+7eb87a
+7eb87b
+7eb87c
+7eb87d
+7eb87e
+7eb87f
+7eb880
+7eb881
+7eb882
+7eb883
+7eb884
+7eb885
+7eb886
+7eb887
+7eb888
+
+name character 7
+7eb88a
+7eb88b
+7eb88c
+7eb88d
+7eb88e
+7eb88f
+7eb890
+7eb891
+7eb892
+7eb893
+7eb894
+7eb895
+7eb896
+7eb897
+7eb898
+7eb899
+
+name character 8
+7eb89b
+7eb89c
+7eb89d
+7eb89e
+7eb89f
+7eb8a0
+7eb8a1
+7eb8a2
+7eb8a3
+7eb8a4
+7eb8a5
+7eb8a6
+7eb8a7
+7eb8a8
+7eb8a9
+7eb8aa
+
+name chacacter 9
+7eb8ac
+7eb8ad
+7eb8ae
+7eb8af
+7eb8b0
+7eb8b1
+7eb8b2
+7eb8b3
+7eb8b4
+7eb8b5
+7eb8b6
+7eb8b7
+7eb8b8
+7eb8b9
+7eb8ba
+7eb8bb
+
+name character 10
+7eb8bd
+7eb8be
+7eb8bf
+7eb8c0
+7eb8c1
+7eb8c2
+7eb8c3
+7eb8c4
+7eb8c5
+7eb8c6
+7eb8c7
+7eb8c8
+7eb8c9
+7eb8ca
+7eb8cb
+7eb8cc
+
+name character 11
+7eb8ce
+7eb8cf
+7eb8d0
+7eb8d1
+7eb8d2
+7eb8d3
+7eb8d4
+7eb8d5
+7eb8d6
+7eb8d7
+7eb8d8
+7eb8d9
+7eb8da
+7eb8db
+7eb8dc
+7eb8dd
+
+name character 12
+7eb8df
+7eb8e0
+7eb8e1
+7eb8e2
+7eb8e3
+7eb8e4
+7eb8e5
+7eb8e6
+7eb8e7
+7eb8e8
+7eb8e9
+7eb8ea
+7eb8eb
+7eb8ec
+7eb8ed
+7eb8ee
+
+name character 13
+7eb8f0
+7eb8f1
+7eb8f2
+7eb8f3
+7eb8f4
+7eb8f5
+7eb8f6
+7eb8f7
+7eb8f8
+7eb8f9
+7eb8fa
+7eb8fb
+7eb8fc
+7eb8fd
+7eb8fe
+7eb8ff
+
+name character 14
+7eb901
+7eb902
+7eb903
+7eb904
+7eb905
+7eb906
+7eb907
+7eb908
+7eb909
+7eb90a
+7eb90b
+7eb90c
+7eb90d
+7eb90e
+7eb90f
+7eb910
+
+name character 15
+7eb912
+7eb913
+7eb914
+7eb915
+7eb916
+7eb917
+7eb918
+7eb919
+7eb91a
+7eb91b
+7eb91c
+7eb91d
+7eb91e
+7eb91f
+7eb920
+7eb921
+
+name character 16
+7eb923
+7eb924
+7eb925
+7eb926
+7eb927
+7eb928
+7eb929
+7eb92a
+7eb92b
+7eb92c
+7eb92d
+7eb92e
+7eb92f
+7eb930
+7eb931
+7eb932
+
+name character 17
+7eb934
+7eb935
+7eb936
+7eb937
+7eb938
+7eb939
+7eb93a
+7eb93b
+7eb93c
+7eb93d
+7eb93e
+7eb93f
+7eb940
+7eb941
+7eb942
+7eb943
+
+name character 18
+7eb945
+7eb946
+7eb947
+7eb948
+7eb949
+7eb94a
+7eb94b
+7eb94c
+7eb94d
+7eb94e
+7eb94f
+7eb950
+7eb951
+7eb952
+7eb953
+7eb954
+
+name character 19
+7eb956
+7eb957
+7eb958
+7eb959
+7eb95a
+7eb95b
+7eb95c
+7eb95d
+7eb95e
+7eb95f
+7eb960
+7eb961
+7eb962
+7eb963
+7eb964
+7eb965
+
+name character 20
+7eb967
+7eb968
+7eb969
+7eb96a
+7eb96b
+7eb96c
+7eb96d
+7eb96e
+7eb96f
+7eb970
+7eb971
+7eb972
+7eb973
+7eb974
+7eb975
+7eb976
+
+name character 21
+7eb978
+7eb979
+7eb97a
+7eb97b
+7eb97c
+7eb97d
+7eb97e
+7eb97f
+7eb980
+7eb981
+7eb982
+7eb983
+7eb984
+7eb985
+7eb986
+7eb987
+
+name character 22
+7eb989
+7eb98a
+7eb98b
+7eb98c
+7eb98d
+7eb98e
+7eb98f
+7eb990
+7eb991
+7eb992
+7eb993
+7eb994
+7eb995
+7eb996
+7eb997
+7eb998
+
+name character 23
+7eb99a
+7eb99b
+7eb99c
+7eb99d
+7eb99e
+7eb99f
+7eb9a0
+7eb9a1
+7eb9a2
+7eb9a3
+7eb9a4
+7eb9a5
+7eb9a6
+7eb9a7
+7eb9a8
+7eb9a9
+
+name character 24
+7eb9ab
+7eb9ac
+7eb9ad
+7eb9ae
+7eb9af
+7eb9b0
+7eb9b1
+7eb9b2
+7eb9b3
+7eb9b4
+7eb9b5
+7eb9b6
+7eb9b7
+7eb9b8
+7eb9b9
+7eb9ba
+
+name character 25
+7eb9bc
+7eb9bd
+7eb9be
+7eb9af
+7eb9c0
+7eb9c1
+7eb9c2
+7eb9c3
+7eb9c4
+7eb9c5
+7eb9c6
+7eb9c7
+7eb9c8
+7eb9c9
+7eb9ca
+7eb9cb
+
+name character 26
+7eb9cd
+7eb9ce
+7eb9cf
+7eb9d0
+7eb9d1
+7eb9d2
+7eb9d3
+7eb9d4
+7eb9d5
+7eb9d6
+7eb9d7
+7eb9d8
+7eb9d9
+7eb9da
+7eb9db
+7eb9dc
+
+name character 27
+7eb9de
+7eb9df
+7eb9e0
+7eb9e1
+7eb9e2
+7eb9e3
+7eb9e4
+7eb9e5
+7eb9e6
+7eb9e7
+7eb9e8
+7eb9e9
+7eb9ea
+7eb9eb
+7eb9ec
+7eb9ed
+
+name character 28
+7eb9ef
+7eb9f0
+7eb9f1
+7eb9f2
+7eb9f3
+7eb9f4
+7eb9f5
+7eb9f6
+7eb9f7
+7eb9f8
+7eb9f9
+7eb9fa
+7eb9fb
+7eb9fc
+7eb9fd
+7eb9fe
+
+name character 29
+7eba10
+7eb911
+7eb912
+7eb913
+7eb914
+7eb915
+7eb916
+7eb917
+7eb918
+7eb919
+7eb91a
+7eb91b
+7eb91c
+7eb91d
+7eb91e
+7eb91f
+
+name character 30
+7eba21
+7eb922
+7eb923
+7eb924
+7eb925
+7eb926
+7eb927
+7eb928
+7eb929
+7eb92a
+7eb92b
+7eb92c
+7eb92d
+7eb92e
+7eb92f
+7eba30
+-
+NPC 1 name
+7eba32
+7eb933
+7eb934
+7eb935
+7eb936
+7eb937
+7eb938
+7eb939
+7eb93a
+7eb93b
+7eb93c
+7eb93d
+7eb93e
+7eb93f
+7eba40
+7eba41
+
+NPC 2 name
+7eba43
+7eb944
+7eb945
+7eb946
+7eb947
+7eb948
+7eb949
+7eb94a
+7eb94b
+7eb94c
+7eb94d
+7eb94e
+7eb94f
+7eba50
+7eba51
+7eba52
+
+NPC 3 name
+7eba54
+7eb955
+7eb956
+7eb957
+7eb958
+7eb959
+7eb95a
+7eb95b
+7eb95c
+7eb95d
+7eb95e
+7eb95f
+7eba60
+7eba61
+7eba62
+7eba63
+
+NPC 4 name
+7eba65
+7eb966
+7eb967
+7eb968
+7eb969
+7eb96a
+7eb96b
+7eb96c
+7eb96d
+7eb96e
+7eb96f
+7eba70
+7eba71
+7eba72
+7eba73
+7eba74
+
+NPC 5 name
+7eba76
+7eb977
+7eb978
+7eb979
+7eb97a
+7eb97b
+7eb97c
+7eb97d
+7eb97e
+7eb97f
+7eba80
+7eba81
+7eba82
+7eba83
+7eba84
+7eba85
+
+*********************
+inserting name
+enter up to 8 characters for a single name.
+all 16 bytes do not need to be used.
+some characters are two bytes long, so simply enter both bytes for the character.  Example:  if you want to write "Nifty1" you would input in the first 11 slots 
+____________________
+
+change first item available in all shop menus to one of your choice:
+7e2b45
+(note-the image won't change!  use for both magic and item menus.)
+
+change characters available to purchase
+note - also won't change image of these guys.  You'll see the proper character when they ask you to look over their stats before purchase
+7e31fb
+7e31fc
+7e31fd
+___________________
+
+Available Character List
+01 soldier
+02 knight
+03 berzerker
+04 terror knight
+05 sword master
+06 dragoon
+07 ninja
+08 beastman
+09 wizard
+0a warlock (doll mage)
+0b exorcist
+0c lich
+0d gunner
+0e amazon
+0f valkerie
+10 archer
+11 dragon tamer
+12 siren
+13 witch
+14 cleric
+15 priestess
+16 angel knight
+17 faerie
+18 gremlin
+19 hawkman
+1a lizardman
+1b pumpkin
+1c skeleton
+1d ghost
+1e templar
+1f lightning dragon
+20 fire dragon
+21 earth dragon
+22 water dragon
+23 white dragon
+24 holy dragon
+25 black dragon
+26 Tiamat
+27 griffin
+28 cockatrice
+29 oct
+2a oct?
+2b golem
+2c hydra
+2d CYCLOPS
+2e gorgon
+2f goblin
+
+30 Ganb?
+31 deneb
+32 your lord
+33 your lord later
+34 "warrior" class. NPC tag
+35 "princess" class - white. NPC tag
+36 another costume for her, black with hat
+37 yet another costume for her, black no hat
+38 paladin (lans)
+39 lordmancer (warren)
+3a canupus
+3b white knight (mildain?) -NPC tag
+3c other white knight (guildus?) - NPC tag
+3d Sisteena -NPC tag
+3e Selye
+3f Shelly
+40 Olivia
+
+ - img only, pic in battle all of these below
+41 death templar
+42 Bishop Branta
+43 Dark element Dolgare
+44 Balzepho
+45 Volac
+46 Martym
+47 Barbas
+48 Andoras
+49 Ozma
+4a OZ
+all other entries only change image in image box
+__________________
+magic list
+
+lightning (Hahnela):
+01-Ion Shot		projectile	6mp
+02-Thunder		basic attack	18mp
+03-Kaminari		multi attack	40mp
+04-Air Cry		all hit attack	60mp
+05-witch: Quick		inc. speed	26mp
+06-witch: storm		causes storms	26mp
+07-witch: Teleport	teleport ally	45mp
+08-witch: Hahnela	+wind, -earth	10mp
+
+Fire (Zoshonel):
+09-Fireburn		basic attack	14mp
+0a-MagmaGod		multi attack	40mp
+0b-Nova			instant kill	50mp
+0c-Nova+		all hit attack	60mp
+0d-witch: Melt		power down	24mp
+0e-witch: Heat		power up	24mp
+0f-witch: Stun		paralysis	22mp
+10-witch: Zoshonel	+fire, -water	10mp
+
+Earth (Bartha):
+11-Acid			basic attack	14mp
+12-Gnome		multi attack	40mp
+13-Meteor		multiple target	32mp
+14-Quake		all hit attack	60mp
+15-witch: Jump		scoot 1 space	30mp
+16-witch: Poison	poisons target	32mp
+17-witch: Petrify	target to stone	32mp
+18-witch: Bartha	+earth, -wind	10mp
+
+Water/Ice (Gurza):
+19-IceBlast		basic attack	14mp
+1a-Fenril		multi attack	40mp
+1b-AcidRain	damage + dec power	32mp
+1c-IceCloud		all hit attack	60mp
+1d-witch: Clear		cure poison	18mp
+1e-witch: SlowMove	dec. speed	22mp
+1f-witch: HealRain	can heal undead	42mp
+20-witch: Gurza		+water, -fire	10mp
+
+Holy (Ishtar):
+21-LightBow		basic attack	20mp
+22-Exorcism		banish undead	35mp
+23-StarIon		all hit attack	60mp
+24-Vitalize		remedy status	10mp
+25-heal			recover HP	10mp
+26-Heal+	heal multiple targets	25mp
+27-heal all	100% HP, infinate range	40mp
+28-revivify		revive unit 	55mp
+
+Bane (Asmodeus):
+29-Incubus		basic + sleep	14mp
+2a-Pain		loss of hp = damage	20mp
+2b-Dark Law		multi attack	40mp
+2c-Death		all hit	attack	60mp
+2d-witch: charm		charms enemy	24mp
+2e-witch: Paradigm	weight to 0	35mp
+2f-witch: Charge	channel MP	10mp
+30-witch: Necro	revive ally as undead	55mp
+
+[dragon spells light purple]
+31-tempest	lit attack all enemies, worsens weather	80mp
+32-wipeout	all enemies hit with fire, burns ground	80mp
+33-asteroid	all enemies struck, lowers attack	80mp
+34-mute		all enemies hit with ice, stuns		80mp
+35-witch:dominion	inc. weight so unit can't move	70mp
+36-witch:entify		revive ally but kills caster	70mp
+37-witch:retissue	undead to basic soldier/amazon	70mp
+38-snapshot	caster turns into elemental sword	0mp
+
+(still working on creature abilities.  hard to translate)
+creature abilities:	[type/range]
+39-winged:Tornado	[A/7]damage + turns opponents, hurts user
+3a-dragon:Thunder	[A/1]damage + paralyze
+3b-dragon:Crimson 	[F/7]hurts user
+3c-dragon:Fire		[F/1]damage + dec power
+3d-dragon:Dragos	[E/7]hurts user
+3e-dragon:Poison	[E/1]damage + poison
+3f-cockatrice:Petrify	[E/1]damage + petrify
+40-dragon:Spiral	[W]ice whirlwind
+41-dragon:Ice		[W/1]damage + sleep
+42-Banish		[H]banish undead, hurts user
+43-faerie:HolyBolt	[H]projectile, damages user
+44-Jihad		[H]holy ray, damages user
+45-gremlin:Abyss	[B/2]hurts user
+46-dragon:Toxic		[B]damage + charm
+47-gorgon:EvilEyes	[B]all hit ring, petrifies
+48-octopus:Eddy		[W]can only be used in water
+49-Typhoon		[W]causes storms
+4a-Cariban		[w]quells storms
+4b-Summon-E		[F]fire pedra behind you...
+4c-Summon-H		[A]damage all enemies
+4d-Summon-Z		[F]damage all enemies
+4e-Summon-B		[E]damage all enemies
+4f-Summon-G		[W]damage all enemies
+50-Summon-I		[H]damage all enemies
+51-Summon-A		[B]damage all enemies
+52-Pray-H		[L]lit damage up, earth down
+53-Pray-Z		[F]fire damage up, water down
+54-Pray-B		[E]earth damage up, lit down
+55-Pray-G		[W]water damage up, fire down
+56-Fudo			[A]two-step sword strike, hurts user
+57-Agony		[F]two-step sword strike, hurts user
+58-Dracul		[E]two-step sword strike, hurts user
+59-Relic		[](unselectable on templar)
+5a-RamPower		[](unselectable on templar)
+5b-DevilCry		[](unselectable on templar)
+5c-SoulWave		[](unselectable on templar)
+5d-FireWave		[](unselectable on templar)
+5e-MegaBolt		[](unselectable on templar)
+5f-Rage			[](unselectable on templar)
+60-Reaper		[F]two-step sword strike + pow down
+61-Avenger		[E]two-step sword strike
+62-Venom		[W]two-step sword strike + poison
+63-RiotBurn		[H]two-step sword strike + kills undead
+64-Thundax		[A]two-step sword strike + turns around
+65-EvilRose		[B]two-step sword strike + charm
+66-DarkCell		[B]two-step sword strike + stun
+67-Oracle		[B]two-step sword strike + lifesuck
+68-50 hp		[H]
+69-100 hp		[H]
+6a-150 hp		[H]
+6b-hp max		[H]
+6c-25 mp		[H]
+6d-50 mp		[H]
+6e-100 mp		[H]
+6f-mp max		[H]
+70-Restore		[H]100 mp+hp
+71-100%			[H]mp+hp full
+72-Revive		[H]cure stone
+73-Antidote		[H]cure poison
+74-Ambrosia		[H]cure stun
+75-Awake		[H]wake up
+76-Remedy		[H]cure all
+77-Double		[x]no noticable effect
+78-BodyGrab		[x]weight zero
+79-winged:WindShot	[A]hurts user
+7a-GlowBall		[F]hurts user
+7b-X-Zone		[E]damage + stun, hurts user
+7c-Hazard		[W]damage + poison, hurts user
+7d-angel:CalmSong	[H]mp damage
+7E-angel:Sad Song 	[H]restore 3 spaces+undead hp, hurts user
+7f-faerie:CuteKiss	[H/1]remedies ailments + some hp, hurts user
+80-gremlin:CuteKiss	[B/1]damage + charm, hurts user
+81-faerie:DeepKiss	[H]weight zero
+82-gremlin:DeepKiss	[B]stone + heals user
+83-	[H]hurts user to heal party
+84-ghost:LifeSuck	[B/4]receive life equal to damage dealt	
+	ghost:Prophecy	
+85-BrainFry		[B]charm
+86-pumpkin: pumpkin	[x]half life of target
+87-pumpkin: squash-X	[x]percentage attack to all enemies, damages user
+88-pumpkin: yasai war	[x]kill user to deal damage to surounding forces
+89-ColicDio		[A]lit+water pedra. strips your pedra and locks you so you can't use anything but 8a
+8a-Ex Dio		[B]unsure.  makes you glow bane
+8b-Torutos		[A]all hit damage
+8c-Derupt		[F]all hit damage
+8d-Pondors		[A]large projectile attack
+8e-Kusogaki		[W]all hit damage
+8f-Radius		[H]all hit damage
+90-Umbra		[B]all hit damage
+91-str up
+92-vit up
+93-int up
+94-men up
+
+all else for cutscenes only
+
+______________________
+item list:
+
+[x] none
+[A] air
+[W] water
+[F] fire
+[E] earth
+[H] holy
+[B] bane
+
+WEAPONS
+swords:
+01	[x]dagger	12/3
+02	[x]short	15/7
+03	[x]balder (dgr)	25/24	int +5
+04	[x]balder	30/31	int +5
+05	[x]fafniel	34/31	(drag. slay)
+06	[x]balmuck	42/43
+07	[x]dragon	35/37	(drag. slayer)
+08	(blank)
+09	(blank)
+0a	(blank)
+0b	(blank)
+0c	(blank)
+0d	(blank)
+0e	[x]warrior	1/52	user luk +1 at level
+0f	[x]zenobia	35/20	men +4 (protects against status ailments)
+10	[x]desert	28/18	dex +5 (protects against stun)
+11	[x]isleberg	30/22	dex +5 (protects against stun)
+12	[A]notos	40/40	res-earth +5
+13	[F]fire		32/32	res-water +5 (dragon slayer)
+14	[E]granite	33/37	res-wind +5
+15	[W]ice		31/35	res-fire +5
+16	[W]nvret	35/20	res-fire +5
+17	[H]oricon	45/39	res-bane +10 res-holy -5 (casts Jihad)
+18	[H]penetent	34/28	res-bane +5
+19	[H]angel	32/23	res-bane +5
+1a	[H]brunhild	50/36	res-bane +15 res-holy -10
+1b	[B]ogre		36/42	res-holy +10 res-bane -5 (casts BodyGrab)
+
+axes:
+1C	[x]Phlanka	16/8	(one-handed)
+1d	[x]balder	34/34	int +5
+1e	[x]heavy	45/49
+1f	[A]boleas	40/42	res-earth +5
+20	[F]procs	36/37	res-water +5
+21	[F]gramrock	32/30	res-water +5
+22	[E]earth	43/30	res-wind +5 (dragon slayer)
+23	[W]ice		33/31	res-fire +5
+24	[H]rune		42/43	res-bane +5
+25	[B]blood	48/51	res-holy +10 (casts LifeSuck)
+
+maces:
+26	[x]heavy	18/14
+27	[x]balder	30/31	int +5
+28	[x]power	44/46	
+29	[A]eros		30/32	res-earth +5
+2a	[F]flame	31/35	res-water +5
+2b	[E]phalanx	34/37	res-wind +5
+2c	[E]earth	38/31	res-wind +5
+2d	[W]aqua		29/32	res-fire +5
+2e	[H]light	32/36	res-bane +5
+2f	[B]dark		48/51	res-holy +5 (casts BrainFry)
+
+claws
+30	[x]matou	24/21
+31	[x]blue		31/35	(dragon slayer)
+32	[A]thunder	26/27	res-earth +5
+33	[B]cat		35/40	*poison* luk -5 res-holy +5
+
+fan
+34	[H]galdia	23/24	*charm* luk +4 agi +8 res-bane +5
+
+staves:
+35	[x]cedar	6/2	int +10
+36	[x]balder	7/7	int +18
+37	[x]life		7/4	int +14 men +4 (casts 50 Heal)
+38	[x]clear	7/4	int +14 men +4 (casts remedy)
+39	[x]charge	10/13	int +25 men +8 (casts 25 MP)
+3a	[A]wind		8/9	int +19 res-earth +5 (casts WindShot)
+3b	[F]fire		9/9	int +17 res-water +5 (casts GlowBall)
+3c	[E]earth	9/10	int +18 res-wind +5 (casts X-Zone)
+3d	[W]poison	6/9	int +20 res-fire +5 (casts Hazard)
+3e	[H]ripple	10/14	int +30 res-bane +5 (casts HolyBolt)
+3f	[B]dragon	11/12	int +16 res-holy +5 (casts Abyss)
+
+spears
+40	[x]spear	12/9
+41	[x]slender	22/23
+42	[x]balder	32/38	int +5
+43	[x]unicorn	42/52	int +9 luk +4
+44	[A]Zepyulos	35/40	res-earth +5
+45	[F]volcano	32/38	res-water +5
+46	[F]igunis	45/35	res-water +5
+47	[E]earth	34/36	res-wind +5
+48	[W]hero		31/34	res-fire +5
+49	[H]holy		45/54	res-bane +5
+4a	[B]evil		43/51	res-holy +5
+
+whips:
+4b	[x]guard	24/25
+4c	[H]comet	31/35	res-dark +5
+4d	[B]blood	40/34	res-holy +5
+4e	[B]rosebud	33/30	res-holy +5
+
+guns:
+4f	[x]rimfire	7/22
+50	[x]shotgun	9/37	(2-handed)
+51	[x]rifle	11/52	(2-handed)
+
+bows:
+52	[x]short	10/6
+53	[x]great	15/15
+54	[x]balder	21/32	int +5
+55	[A]light	25/32	res-earth +5	
+56	[F]fire		26/36	res-water +5
+57	[E]sand		24/32	res-wind +5
+58	[W]ice		27/39	res-fire +5
+59	[H]star		30/42	*stun* dex +8 res-bane +5
+5a	[B]dark		34/54	*petrify* res-holy +10
+5b	[B]chaos	30/41	*charm* str +5 res-holy +5
+
+crossbows:
+5c	[x]crossbow	15/24	
+5d	[x]gemini	23/36	(2-handed)
+5e	[H]saint	30/49	res-bane +10 (2 handed)
+5f	[x]paragun	16/24	*sleep*	
+
+guns: these cause problems with inventory
+60	[x]rimfire	do not use!
+61	[x]shotgun	do not use!
+62	[x]rifle	do not use!
+-
+SHEILDS:
+63	[x]tower	10/10
+64	[x]balder	15/20	int +5
+65	[x]dragon	20/30
+66	[x]black	17/24	(protects against all magic.  user's magic ineffective)
+67	[A]thunder	25/40	res-earth +20
+68	[F]flame	25/40	res-water +20
+69	[E]earth	25/40	res-wind +20
+6a	[W]ice		25/40	res-fire +20
+6b	[H]angel	25/40	res-bane +20
+6c	[B]ogre		25/40	res-holy +20
+
+GAUNTLETS:
+6d	[x]power	10/10	str +5
+6e	[x]balder	13/16	int +5
+6f	[x]warrior	1/26	user luk +1 at level
+
+ARMOUR:
+70	(no data - literally says so!)
+71	[x]leather	3/6
+72	[x]chain	6/12
+73	[x]balder	9/18	int +5
+74	[x]faerie	12/24	agi +4 (immune to most status ailments)
+75	[x]dragon	10/20
+76	[x]warrior	1/25	user luk +1 at level
+77	[A]wing		13/28	res-earth +5
+78	[F]phoenix	13/28	res-water +5
+79	[E]granite	13/28	res-wind +5
+7a	[W]agua		13/28	res-fire +5
+7b	[H]angel	13/28	res-bane +15 (Hp recovers with Wt)
+7c	[B]grim		13/28	res-holy +15
+7d	[B]ogre		20/30	res-holy +20
+
+ROBES:
+7E	[x]robe		1/1
+7f	[x]balder	4/3	int +5
+80	[x]crystal	6/6	int +5
+81	[A]wind		5/5	int +10 res-earth +10
+82	[F]fire		5/5	int +10 res-water +10
+83	[E]soil		5/5	int +10 res-wind +10
+84	[W]aqua		5/5	int +10 res-fire +10
+85	[H]holy		5/5	int +10 res-bane +10 (mp recharge *2)
+86	[B]evil		5/5	int +10 res-holy +10 (mp recharge *2)
+
+HELMETS:
+87	[x]leather	2/4
+88	[x]balder	6/12	int +5
+89	[X]dragon	8/16
+8a	[x]warrior	1/15	user luk +1 at level up
+8b	[H]Holy		7/13	res-bane +5
+8c	[H]light	10/20	res-bane +10
+8d	[B]skull	7/13	res-holy +10
+8E	[B]ogre		10/20	res-holy +10
+
+BOOTS:
+8F	[x]battle	4/7	agi +4
+90	[x]wing		3/5	agi +4 (user may fly)
+91	[x]warp		3/5	agi +4 (user may teleport)
+92	[x]spark	3/5	agi +4 (user may walk on lava)
+93	[x]grease	3/5	agi +4 (user may walk on water)
+94	[H]holy		8/15	agi +8 res-bane +5
+95	[B]zombie	8/15	agi +8 res-holy +5
+
+RINGS:
+96	[x]magic	0/1	int +3
+97	[x]mind		0/1	int +5
+98	[x]wing		0/1	int +3 agi +4 (user may fly)
+99	[x]warp		0/1	int +3 agi +4 (user may teleport)
+9a	[x]float	0/1	int +3 agi +4 (user may walk on water)
+9b	[A]wind		0/1	int +4 res-earth +5 (casts WindShot)
+9c	[F]fire		0/1	int +4 res-water +5 (casts GlowBall)
+9d	[E]soil		0/1	int +4 res-wind +5 (casts X-Zone)
+9e	[W]aqua		0/1	int +4 res-fire +5 (casts Hazard) 
+9f	[H]holy		0/1	int +8 res-bane +5 (casts Banish)
+a0	[B]evil		0/1	int +8 res-holy +5 (casts Abyss)
+a1	[B]undead	0/1	int +8 (nec. class change to Lich)
+
+NECKLACE:
+a2	[A]VanCharm	0/1	men +5 luk +5 res-earth +5 (inc power of wind)
+a3	[F]FolCharm	0/1	men +5 luk +5 res-water +5 (inc power of fire)
+a4	[E]SolCharm	0/1	men +5 luk +5 res-wind +5 (inc power of earth)
+a5	[W]OhnCharm	0/1	men +5 luk +5 res-fire +5 (inc power of water)
+a6	[x]black	0/1	men +10 res-bane +5 (user protected from magic, but own is ineffective)
+a7	[H]red		0/1	men +10 res-bane +5 (Prevents status ailments)
+a8	[H]blue		0/1	men +10 res-bane +5 (Prevents status ailments)
+a9	[B]evil		0/1	men +10 res-holy +5 (reduces enemy attack power)
+
+ITEMS:
+aa	Blowhorn	causes storms (unlimted use)
+AB	Harp		stops stoms
+ac	Aileron		raises power of nearby beasts
+ad	Dragos		raises power of nearby dragons
+ae	WordRock	raises power of nearby golems
+AF	Cure		+50 hp
+b0	Cure+		+100 hp
+b1	Cure++		+150 hp
+b2	Cure+++		restores hp to full
+b3	Magi		+25 mp
+b4	Magi+		+50 mp
+b5	Magi++		+100 mp
+b6	Magi+++		restores mp to full
+b7	MindKiwi	+100 hp & mp
+b8	HolyPlum	restore hp & mp to full
+b9	FoulPear	heal allies but damages user
+ba	Liferock	cures petrification
+bb	Antidote	cures poison
+bc	Ambrosia	cures paralysis
+bd	Arise		cures sleep
+be	Pomme		cures any status ailment
+bF	Blessing	auto-revive holder with 50 hp & mp
+c0	Joystone	auto-revive holder at full hp & mp
+c1	Nest		causes a storm (one use)
+c2	Obelon		stops storms (one use)
+c3	WindOrb		Hahnela attacks all enemies
+c4	FireOrb		Zoshonell attacks all enemies
+c5	EarthOrb	Bartha attacks all enemies
+c6	WaterOrb	Gurza attacks all enemies
+c7	HolyOrb		Ishtar attacks all enemies
+c8	DarkOrb		Asmodeus attacks all enemies
+c9	FireSeal	increases user def & res to all elements 30%
+ca	Steak		raises user's str +10 (one use only)
+cb	Chicken		raises user's vit +10 (one use only)
+cc	Burger		raises user's int +10 (one use only)
+cd	Octoball	raises user's men +10 (one use only)
+ce	Escape		user leaves the battlefield
+cf	Pumpkin		allows you to recruit pumpkins
+
+ETC.
+d0	Gold Bar
+d1	Scroll
+d2	"no data"
+d3	"no data"
+d4	"no data"
+d5	"no data"
+d6	"no data"
+d7	"no data"
+d8	white card
+d9	purple card
+da	green card
+db	blue card
+dc	red card card
+dd	light green card
+de	dark red card
+df	dark purple card
+e0	yellow card
+e1	ka-pow?
+e2	Sack of Treasure
+e3	"no data"
+e4 and up - blank, although different names for each
+______________________
+numerals and basic romanji characters
+c5	0
+c6	1
+c7	2
+c8	3
+c9	4
+ca	5
+cb	6
+cc	7
+cd	8
+ce	9
+
+0127	A
+0128	B
+0129	C
+012a	D
+012b	E
+012c	F
+012d	G
+012e	H
+012f	I
+0130	J
+0131	K
+0132	L
+0133	M
+0134	N
+0135	O
+0136	P
+0137	Q
+0138	R
+0139	S
+013a	T
+013b	U
+013c	V
+013d	W
+013e	X
+013f	Y
+0140	Z
+0141	a
+0142	b
+0143	c
+0144	d
+0145	e
+0146	f
+0147	g
+0148	h
+0149	i
+014a	j
+014b	k
+014c	l
+014d	m
+014e	n
+014f	o
+0150	p
+0151	q
+0152	r
+0153	s
+0154	t
+0155	u
+0156	v
+0157	w
+0158	x
+0159	y
+015a	z

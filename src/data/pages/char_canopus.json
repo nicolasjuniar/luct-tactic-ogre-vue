@@ -1,0 +1,23 @@
+{
+  "slug": "canopus",
+  "route": "/characters/canopus",
+  "title": "Wind Rider Canopus",
+  "displayName": "Canopus Wolff",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/canopus.gif",
+  "prevChar": {
+    "slug": "warren",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "mildain",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td>\n<span class=\"wiki-display-text\">Canopus Wolff</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td>\n<td><img src=\"/assets/characters/canopus.gif\" loading=\"lazy\" alt=\"canopus\"></td></tr></tbody></table></div><br><span class=\"wiki-lead-text\">\nCanopus Wolff is one of the veterans from \nOgre Battle.  Being the leader of the Zenobian Beast Army, he was sent along \nwith Lans and Warren on the secret mission to retrieve Fenril's Holy Sword, \nthe Brunhild, under the guise that he had been exiled and had become a \nmercenary.  Very early on in the game, he joins Denim's band of \nsoldiers--because he is always the optimist and a great fighter, he is a \nwelcomed addition to the team.\n<br><br><hr><br><br>\n<a href=\"/characters/warren\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/mildain\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n\n\n\n</span>",
+  "excerpt": "Canopus Wolff Zenobian Canopus Wolff is one of the veterans from Ogre Battle. Being the leader of the Zenobian Beast Army, he was sent along with Lans and Warren on the secret mission to retrieve Fenril's Holy Sword, the",
+  "plainText": "Canopus Wolff Zenobian Canopus Wolff is one of the veterans from Ogre Battle. Being the leader of the Zenobian Beast Army, he was sent along with Lans and Warren on the secret mission to retrieve Fenril's Holy Sword, the Brunhild, under the guise that he had been exiled and had become a mercenary. Very early on in the game, he joins Denim's band of soldiers--because he is always the optimist and a great fighter, he is a welcomed addition to the team. Previous Character Back to main report page Next Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "brutakox",
+  "route": "/characters/brutakox",
+  "title": "Sorceror Brutakox",
+  "displayName": "Brutakox",
+  "faction": "Gargastan",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/brutakox.gif",
+  "prevChar": {
+    "slug": "ramidos",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "mutsua",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Brutakox\n<br>\n<font color=\"FFFF44\">Gargastan</font></span><br><br>\n<img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td><img src=\"/assets/characters/brutakox.gif\" loading=\"lazy\" alt=\"brutakox\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nBrutakox is known for being one of the more powerful Gargastan \nmagicians, and he is also a loyal servant to Cardinal Barbatos.  With\nhis incredible knowledge of magic and strategy, Brutakox produced a\nnumber of significant victories over the Walstanians, most notably\nthe victory at the battle of Swanzi.  Needless to say, he was not a \npopular guy to have as an enemy!<br><br>\n<font color=\"AAFFAA\">After Denim captured Coritani Castle in Chapter\n3 of the Law Route, Cardinal Barbatos committed suicide to avoid the\nindignities of defeat.  Barbatos' right hand man, Zaebos Rozenbach, \ntook over what was left of the Gargastan Army.  As Denim and his\ntroops approached the Swanzi Forest on the way to reclaim Amorika \nCastle, Zaebos had Brutakox try his luck out on Denim.  It seems that \nBrutakox's luck had run out, because Denim defeated him as well...\n<br><br><i>Note that Brutakox only appears in the Law Route.</i>\n</font><br><br><hr><br><br>\n<a href=\"/characters/ramidos\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/mutsua\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Brutakox Gargastan Brutakox is known for being one of the more powerful Gargastan magicians, and he is also a loyal servant to Cardinal Barbatos. With his incredible knowledge of magic and strategy, Brutakox produced a n",
+  "plainText": "Brutakox Gargastan Brutakox is known for being one of the more powerful Gargastan magicians, and he is also a loyal servant to Cardinal Barbatos. With his incredible knowledge of magic and strategy, Brutakox produced a number of significant victories over the Walstanians, most notably the victory at the battle of Swanzi. Needless to say, he was not a popular guy to have as an enemy! After Denim captured Coritani Castle in Chapter 3 of the Law Route, Cardinal Barbatos committed suicide to avoid the indignities of defeat. Barbatos' right hand man, Zaebos Rozenbach, took over what was left of the Gargastan Army. As Denim and his troops approached the Swanzi Forest on the way to reclaim Amorika Castle, Zaebos had Brutakox try his luck out on Denim. It seems that Brutakox's luck had run out, because Denim defeated him as well... Note that Brutakox only appears in the Law Route. Previous Character Back to the main report page Next Character"
+}

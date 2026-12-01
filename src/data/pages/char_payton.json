@@ -1,0 +1,20 @@
+{
+  "slug": "payton",
+  "route": "/characters/payton",
+  "title": "Knight Payton",
+  "displayName": "Payton",
+  "faction": "Walstanian",
+  "factionColor": "#38bdf8",
+  "element": "Wind",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwind.gif",
+  "spriteImg": "/assets/characters/payton.gif",
+  "prevChar": null,
+  "nextChar": {
+    "slug": "beilev",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Payton</span><br>\n<span style=\"color: #38bdf8\" class=\"wiki-display-text\">Walstanian</span><br><br>\n<img src=\"/assets/characters/nwind.gif\" loading=\"lazy\" alt=\"nwind\"></td><td></td><td>\n<img src=\"/assets/characters/payton.gif\" loading=\"lazy\" alt=\"payton\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nAfter years of loyal service, Payton was promoted to a Commander, and was put\nin charge of a battalion in the Walsta Liberation Army.  As a higher-ranking \nofficer, Payton also serves as one of Duke Ronway's military advisors.  Due to \nhis military genius, it is no wonder that Payton is spared and put in a \nposition of authority even after Duke Ronway dies at the hands of Leonard in \nChapter 2 of the Law game.  Payton, along with Vice, leads the Walsta \nLiberation Army into the Swanzi Forest in Chapter 3, attempting to distract the\nGargastan Army long enough for Denim and his group to launch a sneak attack on\nCoritani Castle.  Denim accomplishes his mission, but Payton and Vice suffer\nheavy losses and are taken hostage by Zaebos, the right-hand man of Cardinal \nBarbatos.  Denim saves them though, and they join Denim's troops.\n<br><br><hr><br><br>\n<a href=\"/characters/haborym\" previous=\"\" character<=\"\" a=\"\" data-wiki-link=\"true\"><br>\n</a><a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/beilev\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n\n</span>",
+  "excerpt": "Payton Walstanian After years of loyal service, Payton was promoted to a Commander, and was put in charge of a battalion in the Walsta Liberation Army. As a higher-ranking officer, Payton also serves as one of Duke Ronwa",
+  "plainText": "Payton Walstanian After years of loyal service, Payton was promoted to a Commander, and was put in charge of a battalion in the Walsta Liberation Army. As a higher-ranking officer, Payton also serves as one of Duke Ronway's military advisors. Due to his military genius, it is no wonder that Payton is spared and put in a position of authority even after Duke Ronway dies at the hands of Leonard in Chapter 2 of the Law game. Payton, along with Vice, leads the Walsta Liberation Army into the Swanzi Forest in Chapter 3, attempting to distract the Gargastan Army long enough for Denim and his group to launch a sneak attack on Coritani Castle. Denim accomplishes his mission, but Payton and Vice suffer heavy losses and are taken hostage by Zaebos, the right-hand man of Cardinal Barbatos. Denim saves them though, and they join Denim's troops. Back to the main report page Next Character"
+}

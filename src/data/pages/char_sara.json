@@ -1,0 +1,23 @@
+{
+  "slug": "sara",
+  "route": "/characters/sara",
+  "title": "Sara",
+  "displayName": "Sara",
+  "faction": "Walstanian",
+  "factionColor": "#38bdf8",
+  "element": "Wind",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwind.gif",
+  "spriteImg": "/assets/characters/sara.gif",
+  "prevChar": {
+    "slug": "voltel",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "felicia",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Sara</span><br>\n<span style=\"color: #38bdf8\" class=\"wiki-display-text\">Walstanian</span><br><br>\n<img src=\"/assets/characters/nwind.gif\" loading=\"lazy\" alt=\"nwind\"></td><td></td><td>\n<img src=\"/assets/characters/sara.gif\" loading=\"lazy\" alt=\"sara\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nHaving a quick eye and even a quicker hand, Sara earned the title of \"Sniper\" \nand went to work for the Walstanian Government, which was the leading body of\nWalsta before Duke Ronway came into power.  When Duke Ronway became lord of \nWalsta he sent Sara to the church, where she was assigned the task of guarding\nFather Presance along with Voltel.  She was the other person with Presance\nbesides Voltel when the orphanage was torched by Barbatos' men.  Since Presance\nand Voltel joined the Liberation Army, it only seemed natural for her to do \nthe same.\n<br>\n<br>\n<hr>\n<br>\n<br>\n<a href=\"/characters/voltel\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/felicia\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n\n</span>",
+  "excerpt": "Sara Walstanian Having a quick eye and even a quicker hand, Sara earned the title of \"Sniper\" and went to work for the Walstanian Government, which was the leading body of Walsta before Duke Ronway came into power. When ",
+  "plainText": "Sara Walstanian Having a quick eye and even a quicker hand, Sara earned the title of \"Sniper\" and went to work for the Walstanian Government, which was the leading body of Walsta before Duke Ronway came into power. When Duke Ronway became lord of Walsta he sent Sara to the church, where she was assigned the task of guarding Father Presance along with Voltel. She was the other person with Presance besides Voltel when the orphanage was torched by Barbatos' men. Since Presance and Voltel joined the Liberation Army, it only seemed natural for her to do the same. Previous Character Back to the main report page Next Character"
+}

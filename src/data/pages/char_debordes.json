@@ -1,0 +1,23 @@
+{
+  "slug": "debordes",
+  "route": "/characters/debordes",
+  "title": "Knight Debordes",
+  "displayName": "Debordes Obderhode",
+  "faction": "Gargastan",
+  "factionColor": "#ffff44",
+  "element": "Earth",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cearth.gif",
+  "spriteImg": "/assets/characters/debordes.gif",
+  "prevChar": {
+    "slug": "orias",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "barbatos",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Debordes Obderhode</span><br>\n<span style=\"color: #ffff44\" class=\"wiki-display-text\">Gargastan</span><br><br>\n<img src=\"/assets/characters/cearth.gif\" loading=\"lazy\" alt=\"cearth\"></td><td></td><td>\n<img src=\"/assets/characters/debordes.gif\" loading=\"lazy\" alt=\"debordes\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nAlthough physically alive, Debordes lacks his soul.  While alive, he was a \nmember of a political group that opposed Cardinal Barbatos; because of his \ninvolvement with that group, he is executed by the Cardinal.  However, Nybbas,\nthe father of Debordes, disturbed his son from his eternal rest through the\nunholy powers of necromancy.  Currently, Debordes roams the land with his \nsister Orias--it seems that maybe, little by little, he is regaining some part\nof his soul...  \n<br><br><hr><br><br>\n<a href=\"/characters/orias\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/barbatos\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Debordes Obderhode Gargastan Although physically alive, Debordes lacks his soul. While alive, he was a member of a political group that opposed Cardinal Barbatos; because of his involvement with that group, he is execute",
+  "plainText": "Debordes Obderhode Gargastan Although physically alive, Debordes lacks his soul. While alive, he was a member of a political group that opposed Cardinal Barbatos; because of his involvement with that group, he is executed by the Cardinal. However, Nybbas, the father of Debordes, disturbed his son from his eternal rest through the unholy powers of necromancy. Currently, Debordes roams the land with his sister Orias--it seems that maybe, little by little, he is regaining some part of his soul... Previous Character Back to the main report page Next Character"
+}

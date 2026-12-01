@@ -1,0 +1,23 @@
+{
+  "slug": "yushis",
+  "route": "/characters/yushis",
+  "title": "Angel Yushis",
+  "displayName": "Yushis",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/yushis.gif",
+  "prevChar": {
+    "slug": "brey",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "kain",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Yushis<br>\n<font color=\"AAAAAA\">Indistinct </font></span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td><img src=\"/assets/characters/yushis.gif\" loading=\"lazy\" alt=\"yushis\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nYushis is a high-ranked Angel that serves the gods that oversee the\nland of Zenobia; her sister Mizal was the Head Angel until she gave\ninto temptation and fell in love with the Dark Mage Rashidi.  Mizal\nbetrayed the heavens by giving Rashidi the extremely powerful Black\nDiamond, which amplified Rashidi's dark powers a hundred fold.  The\ngods were utterly livid over this, and Yushis made her descent to the\nplanet in order to find and stop her sister from further helping \nRashidi.<br><br>\nDuring her search for Mizal however, Yushis was caught and imprisoned\nin a temple in the Antalia region by a Necromancer named Omnicron. \nEventually, the rebels stormed through the Antalia region--during this\ntrip, they found and released Yushis.  As an act of gratitude, Yushis\nmade a contract with Destin Faroda, the leader of the rebels, stating\nthat she would help them save the world from Rashidi and her sister.\n<br><br>\nThe inevitable confrontation between Yushis and her sister Mizal took\nplace at Valhalla Castle, a stronghold on the frozen tundra between \nthe Kingdom of Zenobia and the Highlands.  Yushis ended up defeating \nand killing her sister, setting her soul free to return to heaven once\nagain.  Yushis remained with the rebels until the very end, assisting \nin the defeat of Rashidi.<br><br>\nAfterwards, she became the new Head Angel, and it is believed that she\nbecame a god herself.      \n<br><br><hr><br><br>\n<a href=\"/characters/brey\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/kain\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Yushis Indistinct Yushis is a high-ranked Angel that serves the gods that oversee the land of Zenobia; her sister Mizal was the Head Angel until she gave into temptation and fell in love with the Dark Mage Rashidi. Mizal",
+  "plainText": "Yushis Indistinct Yushis is a high-ranked Angel that serves the gods that oversee the land of Zenobia; her sister Mizal was the Head Angel until she gave into temptation and fell in love with the Dark Mage Rashidi. Mizal betrayed the heavens by giving Rashidi the extremely powerful Black Diamond, which amplified Rashidi's dark powers a hundred fold. The gods were utterly livid over this, and Yushis made her descent to the planet in order to find and stop her sister from further helping Rashidi. During her search for Mizal however, Yushis was caught and imprisoned in a temple in the Antalia region by a Necromancer named Omnicron. Eventually, the rebels stormed through the Antalia region--during this trip, they found and released Yushis. As an act of gratitude, Yushis made a contract with Destin Faroda, the leader of the rebels, stating that she would help them save the world from Rashidi and her sister. The inevitable confrontation between Yushis and her sister Mizal took place at Valhalla Castle, a stronghold on the frozen tundra between the Kingdom of Zenobia and the Highlands. Yushis ended up defeating and killing her sister, setting her soul free to return to heaven once again. Yushis remained with the rebels until the very end, assisting in the defeat of Rashidi. Afterwards, she became the new Head Angel, and it is believed that she became a god herself. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

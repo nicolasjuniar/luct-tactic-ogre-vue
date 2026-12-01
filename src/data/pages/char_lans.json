@@ -1,0 +1,23 @@
+{
+  "slug": "lans",
+  "route": "/characters/lans",
+  "title": "Holy Knight Lans",
+  "displayName": "Lans Hamilton",
+  "faction": "Zenobian",
+  "factionColor": "#86efac",
+  "element": "Variable",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lnone.gif",
+  "spriteImg": "/assets/characters/lans.gif",
+  "prevChar": {
+    "slug": "vice",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "warren",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td>\n<span class=\"wiki-display-text\">Lans Hamilton</span><br>\n<span style=\"color: #86efac\" class=\"wiki-display-text\">Zenobian</span><br><br><img src=\"/assets/characters/lnone.gif\" loading=\"lazy\" alt=\"lnone\">\n</td><td><img src=\"/assets/characters/lans.gif\" loading=\"lazy\" alt=\"lans\"></td></tr></tbody></table>\n</div><br><br><span class=\"wiki-lead-text\">\nLans Hamilton is one of the veterans from Ogre Battle.  Being one of King\nTristan's Zenobian Holy Knights, he and his men were sent on a secret mission\nto retrieve Fenril's Holy Sword, the Brunhild, under the guise that they \nhad been exiled and had become mercenaries.  <br>\nDuring Bacrum's attack on Rime, Lans nobly defended the town, but was \neventually overcome and taken prisoner by the Dark Knights.  He was kept in\nan underground jail in Heigm Castle for a long time, and when he was finally \nrescued, there was something very different about him...<br>\n<br>\n<br>\n<hr>\n<br>\n<br>\n<a href=\"/characters/vice\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/warren\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Lans Hamilton Zenobian Lans Hamilton is one of the veterans from Ogre Battle. Being one of King Tristan's Zenobian Holy Knights, he and his men were sent on a secret mission to retrieve Fenril's Holy Sword, the Brunhild,",
+  "plainText": "Lans Hamilton Zenobian Lans Hamilton is one of the veterans from Ogre Battle. Being one of King Tristan's Zenobian Holy Knights, he and his men were sent on a secret mission to retrieve Fenril's Holy Sword, the Brunhild, under the guise that they had been exiled and had become mercenaries. During Bacrum's attack on Rime, Lans nobly defended the town, but was eventually overcome and taken prisoner by the Dark Knights. He was kept in an underground jail in Heigm Castle for a long time, and when he was finally rescued, there was something very different about him... Previous Character Back to main report page Next Character"
+}

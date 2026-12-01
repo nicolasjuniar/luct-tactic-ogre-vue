@@ -1,0 +1,23 @@
+{
+  "slug": "erig",
+  "route": "/characters/erig",
+  "title": "Pirate Erig",
+  "displayName": "Erig",
+  "faction": "Gargastan",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwater.gif",
+  "spriteImg": "/assets/characters/erig.gif",
+  "prevChar": {
+    "slug": "kamos",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "radlum",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Erig<br>\n<font color=\"FFFF44\">Gargastan </font></span><br><br>\n<img src=\"/assets/characters/lwater.gif\" loading=\"lazy\" alt=\"lwater\"></td><td></td><td><img src=\"/assets/characters/erig.gif\" loading=\"lazy\" alt=\"erig\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nFor various reasons, Erig became irrevocably disillusioned with the \nstate of Bacrum-Valeria, particularly with the way that Bishop Branta\nwas running the country.  As a result, he was quite eager to join the\nValeria Liberation Front, an anti-Branta guerilla organization headed\nby Sisteena and Selye Foriner, when it first formed. As the movement \ngrew and grew Erig moved on up in the ranks, gaining power, influence, \nbut most of all, trust; he was even promoted to being a captain in the \nValeria Liberation Front.  <br><br>That is, of course, until Dark \nKnights Oz and Ozma were instructed to wipe out the Liberation Front\nfollowing the Front's rescue of Priest Plancy Mown.  The Dark Knights \nquickly discovered the Front's hideout at Fort Bodo, and were quite\nmerciless in their attack, slaughtering nearly the entire Front.  The\nonly survivor that was present at Fort Bodo during the attack was \nSelye Foriner; Sisteena was with Denim and his troops, and Erig and a\nfew of his troops were away on a secret mission.  <br><br>\nIn the following weeks, Erig and his troops joined up with Selye and\ncontinued to do the work that they had set out to do.  They took refuge\nat Fort Kadoriga, until word got to Denim that there was \"pirate \nactivity\" going on there.  Denim heard, Denim came, and Erig took him \nto meet the \"leader\" of the pirates, Selye--shortly after, Selye and\nErig joined Denim's troops.\n<br><br><hr><br><br>\n<a href=\"/characters/kamos\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/radlum\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Erig Gargastan For various reasons, Erig became irrevocably disillusioned with the state of Bacrum-Valeria, particularly with the way that Bishop Branta was running the country. As a result, he was quite eager to join th",
+  "plainText": "Erig Gargastan For various reasons, Erig became irrevocably disillusioned with the state of Bacrum-Valeria, particularly with the way that Bishop Branta was running the country. As a result, he was quite eager to join the Valeria Liberation Front, an anti-Branta guerilla organization headed by Sisteena and Selye Foriner, when it first formed. As the movement grew and grew Erig moved on up in the ranks, gaining power, influence, but most of all, trust; he was even promoted to being a captain in the Valeria Liberation Front. That is, of course, until Dark Knights Oz and Ozma were instructed to wipe out the Liberation Front following the Front's rescue of Priest Plancy Mown. The Dark Knights quickly discovered the Front's hideout at Fort Bodo, and were quite merciless in their attack, slaughtering nearly the entire Front. The only survivor that was present at Fort Bodo during the attack was Selye Foriner; Sisteena was with Denim and his troops, and Erig and a few of his troops were away on a secret mission. In the following weeks, Erig and his troops joined up with Selye and continued to do the work that they had set out to do. They took refuge at Fort Kadoriga, until word got to Denim that there was \"pirate activity\" going on there. Denim heard, Denim came, and Erig took him to meet the \"leader\" of the pirates, Selye--shortly after, Selye and Erig joined Denim's troops. Previous Character Back to the main report page Next Character"
+}

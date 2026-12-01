@@ -1,0 +1,23 @@
+{
+  "slug": "kachua",
+  "route": "/characters/kachua",
+  "title": "Kachua Powell",
+  "displayName": "Kachua Powell",
+  "faction": "Bacrum",
+  "factionColor": "#fb7185",
+  "element": "Variable",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lnone.gif",
+  "spriteImg": "/assets/characters/kachua.gif",
+  "prevChar": {
+    "slug": "denim",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "vice",
+    "label": "Next Character"
+  },
+  "contentHtml": "<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\"><td>\n<span class=\"wiki-display-text\">Kachua Powell</span>\n<br><span style=\"color: #fb7185\" class=\"wiki-display-text\">Bacrum</span><br><br><img src=\"/assets/characters/lnone.gif\" loading=\"lazy\" alt=\"lnone\">\n</td><td>\n<img src=\"/assets/characters/kachua.gif\" loading=\"lazy\" alt=\"kachua\"></td></tr></tbody></table></div>\n<br><span class=\"wiki-lead-text\"><br>\nHer real name is Bersalia Overis--she is the \ndaughter of the late King Dolgare.  She starts out following her brother \nDenim around everywhere, but then tires of all the fighting and runs away. \nIn the port town of Griate, she is confronted by the Dark Knights and told of\nher true identity.  She then goes with the Dark Knights to Heigm and Banisha.\nWhen she is rescued by the Liberation Army at Banisha Castle, she either \nstabs herself or doesn't, depending on Denim's responses.  If she dies, then \nDenim becomes ruler of Valeria. If she lives, she becomes ruler of Valeria.\n<br>\n<br>\n<hr>\n<br>\n<br>\n<a href=\"/characters/denim\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to main report \npage</a><br>\n<a href=\"/characters/vice\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Kachua Powell Bacrum Her real name is Bersalia Overis--she is the daughter of the late King Dolgare. She starts out following her brother Denim around everywhere, but then tires of all the fighting and runs away. In the ",
+  "plainText": "Kachua Powell Bacrum Her real name is Bersalia Overis--she is the daughter of the late King Dolgare. She starts out following her brother Denim around everywhere, but then tires of all the fighting and runs away. In the port town of Griate, she is confronted by the Dark Knights and told of her true identity. She then goes with the Dark Knights to Heigm and Banisha. When she is rescued by the Liberation Army at Banisha Castle, she either stabs herself or doesn't, depending on Denim's responses. If she dies, then Denim becomes ruler of Valeria. If she lives, she becomes ruler of Valeria. Previous Character Back to main report page Next Character"
+}

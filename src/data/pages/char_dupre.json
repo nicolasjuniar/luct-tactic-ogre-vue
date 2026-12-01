@@ -1,0 +1,23 @@
+{
+  "slug": "dupre",
+  "route": "/characters/dupre",
+  "title": "Dupre",
+  "displayName": "Dupre",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/dupre.gif",
+  "prevChar": {
+    "slug": "ray",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "arris",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Dupre<br>\n<font color=\"AAAAAA\">Indistinct </font></span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td><img src=\"/assets/characters/dupre.gif\" loading=\"lazy\" alt=\"dupre\"> \n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nDupre hails from the legendary Kingdom of Britannia.  In particular,\nhe comes from Trinsic, which is known as the \"Town of Honour.\"  Trinsic\nis known for its valiant and loyal Paladins, of which Dupre is a \nconsummate example.  Skilled with a sword and possessing the ability \nto use white magic, Dupre set out on a quest to become the legendary \nAvatar when he heard that the world was in peril.  The Avatar has the\nability to excel in combat and magic, and is the only one that retrieve\nthe Codex of Ultimate Wisdom, a book deemed necessary to save the world.\n<br><br>\nHis quest brings him through numerous towns and dangerous dungeons, and \nthe pressure to keep on the path of virtue is high.  Throughout the \njourney, Dupre must pass the numerous tests set before him--with his \ninner and outer strength, and with the help of his loyal comrades, he \njust might have what it takes to become the Avatar and lead Britannia\ninto its Golden Age.    \n<br><br><hr><br><br>\n<a href=\"/characters/ray\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/arris\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n\n\n\n\n\n\n</span>",
+  "excerpt": "Dupre Indistinct Dupre hails from the legendary Kingdom of Britannia. In particular, he comes from Trinsic, which is known as the \"Town of Honour.\" Trinsic is known for its valiant and loyal Paladins, of which Dupre is a",
+  "plainText": "Dupre Indistinct Dupre hails from the legendary Kingdom of Britannia. In particular, he comes from Trinsic, which is known as the \"Town of Honour.\" Trinsic is known for its valiant and loyal Paladins, of which Dupre is a consummate example. Skilled with a sword and possessing the ability to use white magic, Dupre set out on a quest to become the legendary Avatar when he heard that the world was in peril. The Avatar has the ability to excel in combat and magic, and is the only one that retrieve the Codex of Ultimate Wisdom, a book deemed necessary to save the world. His quest brings him through numerous towns and dangerous dungeons, and the pressure to keep on the path of virtue is high. Throughout the journey, Dupre must pass the numerous tests set before him--with his inner and outer strength, and with the help of his loyal comrades, he just might have what it takes to become the Avatar and lead Britannia into its Golden Age. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

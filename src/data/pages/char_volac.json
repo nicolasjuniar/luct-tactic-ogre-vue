@@ -1,0 +1,23 @@
+{
+  "slug": "volac",
+  "route": "/characters/volac",
+  "title": "Dark Knight Volac",
+  "displayName": "Volac Winzalf",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Fire",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lfire.gif",
+  "spriteImg": "/assets/characters/volac.gif",
+  "prevChar": {
+    "slug": "ozma",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "ronway",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Volac Winzalf</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/lfire.gif\" loading=\"lazy\" alt=\"lfire\"></td><td></td><td>\n<img src=\"/assets/characters/volac.gif\" loading=\"lazy\" alt=\"volac\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nVolac's past is a complete mystery--all records of it were either lost or \ndestroyed.  He is well known for his unquestioning loyalty to the King of \nLodis, and is trusted next to Lans Tartare and Balzepho.  His main role in the\ngame is to watch over Bishop Branta and make sure that he doesn't act too\nrashly.  At the end of the game, he, Lans Tartare, and Balzepho escape to \nLodis, while Barbas and Martym are up to their other plan...\n<br><br><hr><br><br>\n<a href=\"/characters/ozma\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/ronway\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Volac Winzalf Lodis Volac's past is a complete mystery--all records of it were either lost or destroyed. He is well known for his unquestioning loyalty to the King of Lodis, and is trusted next to Lans Tartare and Balzep",
+  "plainText": "Volac Winzalf Lodis Volac's past is a complete mystery--all records of it were either lost or destroyed. He is well known for his unquestioning loyalty to the King of Lodis, and is trusted next to Lans Tartare and Balzepho. His main role in the game is to watch over Bishop Branta and make sure that he doesn't act too rashly. At the end of the game, he, Lans Tartare, and Balzepho escape to Lodis, while Barbas and Martym are up to their other plan... Previous Character Back to the main report page Next Character"
+}

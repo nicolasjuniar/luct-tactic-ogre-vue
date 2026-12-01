@@ -1,0 +1,23 @@
+{
+  "slug": "meliadoul",
+  "route": "/characters/meliadoul",
+  "title": "Divine Knight Meliadoul",
+  "displayName": "Meliadoul Tingel",
+  "faction": "Ivalian",
+  "factionColor": "#e2e8f0",
+  "element": "Earth",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/learth.gif",
+  "spriteImg": "/assets/characters/meliadoul.gif",
+  "prevChar": {
+    "slug": "beowulf",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "rofel",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Meliadoul Tingel<br>\n<font color=\"55CC55\">Ivalian </font></span><br><br>\n<img src=\"/assets/characters/learth.gif\" loading=\"lazy\" alt=\"learth\"></td><td></td><td><img src=\"/assets/characters/meliadoul.gif\" loading=\"lazy\" alt=\"meliadoul\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nMeliadoul is the daughter of the mighty Knight Vormav Tingel, and she\nis the only female Shrine Knight in the land of Ivalice.  Fiercely \nloyal to her family, she and her brother Izlude assisted Vormav with\nhis quest for the Zodiac Stones; High Priest Funeral rewarded her for\nher bravery and ability with the \"Sagittarius\" Stone.  In other words,\nMeliadoul was to become one of the 12 New Zodiac Braves.<br><br>\nThings changed slightly after the apparent massacre at Riovanes Castle,\nwhere her brother Izlude died in battle.  Meliadoul blamed Ramza \nBeoulve for Izlude's death, and vowed to do everything in her power to\nget revenge.  She set an ambush for Ramza at the Bervenia Free City, \nbut Ramza and his team overpowered her and forced her to retreat.\nDetermined to avenge her brother, she gathered up more strength and \nwent looking for the youngest Beoulve.<br><br>\nShe was quite surprised when she found him though, as she noticed that\nhe was fighting against the Marquis of Limberry Castle, Mesdoram Elmdor,\nwho had just used the power of the \"Gemini\" Stone to change into Zalera,\nthe Angel of Death.  During the battle that ensued, Meliadoul learned\nfrom Zalera the truth behind Izlude's death--his body was not \"suited\"\nfor the monsters of Lucavi to possess.  Meliadoul joined forces with\nRamza and defeated Zalera, sending him back to the dark side; afterwards,\nshe joined Ramza to find out what happened to her father.  She is\ncurrently fighting alongside Ramza, trying to right the wrongs that her\nfather has committed.\n<br><br><hr><br><br>\n<a href=\"/characters/beowulf\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/rofel\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Meliadoul Tingel Ivalian Meliadoul is the daughter of the mighty Knight Vormav Tingel, and she is the only female Shrine Knight in the land of Ivalice. Fiercely loyal to her family, she and her brother Izlude assisted Vo",
+  "plainText": "Meliadoul Tingel Ivalian Meliadoul is the daughter of the mighty Knight Vormav Tingel, and she is the only female Shrine Knight in the land of Ivalice. Fiercely loyal to her family, she and her brother Izlude assisted Vormav with his quest for the Zodiac Stones; High Priest Funeral rewarded her for her bravery and ability with the \"Sagittarius\" Stone. In other words, Meliadoul was to become one of the 12 New Zodiac Braves. Things changed slightly after the apparent massacre at Riovanes Castle, where her brother Izlude died in battle. Meliadoul blamed Ramza Beoulve for Izlude's death, and vowed to do everything in her power to get revenge. She set an ambush for Ramza at the Bervenia Free City, but Ramza and his team overpowered her and forced her to retreat. Determined to avenge her brother, she gathered up more strength and went looking for the youngest Beoulve. She was quite surprised when she found him though, as she noticed that he was fighting against the Marquis of Limberry Castle, Mesdoram Elmdor, who had just used the power of the \"Gemini\" Stone to change into Zalera, the Angel of Death. During the battle that ensued, Meliadoul learned from Zalera the truth behind Izlude's death--his body was not \"suited\" for the monsters of Lucavi to possess. Meliadoul joined forces with Ramza and defeated Zalera, sending him back to the dark side; afterwards, she joined Ramza to find out what happened to her father. She is currently fighting alongside Ramza, trying to right the wrongs that her father has committed. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

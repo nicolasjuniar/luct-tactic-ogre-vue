@@ -1,0 +1,23 @@
+{
+  "slug": "figaro",
+  "route": "/characters/figaro",
+  "title": "General Figaro",
+  "displayName": "Colin Figaro",
+  "faction": "Zenobian",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwater.gif",
+  "spriteImg": "/assets/characters/figaro.gif",
+  "prevChar": {
+    "slug": "luvalon",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "debonair",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Colin Figaro<br> \n<font color=\"AAFFAA\">Zenobian </font></span><br><br>\n<img src=\"/assets/characters/lwater.gif\" loading=\"lazy\" alt=\"lwater\"></td><td></td><td><img src=\"/assets/characters/figaro.gif\" loading=\"lazy\" alt=\"figaro\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nGeneral Figaro was the third Knight to be appointed to the Four Devas;\nhe was chosen particularly because of his military genius.  It was \nbecause of his strategies that the Empire was able to cut off the \nZenobians' supply source by capturing the Kalbian Peninsula.  For his\nmerits, Empress Endora entrusted the magical sword \"Durandal\" to him;\nhe was also sent to the Kalbian Peninsula to ensure that the Empire's\norder was maintained.<br><br>\nAs time passed, Figaro became discontent with the actions of\nthe Empress, who by this time was under the influence of the Dark\nMage, Rashidi.  One of those actions was the demotion of General\nDebonair, who was his best friend.  Although he didn't like or agree\nwith Endora's actions, he remained loyal to her even after Debonair \nhad joined the rebels.  It seemed like a confrontation between Debonair\nand Figaro was inevitable...<br><br>\nAnd eventually, that confrontation took place--the rebels swarmed the\nKalbian Peninsula in an attempt to liberate it from the Zeteginean\nEmpire.  Debonair confronted Figaro and implored him to rethink his\nways, especially since he was also against Endora's actions.  Figaro \nremained loyal to the Empress because of the oath that he had taken\nwhen he was appointed to the Four Devas--he ended up fighting and \nlosing a duel against Debonair.  With his last breaths, he apologized \nto Debonair, entrusted the sword \"Durandal\" to him, and asked him to\nstop the Empress from following the path of evil, even if it meant \nkilling her...<br><br> \n<br><br><hr><br><br>\n<a href=\"/characters/luvalon\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/debonair\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Colin Figaro Zenobian General Figaro was the third Knight to be appointed to the Four Devas; he was chosen particularly because of his military genius. It was because of his strategies that the Empire was able to cut off",
+  "plainText": "Colin Figaro Zenobian General Figaro was the third Knight to be appointed to the Four Devas; he was chosen particularly because of his military genius. It was because of his strategies that the Empire was able to cut off the Zenobians' supply source by capturing the Kalbian Peninsula. For his merits, Empress Endora entrusted the magical sword \"Durandal\" to him; he was also sent to the Kalbian Peninsula to ensure that the Empire's order was maintained. As time passed, Figaro became discontent with the actions of the Empress, who by this time was under the influence of the Dark Mage, Rashidi. One of those actions was the demotion of General Debonair, who was his best friend. Although he didn't like or agree with Endora's actions, he remained loyal to her even after Debonair had joined the rebels. It seemed like a confrontation between Debonair and Figaro was inevitable... And eventually, that confrontation took place--the rebels swarmed the Kalbian Peninsula in an attempt to liberate it from the Zeteginean Empire. Debonair confronted Figaro and implored him to rethink his ways, especially since he was also against Endora's actions. Figaro remained loyal to the Empress because of the oath that he had taken when he was appointed to the Four Devas--he ended up fighting and losing a duel against Debonair. With his last breaths, he apologized to Debonair, entrusted the sword \"Durandal\" to him, and asked him to stop the Empress from following the path of evil, even if it meant killing her... Previous Mystery Character Back to the main report page Next Mystery Character"
+}

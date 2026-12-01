@@ -1,0 +1,2561 @@
+[
+  {
+    "slug": "denim",
+    "route": "/characters/denim",
+    "title": "Denim Powell (Mown)",
+    "displayName": "Denim Powell (Mown)",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Variable",
+    "alignment": "Variable",
+    "elementImg": null,
+    "spriteImg": "/assets/characters/denim.gif",
+    "prevChar": null,
+    "nextChar": {
+      "slug": "kachua",
+      "label": "Next Character"
+    },
+    "excerpt": "Denim Powell (Mown) Bacrum (You choose his element; his alignment depends on your choices) His real name is Denim Mown. He used to believe that he was Walstanian, but found out that he is really Bacrumese. Mown is the le",
+    "reportLabel": "Denim"
+  },
+  {
+    "slug": "kachua",
+    "route": "/characters/kachua",
+    "title": "Kachua Powell",
+    "displayName": "Kachua Powell",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Variable",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lnone.gif",
+    "spriteImg": "/assets/characters/kachua.gif",
+    "prevChar": {
+      "slug": "denim",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "vice",
+      "label": "Next Character"
+    },
+    "excerpt": "Kachua Powell Bacrum Her real name is Bersalia Overis--she is the daughter of the late King Dolgare. She starts out following her brother Denim around everywhere, but then tires of all the fighting and runs away. In the ",
+    "reportLabel": "Kachua"
+  },
+  {
+    "slug": "vice",
+    "route": "/characters/vice",
+    "title": "Vice Bozeg",
+    "displayName": "Vice Bozeg",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Variable",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nnone.gif",
+    "spriteImg": "/assets/characters/vice.gif",
+    "prevChar": {
+      "slug": "kachua",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "lans",
+      "label": "Next Character"
+    },
+    "excerpt": "Vice Bozeg Walstanian Vice is Denim's best friend. Like Denim, Vice's role in the game is vastly determined by which path Denim takes in Baramus. If Denim refuses to go along with the Duke's orders, then Vice does, becom",
+    "reportLabel": "Vice"
+  },
+  {
+    "slug": "lans",
+    "route": "/characters/lans",
+    "title": "Holy Knight Lans",
+    "displayName": "Lans Hamilton",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Variable",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lnone.gif",
+    "spriteImg": "/assets/characters/lans.gif",
+    "prevChar": {
+      "slug": "vice",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "warren",
+      "label": "Next Character"
+    },
+    "excerpt": "Lans Hamilton Zenobian Lans Hamilton is one of the veterans from Ogre Battle. Being one of King Tristan's Zenobian Holy Knights, he and his men were sent on a secret mission to retrieve Fenril's Holy Sword, the Brunhild,",
+    "reportLabel": "Holy Knight Lans"
+  },
+  {
+    "slug": "warren",
+    "route": "/characters/warren",
+    "title": "Astrologist Warren",
+    "displayName": "Warren Moon",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Variable",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lnone.gif",
+    "spriteImg": "/assets/characters/warren.gif",
+    "prevChar": {
+      "slug": "lans",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "canopus",
+      "label": "Next Character"
+    },
+    "excerpt": "Warren Moon Zenobian Warren Moon is one of the veterans from Ogre Battle. Being King Tristan's Chief Advisor, he was sent along with Lans on the secret mission to retrieve Fenril's Holy Sword, the Brunhild, under the gui",
+    "reportLabel": "Astrologist Warren"
+  },
+  {
+    "slug": "canopus",
+    "route": "/characters/canopus",
+    "title": "Wind Rider Canopus",
+    "displayName": "Canopus Wolff",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/canopus.gif",
+    "prevChar": {
+      "slug": "warren",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "mildain",
+      "label": "Next Character"
+    },
+    "excerpt": "Canopus Wolff Zenobian Canopus Wolff is one of the veterans from Ogre Battle. Being the leader of the Zenobian Beast Army, he was sent along with Lans and Warren on the secret mission to retrieve Fenril's Holy Sword, the",
+    "reportLabel": "Wind Rider Canopus"
+  },
+  {
+    "slug": "mildain",
+    "route": "/characters/mildain",
+    "title": "White Knight Mildain",
+    "displayName": "Mildain Walhorn",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Variable",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lnone.gif",
+    "spriteImg": "/assets/characters/mildain.gif",
+    "prevChar": {
+      "slug": "canopus",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "guildus",
+      "label": "Next Character"
+    },
+    "excerpt": "Mildain Walhorn Zenobian Mildain hails from the Dalmuhd Desert, and he is another of the knights sent by Tristan to retrieve Fenril's Holy Sword, the Brunhild, under the guise that he had been exiled and had become a mer",
+    "reportLabel": "White Knight Mildain"
+  },
+  {
+    "slug": "guildus",
+    "route": "/characters/guildus",
+    "title": "White Knight Guildus",
+    "displayName": "Guildus W. Burn",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Variable",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lnone.gif",
+    "spriteImg": "/assets/characters/guildus.gif",
+    "prevChar": {
+      "slug": "mildain",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "tartare",
+      "label": "Next Character"
+    },
+    "excerpt": "Guildus W. Burn Zenobian Like Mildain, the Xanadu-born Guildus is one of the White Knights sent along to help Lans, Warren, and Canopus on their journey. During the attack on Rime, Guildus fought bravely against the Dark",
+    "reportLabel": "White Knight Guildus"
+  },
+  {
+    "slug": "tartare",
+    "route": "/characters/tartare",
+    "title": "Dark Knight Lans",
+    "displayName": "Lans Tartare",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/tartare.gif",
+    "prevChar": {
+      "slug": "guildus",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "balzepho",
+      "label": "Next Character"
+    },
+    "excerpt": "Lans Tartare Lodis Lans Tartare is the leader of the Roslolian Dark Knights in Valeria. He holds the title of \"Death Templar,\" which is the highest order of Knights in the country of Lodis--a title that only sixteen Knig",
+    "reportLabel": "Dark Knight Lans"
+  },
+  {
+    "slug": "balzepho",
+    "route": "/characters/balzepho",
+    "title": "Dark Knight Balzepho",
+    "displayName": "Balzepho Van Rams",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/balzepho.gif",
+    "prevChar": {
+      "slug": "tartare",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "barbas",
+      "label": "Next Character"
+    },
+    "excerpt": "Balzepho Van Rams Lodis Behind Lans Tartare, Balzepho is second in command of the Roslolian Dark Knights in Valeria. He is the eldest son of Volgras Van Rams, one of Lodis's top generals--it was this, along with Balzepho",
+    "reportLabel": "Dark Knight Balzepho"
+  },
+  {
+    "slug": "barbas",
+    "route": "/characters/barbas",
+    "title": "Dark Knight Barbas",
+    "displayName": "Barbas Dud Goose",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/barbas.gif",
+    "prevChar": {
+      "slug": "balzepho",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "martym",
+      "label": "Next Character"
+    },
+    "excerpt": "Barbas Dud Goose Lodis Out of the seven Roslolian Commanders, Barbas is the most violent and blood-loving. He is known to be a cold and ruthless man, who nearly beat his boss to death before Lans Tartare intervened. Duri",
+    "reportLabel": "Dark Knight Barbas"
+  },
+  {
+    "slug": "martym",
+    "route": "/characters/martym",
+    "title": "Dark Knight Martym",
+    "displayName": "Martym Nowmas",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Water",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cwater.gif",
+    "spriteImg": "/assets/characters/martym.gif",
+    "prevChar": {
+      "slug": "barbas",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "andoras",
+      "label": "Next Character"
+    },
+    "excerpt": "Martym Nowmas Lodis While not as violent as Barbas, Martym has a tendency to sit back and watch others do the dirty work, and then take all of the credit for any success that may occur. He also disobeyed Balzepho's order",
+    "reportLabel": "Dark Knight Martym"
+  },
+  {
+    "slug": "andoras",
+    "route": "/characters/andoras",
+    "title": "Dark Knight Andoras",
+    "displayName": "Andoras Gafrun",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/andoras.gif",
+    "prevChar": {
+      "slug": "martym",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "oz",
+      "label": "Next Character"
+    },
+    "excerpt": "Andoras Gafrun Lodis Andoras is a member of the Nirdum Royal Family, which was completely wiped out by Lodis during an invasion. It is not known exactly why Andoras is on the side of the people who killed his family, but",
+    "reportLabel": "Dark Knight Andoras"
+  },
+  {
+    "slug": "oz",
+    "route": "/characters/oz",
+    "title": "Dark Knight Oz",
+    "displayName": "Oz Mow Gracious",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/oz.gif",
+    "prevChar": {
+      "slug": "andoras",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "ozma",
+      "label": "Next Character"
+    },
+    "excerpt": "Oz Mow Gracious Lodis Oz and his sister Ozma are members of the Gracious family, a rich, powerful, and influential family in Lodis. Oz attended the top military academy in Lodis, and graduated at the top of his class. He",
+    "reportLabel": "Dark Knight Oz"
+  },
+  {
+    "slug": "ozma",
+    "route": "/characters/ozma",
+    "title": "Dark Knight Ozma",
+    "displayName": "Ozma Mow Gracious",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/ozma.gif",
+    "prevChar": {
+      "slug": "oz",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "volac",
+      "label": "Next Character"
+    },
+    "excerpt": "Ozma Mow Gracious Lodis Like Oz, she is a member of the politicially significant family in Lodis, the Gracious family. She attended the finest magic school in Lodis, graduating at the top of her class and particularly sp",
+    "reportLabel": "Dark Knight Ozma"
+  },
+  {
+    "slug": "volac",
+    "route": "/characters/volac",
+    "title": "Dark Knight Volac",
+    "displayName": "Volac Winzalf",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/volac.gif",
+    "prevChar": {
+      "slug": "ozma",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "ronway",
+      "label": "Next Character"
+    },
+    "excerpt": "Volac Winzalf Lodis Volac's past is a complete mystery--all records of it were either lost or destroyed. He is well known for his unquestioning loyalty to the King of Lodis, and is trusted next to Lans Tartare and Balzep",
+    "reportLabel": "Dark Knight Volac"
+  },
+  {
+    "slug": "ronway",
+    "route": "/characters/ronway",
+    "title": "Duke Ronway",
+    "displayName": "Judah Ronway",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/ronway.gif",
+    "prevChar": {
+      "slug": "volac",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "leonard",
+      "label": "Next Character"
+    },
+    "excerpt": "Judah Ronway Walstanian Duke Ronway is the leader of the Walsta Liberation Army, a group fighting for its freedom in a war against the Gargastan Kingdom. He is known for his charisma and organizational ability, and is ve",
+    "reportLabel": "Duke Ronway"
+  },
+  {
+    "slug": "leonard",
+    "route": "/characters/leonard",
+    "title": "Knight Leonard",
+    "displayName": "Leonard Leci Limon",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/leonard.gif",
+    "prevChar": {
+      "slug": "ronway",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "presance",
+      "label": "Next Character"
+    },
+    "excerpt": "Leonard Leci Limon Walstanian As Duke Ronway's right-hand man, Leonard is the highest ranking officer in the Walsta Liberation Army. He tends to be a bit unemotional, but rational at all times. He is a brilliant strategi",
+    "reportLabel": "Knight Leonard"
+  },
+  {
+    "slug": "presance",
+    "route": "/characters/presance",
+    "title": "Father Presance",
+    "displayName": "Donald Presance",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/presance.gif",
+    "prevChar": {
+      "slug": "leonard",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "voltel",
+      "label": "Next Character"
+    },
+    "excerpt": "Donald Presance Walstanian A high-order priest of Walsta, Presance was in charge of an orphanage based in Krizar. Along with his assistants, he performed many good deeds; together, they were instrumental in minimizing th",
+    "reportLabel": "Father Presance"
+  },
+  {
+    "slug": "voltel",
+    "route": "/characters/voltel",
+    "title": "Voltel",
+    "displayName": "Voltel",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/voltel.gif",
+    "prevChar": {
+      "slug": "presance",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "sara",
+      "label": "Next Character"
+    },
+    "excerpt": "Voltel Walstanian Graduating from one of the best military academies in Walsta, Voltel was assigned the important task of protecting Father Presance, one of the highest-order priests in Walsta. He would go along with Pre",
+    "reportLabel": "Voltel"
+  },
+  {
+    "slug": "sara",
+    "route": "/characters/sara",
+    "title": "Sara",
+    "displayName": "Sara",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/sara.gif",
+    "prevChar": {
+      "slug": "voltel",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "felicia",
+      "label": "Next Character"
+    },
+    "excerpt": "Sara Walstanian Having a quick eye and even a quicker hand, Sara earned the title of \"Sniper\" and went to work for the Walstanian Government, which was the leading body of Walsta before Duke Ronway came into power. When ",
+    "reportLabel": "Sara"
+  },
+  {
+    "slug": "felicia",
+    "route": "/characters/felicia",
+    "title": "Felicia",
+    "displayName": "Felicia",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/felicia.gif",
+    "prevChar": {
+      "slug": "sara",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "aloser",
+      "label": "Next Character"
+    },
+    "excerpt": "Felicia Walstanian Felicia is actually a long-time friend of Presance, the Walstanian Priest responsible for overseeing Walsta's orphanages. She assists him in his day-to-day tasks, and she has grown to love the children",
+    "reportLabel": "Felicia"
+  },
+  {
+    "slug": "aloser",
+    "route": "/characters/aloser",
+    "title": "Aloser Danya",
+    "displayName": "Aloser Danya",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/aloser.gif",
+    "prevChar": {
+      "slug": "felicia",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "forcas",
+      "label": "Next Character"
+    },
+    "excerpt": "Aloser Danya Walstanian Having the reputation of being the sharpest shooter in Valeria, Aloser was a welcome addition to the Walsta Liberation Army. Leonard Leci Limon is her boyfriend, and the two of them serve Duke Ron",
+    "reportLabel": "Aloser"
+  },
+  {
+    "slug": "forcas",
+    "route": "/characters/forcas",
+    "title": "Knight Forcas",
+    "displayName": "Forcas Lida Rhende",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/forcas.gif",
+    "prevChar": {
+      "slug": "aloser",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "byan",
+      "label": "Next Character"
+    },
+    "excerpt": "Forcas Lida Rhende Bacrum Forcas graduated first in his class from the finest military school in all of Valeria, and he is known throughout Valeria for his splendid combination of strength, courage, and genius. Like all ",
+    "reportLabel": "Knight Forcas"
+  },
+  {
+    "slug": "byan",
+    "route": "/characters/byan",
+    "title": "Magician Byan",
+    "displayName": "Byan Rozen Ohwn",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/byan.gif",
+    "prevChar": {
+      "slug": "forcas",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "sisteena",
+      "label": "Next Character"
+    },
+    "excerpt": "Byan Rozen Ohwn Bacrum Like Forcas, Byan is an extremely intelligent individual, and he was head of Bacrum's top magic school. However, he also had some conflicts with the policies of Branta, and left to join the Valeria",
+    "reportLabel": "Magician Byan"
+  },
+  {
+    "slug": "sisteena",
+    "route": "/characters/sisteena",
+    "title": "Windy Sisteena",
+    "displayName": "Sisteena Foriner",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/sisteena.gif",
+    "prevChar": {
+      "slug": "byan",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "selye",
+      "label": "Next Character"
+    },
+    "excerpt": "Sisteena Foriner Bacrum The second youngest daughter of the High Priest Moruba, Sisteena leaves with her older sister Selye to form the Valeria Liberation Front after their mother dies. While being second in command of t",
+    "reportLabel": "Windy Sisteena"
+  },
+  {
+    "slug": "selye",
+    "route": "/characters/selye",
+    "title": "Fire Selye",
+    "displayName": "Selye Foriner",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/selye.gif",
+    "prevChar": {
+      "slug": "sisteena",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "olivia",
+      "label": "Next Character"
+    },
+    "excerpt": "Selye Foriner Bacrum Selye is the eldest daughter of the High Priest Moruba, and like Moruba's youngest daughter Olivia, Selye used to be a priest of the Filaha Order, preaching about hope, faith, and other religious bel",
+    "reportLabel": "Fire Selye"
+  },
+  {
+    "slug": "olivia",
+    "route": "/characters/olivia",
+    "title": "Water Olivia",
+    "displayName": "Olivia Foriner",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/olivia.gif",
+    "prevChar": {
+      "slug": "selye",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "shelley",
+      "label": "Next Character"
+    },
+    "excerpt": "Olivia Foriner Bacrum Out of the High Priest Moruba's four daughters, Olivia is the youngest and most admired by the people. While her other three sisters left in their own respective ways, Olivia stayed with her father ",
+    "reportLabel": "Water Olivia"
+  },
+  {
+    "slug": "shelley",
+    "route": "/characters/shelley",
+    "title": "Earth Shelley",
+    "displayName": "Shelley Foriner",
+    "faction": "Bacrum",
+    "factionColor": "#fb7185",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/shelley.gif",
+    "prevChar": {
+      "slug": "olivia",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "zapan",
+      "label": "Next Character"
+    },
+    "excerpt": "Shelley Foriner Bacrum Shelley is the second eldest of Moruba's daughters. She was closest to her mother of the four daughters, and when her mother died she blamed her father. Like Selye, Shelley has the belief that vict",
+    "reportLabel": "Earth Shelley"
+  },
+  {
+    "slug": "zapan",
+    "route": "/characters/zapan",
+    "title": "Zapan Illudus",
+    "displayName": "Zapan Illudus",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Wind",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cwind.gif",
+    "spriteImg": "/assets/characters/zapan.gif",
+    "prevChar": {
+      "slug": "shelley",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "nybbas",
+      "label": "Next Character"
+    },
+    "excerpt": "Zapan Illudus Walstanian Money is the language of Zapan Illudus, as he is one of the more notorious mercenaries from the land of Walsta. It is rumored that he would not hesitate to sell his own mother if the price was ri",
+    "reportLabel": "Zapan"
+  },
+  {
+    "slug": "nybbas",
+    "route": "/characters/nybbas",
+    "title": "Necromancer Nybbas",
+    "displayName": "Nybbas Obderhode",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/nybbas.gif",
+    "prevChar": {
+      "slug": "zapan",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "orias",
+      "label": "Next Character"
+    },
+    "excerpt": "Nybbas Obderhode Gargastan Nybbas is definitely one of the unique characters of the game. Unlike his fellow Gargastans, he doesn't really care at all about the ethnic war between Walsta and Gargastan. He is not a very so",
+    "reportLabel": "Necromancer Nybbas"
+  },
+  {
+    "slug": "orias",
+    "route": "/characters/orias",
+    "title": "Monk Orias",
+    "displayName": "Orias Obderhode",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/orias.gif",
+    "prevChar": {
+      "slug": "nybbas",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "debordes",
+      "label": "Next Character"
+    },
+    "excerpt": "Orias Obderhode Gargastan Although she is the daughter of Necromancer Nybbas, Orias Obderhode could not be more different than her father. While Nybbas desperately tries to perfect his art, Orias is a holy monk who serve",
+    "reportLabel": "Monk Orias"
+  },
+  {
+    "slug": "debordes",
+    "route": "/characters/debordes",
+    "title": "Knight Debordes",
+    "displayName": "Debordes Obderhode",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/debordes.gif",
+    "prevChar": {
+      "slug": "orias",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "barbatos",
+      "label": "Next Character"
+    },
+    "excerpt": "Debordes Obderhode Gargastan Although physically alive, Debordes lacks his soul. While alive, he was a member of a political group that opposed Cardinal Barbatos; because of his involvement with that group, he is execute",
+    "reportLabel": "Knight Debordes"
+  },
+  {
+    "slug": "barbatos",
+    "route": "/characters/barbatos",
+    "title": "Cardinal Barbatos",
+    "displayName": "Rayunder Barbatos",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/barbatos.gif",
+    "prevChar": {
+      "slug": "debordes",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "zaebos",
+      "label": "Next Character"
+    },
+    "excerpt": "Rayunder Barbatos Gargastan Cardinal Barbatos is the fearless leader of the Gargastan Army, known for his quick temper and drastic actions. As the leader of the Gargastans, he decided that he wanted all of Southern Valer",
+    "reportLabel": "Cardinal Barbatos"
+  },
+  {
+    "slug": "zaebos",
+    "route": "/characters/zaebos",
+    "title": "Knight Zaebos",
+    "displayName": "Zaebos Rozenbach",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/zaebos.gif",
+    "prevChar": {
+      "slug": "barbatos",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "jenounes",
+      "label": "Next Character"
+    },
+    "excerpt": "Zaebos Rozenbach Gargastan Zaebos serves as the right-hand man of Cardinal Barbatos. He is an extremely intelligent, efficient, and loyal follower of the Cardinal, and as a result he is placed in charge of enforcing Barb",
+    "reportLabel": "Knight Zaebos"
+  },
+  {
+    "slug": "jenounes",
+    "route": "/characters/jenounes",
+    "title": "Dragoon Jenounes",
+    "displayName": "Jenounes Apatizer",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/jenounes.gif",
+    "prevChar": {
+      "slug": "zaebos",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "oxyones",
+      "label": "Next Character"
+    },
+    "excerpt": "Jenounes Apatizer Gargastan Jenounes is the former leader of the Gargastan Dragoon Battalion. While the leader, he was a very respected and admired fighter, and he was well-known for his loyalty to his organization. Howe",
+    "reportLabel": "Dragoon Jenounes"
+  },
+  {
+    "slug": "oxyones",
+    "route": "/characters/oxyones",
+    "title": "Dragon Tamer Oxyones",
+    "displayName": "Oxyones Lavin",
+    "faction": "Gargastan",
+    "factionColor": "#ffff44",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/oxyones.gif",
+    "prevChar": {
+      "slug": "jenounes",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "haborym",
+      "label": "Next Character"
+    },
+    "excerpt": "Oxyones Lavin Gargastan Oxyones was born in the village of Bask, which is located at the northern boundary of the Gargastan Kingdom. Although the people of Bask lived in the Gargastan region, they were very loyal to the ",
+    "reportLabel": "Dragon Tamer Oxyones"
+  },
+  {
+    "slug": "haborym",
+    "route": "/characters/haborym",
+    "title": "Blade Master Haborym",
+    "displayName": "Haborym Van Rams",
+    "faction": "Lodis",
+    "factionColor": "#aa44aa",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/haborym.gif",
+    "prevChar": {
+      "slug": "oxyones",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "payton",
+      "label": "Next Character"
+    },
+    "excerpt": "Haborym Van Rams Lodis Haborym is the second son of one of the most revered people in Lodis, Major Volgras Van Rams. As a child he trained in the art of swordsmanship, while his older brother Balzepho became more involve",
+    "reportLabel": "Blade Master Haborym"
+  },
+  {
+    "slug": "payton",
+    "route": "/characters/payton",
+    "title": "Knight Payton",
+    "displayName": "Payton",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/payton.gif",
+    "prevChar": null,
+    "nextChar": {
+      "slug": "beilev",
+      "label": "Next Character"
+    },
+    "excerpt": "Payton Walstanian After years of loyal service, Payton was promoted to a Commander, and was put in charge of a battalion in the Walsta Liberation Army. As a higher-ranking officer, Payton also serves as one of Duke Ronwa",
+    "reportLabel": "Knight Payton"
+  },
+  {
+    "slug": "beilev",
+    "route": "/characters/beilev",
+    "title": "Father Beilev",
+    "displayName": "Beilev",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/beilev.gif",
+    "prevChar": {
+      "slug": "payton",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "apsala",
+      "label": "Next Character"
+    },
+    "excerpt": "Beilev Walstanian Another one of the high-ranking magicians in the Walsta Liberation Army, Beilev found himself on Duke Ronway's advisory board soon after Ronway reclaimed his role as leader of Walsta. Beilev is known fo",
+    "reportLabel": "Father Beilev"
+  },
+  {
+    "slug": "apsala",
+    "route": "/characters/apsala",
+    "title": "Priest Apsala",
+    "displayName": "Apsala",
+    "faction": "Walstanian",
+    "factionColor": "#38bdf8",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/apsala.gif",
+    "prevChar": {
+      "slug": "beilev",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "festa",
+      "label": "Next Character"
+    },
+    "excerpt": "Apsala Walstanian A high-ranking magician in the Walsta Liberation Army, Apsala was promoted to Duke Ronway's advisory council with Payton because of her sincerity and loyalty to her people. As an advisor, Apsala's prior",
+    "reportLabel": "Priest Apsala"
+  },
+  {
+    "slug": "festa",
+    "route": "/characters/festa",
+    "title": "Valkyrie Festa",
+    "displayName": "Festa",
+    "faction": "Walstanian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/festa.gif",
+    "prevChar": {
+      "slug": "apsala",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "tamuzu",
+      "label": "Next Character"
+    },
+    "excerpt": "Festa Walstanian Due to her energy and wisdom, Festa was appointed by Duke Ronway to be the commander of the Second Infantry Unit of the Walsta Liberation Army. Once the Walsta Liberation Army began to gain power over th",
+    "reportLabel": "Valkyrie Festa"
+  },
+  {
+    "slug": "tamuzu",
+    "route": "/characters/tamuzu",
+    "title": "Tamuzu",
+    "displayName": "Tamuzu",
+    "faction": "Walstanian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/tamuzu.gif",
+    "prevChar": {
+      "slug": "festa",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "kamos",
+      "label": "Next Character"
+    },
+    "excerpt": "Tamuzu Walstanian After Vice broke away from the Liberation Army, Tamuzu was appointed as his successor, as the leader of the Third Guerilla Unit of the Walsta Liberation Army. After some time, he was also appointed as o",
+    "reportLabel": "Knight Tamuzu"
+  },
+  {
+    "slug": "kamos",
+    "route": "/characters/kamos",
+    "title": "Kamos",
+    "displayName": "Kamos",
+    "faction": "Walstanian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/kamos.gif",
+    "prevChar": {
+      "slug": "tamuzu",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "erig",
+      "label": "Next Character"
+    },
+    "excerpt": "Kamos Walstanian Kamos fought many brave battles against the Gargastans during the infancy of the Walsta Liberation Movement; for this, he is a well-respected magician within the ranks of the Liberation Army. Over the ye",
+    "reportLabel": "Magician Kamos"
+  },
+  {
+    "slug": "erig",
+    "route": "/characters/erig",
+    "title": "Pirate Erig",
+    "displayName": "Erig",
+    "faction": "Gargastan",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/erig.gif",
+    "prevChar": {
+      "slug": "kamos",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "radlum",
+      "label": "Next Character"
+    },
+    "excerpt": "Erig Gargastan For various reasons, Erig became irrevocably disillusioned with the state of Bacrum-Valeria, particularly with the way that Bishop Branta was running the country. As a result, he was quite eager to join th",
+    "reportLabel": "Pirate Erig"
+  },
+  {
+    "slug": "radlum",
+    "route": "/characters/radlum",
+    "title": "Warlock Radlum",
+    "displayName": "Radlum",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwater.gif",
+    "spriteImg": "/assets/characters/radlum.gif",
+    "prevChar": {
+      "slug": "erig",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "falfadet",
+      "label": "Next Character"
+    },
+    "excerpt": "Radlum Indistinct Not much is known about Radlum except for the fact that he is rumoured to be from an ancient magical kingdom. Virtually nothing is known about this kingdom, but it is possible that Radlum is one of the ",
+    "reportLabel": "Warlock Radlum"
+  },
+  {
+    "slug": "falfadet",
+    "route": "/characters/falfadet",
+    "title": "Poisoner Falfadet",
+    "displayName": "Falfadet Geb Resmoaria",
+    "faction": "Bacrum",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/vepar.gif",
+    "prevChar": {
+      "slug": "radlum",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "vepar",
+      "label": "Next Character"
+    },
+    "excerpt": "Falfadet Geb Resmoaria Bacrum Falfadet used to be a doctor in Bacrum-Valeria, but then developed an interest in various kinds of poison; she changed from a doctor to a \"venefik\" or poison expert, and worked on her magic ",
+    "reportLabel": "Poisoner Falfadet"
+  },
+  {
+    "slug": "vepar",
+    "route": "/characters/vepar",
+    "title": "White Wizard Vepar",
+    "displayName": "Vepar",
+    "faction": "Bacrum",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/vepar.gif",
+    "prevChar": {
+      "slug": "falfadet",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "belzbute",
+      "label": "Next Character"
+    },
+    "excerpt": "Vepar Bacrum Vepar was a magician who desired to master white and black magic. While black magic came to her easily, Vepar could not receive the gods' blessings in order to be able to master white magic, and therefore co",
+    "reportLabel": "White Wizard Vepar"
+  },
+  {
+    "slug": "belzbute",
+    "route": "/characters/belzbute",
+    "title": "Demon Belzbute",
+    "displayName": "Belzbute",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/belzbute.gif",
+    "prevChar": {
+      "slug": "vepar",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "mordiart",
+      "label": "Next Character"
+    },
+    "excerpt": "Belzbute Indistinct Belzbute may look like a normal human at first glance, but she is actually a demon in human form who serves the Dark God, Asmodeus. It is almost certain that she was summoned from the Dark World by a ",
+    "reportLabel": "Demon Belzbute"
+  },
+  {
+    "slug": "mordiart",
+    "route": "/characters/mordiart",
+    "title": "Sorceror Mordiart",
+    "displayName": "Mordiart",
+    "faction": "Walstanian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwater.gif",
+    "spriteImg": "/assets/characters/mordiart.gif",
+    "prevChar": {
+      "slug": "belzbute",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "ramidos",
+      "label": "Next Character"
+    },
+    "excerpt": "Mordiart Walstanian Mordiart was a loyal servant to Duke Ronway, earning himself a position of authority within the ranks of the Walsta Liberation Army. In the Lawful route, Mordiart discovered Denim's and Leonard's plan",
+    "reportLabel": "Sorceror Mordiart"
+  },
+  {
+    "slug": "ramidos",
+    "route": "/characters/ramidos",
+    "title": "Summoner Ramidos",
+    "displayName": "Ramidos",
+    "faction": "Walstanian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/vepar.gif",
+    "prevChar": {
+      "slug": "mordiart",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "brutakox",
+      "label": "Next Character"
+    },
+    "excerpt": "Ramidos Walstanian Ramidos is a trained Summoner, and he has the power to call forth the undead, much like Necromancer Nybbas. With his undead army, Ramidos has the ability to hold his own with just about any band of Kni",
+    "reportLabel": "Summoner Ramidos"
+  },
+  {
+    "slug": "brutakox",
+    "route": "/characters/brutakox",
+    "title": "Sorceror Brutakox",
+    "displayName": "Brutakox",
+    "faction": "Gargastan",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/brutakox.gif",
+    "prevChar": {
+      "slug": "ramidos",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "mutsua",
+      "label": "Next Character"
+    },
+    "excerpt": "Brutakox Gargastan Brutakox is known for being one of the more powerful Gargastan magicians, and he is also a loyal servant to Cardinal Barbatos. With his incredible knowledge of magic and strategy, Brutakox produced a n",
+    "reportLabel": "Sorceror Brutakox"
+  },
+  {
+    "slug": "mutsua",
+    "route": "/characters/mutsua",
+    "title": "Summoner Mutsua",
+    "displayName": "Mutsua",
+    "faction": "Gargastan",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/vepar.gif",
+    "prevChar": {
+      "slug": "brutakox",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "moruba",
+      "label": "Next Character"
+    },
+    "excerpt": "Mutsua Gargastan Mutsua is known for being one of the more powerful Gargastan magicians, and a loyal servant of Cardinal Barbatos. He has a lot of power, and learned from Necromancer Nybbas himself how to summon the unde",
+    "reportLabel": "Summoner Mutsua"
+  },
+  {
+    "slug": "moruba",
+    "route": "/characters/moruba",
+    "title": "High Priest Moruba",
+    "displayName": "Moruba Foriner",
+    "faction": "Bacrum",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/moruba.gif",
+    "prevChar": {
+      "slug": "mutsua",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "branta",
+      "label": "Next Character"
+    },
+    "excerpt": "Moruba Foriner Bacrum High Priest Moruba is a devout follower of Filaha, and one of the most respected men in the land of Valeria. Over time, Moruba became more and more involved with the politics of the land, and ended ",
+    "reportLabel": "High Priest Moruba"
+  },
+  {
+    "slug": "branta",
+    "route": "/characters/branta",
+    "title": "Bishop Branta",
+    "displayName": "Branta Mown",
+    "faction": "Bacrum",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cwater.gif",
+    "spriteImg": "/assets/characters/branta.gif",
+    "prevChar": {
+      "slug": "moruba",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "plancy",
+      "label": "Next Character"
+    },
+    "excerpt": "Branta Mown Bacrum Originally from a commoner class, Branta managed to work his way up the ranks of nobility in Valeria. King Dolgare had an affair with a servant named Manafloa who eventually gave birth to a daughter, w",
+    "reportLabel": "Bishop Branta"
+  },
+  {
+    "slug": "plancy",
+    "route": "/characters/plancy",
+    "title": "Father Plancy",
+    "displayName": "Plancy Mown",
+    "faction": "Bacrum",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/plancy.gif",
+    "prevChar": {
+      "slug": "branta",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "ganb",
+      "label": "Next Character"
+    },
+    "excerpt": "Plancy Mown Bacrum Plancy is of commoner blood, but unlike his brother Branta he did not strive for power--he was perfectly content being a Priest of Filaha. He was very respected among the people of Valeria, and his nam",
+    "reportLabel": "Father Plancy"
+  },
+  {
+    "slug": "ganb",
+    "route": "/characters/ganb",
+    "title": "Conceited Ganb",
+    "displayName": "Ganb Backstein",
+    "faction": "Gargastan",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwater.gif",
+    "spriteImg": "/assets/characters/ganb.gif",
+    "prevChar": {
+      "slug": "plancy",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "deneb",
+      "label": "Next Character"
+    },
+    "excerpt": "Ganb Backstein Gargastan Beast Master Ganb was one of the more loyal followers of Cardinal Barbatos, the leader of the Gargastan Kingdom. However, he has had trouble working with others in the past because of the way he ",
+    "reportLabel": "Conceited Ganb"
+  },
+  {
+    "slug": "deneb",
+    "route": "/characters/deneb",
+    "title": "Witch Deneb",
+    "displayName": "Deneb Rhobe",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/deneb.gif",
+    "prevChar": {
+      "slug": "ganb",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "rendal",
+      "label": "Next Character"
+    },
+    "excerpt": "Deneb Rhobe Zenobian Deneb is a legendary figure in the realm of Zenobia--known for being extremely beautiful, intelligent, and dedicated to her research. She seems to have an infatuation with pumpkins, and uses them in ",
+    "reportLabel": "Witch Deneb"
+  },
+  {
+    "slug": "rendal",
+    "route": "/characters/rendal",
+    "title": "Gunner Rendal",
+    "displayName": "Rendal",
+    "faction": "Gargastan",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/rendal.gif",
+    "prevChar": {
+      "slug": "deneb",
+      "label": "Previous Character"
+    },
+    "nextChar": null,
+    "excerpt": "Rendal Gargastan Rendal is one of the few characters in Valeria that knows the workings and true potential of the \"gun.\" He was trained in the southern continent of Barabauda, and he can use a gun as an ultimate long-dis",
+    "reportLabel": "Gunner Rendal"
+  },
+  {
+    "slug": "tgcid",
+    "route": "/characters/tgcid",
+    "title": "Thundergod Cid",
+    "displayName": "Cidolfas Orlandu",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/tgcid.gif",
+    "prevChar": null,
+    "nextChar": {
+      "slug": "agrias",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Cidolfas Orlandu Ivalian One of the great warriors of the Fifty Year War in the land of Ivalice, his swordsmanship is second to none. He is the leader of the Nanten Knights, which come from the kingdom of Zeltennia, wher",
+    "reportLabel": "Thundergod Cid"
+  },
+  {
+    "slug": "agrias",
+    "route": "/characters/agrias",
+    "title": "Holy Knight Agrias",
+    "displayName": "Agrias Oaks",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/agrias.gif",
+    "prevChar": {
+      "slug": "tgcid",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "saradin",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Agrias Oaks Ivalian Agrias belongs to the Holy St. Konoe Knights of Glabados Church. Her main role is that of Princess Ovelia's guardian, as both Ovelia's mother and father have died. She feels deep sympathy for the prin",
+    "reportLabel": "Holy Knight Agrias"
+  },
+  {
+    "slug": "saradin",
+    "route": "/characters/saradin",
+    "title": "Sorcerer Saradin",
+    "displayName": "Saradin Carm",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cwater.gif",
+    "spriteImg": "/assets/characters/saradin.gif",
+    "prevChar": {
+      "slug": "agrias",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "wiegraf",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Saradin CarmZenobian Saradin is the elder of the Balmoria region in Zenobia, quite possibly one of the most revered leaders in Zenobian history. Although he is a high-level sorcerer with remarkable powers, he practices a",
+    "reportLabel": "Sorcerer Saradin"
+  },
+  {
+    "slug": "wiegraf",
+    "route": "/characters/wiegraf",
+    "title": "White Knight Wiegraf",
+    "displayName": "Wiegraf Folles",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/wiegraf.gif",
+    "prevChar": {
+      "slug": "saradin",
+      "label": "Previous Character"
+    },
+    "nextChar": {
+      "slug": "hikash",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Wiegraf Folles Ivalian Wiegraf is a veteran of the Fifty Year War, where he fought bravely for the side of Ivalice. The war created a sort of equality among the people of Ivalice, as commoner and noble united to drive th",
+    "reportLabel": "White Knight Wiegraf"
+  },
+  {
+    "slug": "hikash",
+    "route": "/characters/hikash",
+    "title": "Overlord Hikash",
+    "displayName": "Hikash Vinzalf",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/hikash.gif",
+    "prevChar": {
+      "slug": "wiegraf",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "ashe",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Hikash Vinzalf Zenobian General Hikash is one of the most famous leaders in Zenobian history. A honorable man, Hikash is a well known, well respected, and feared warrior on the battlefield--he fought on the front lines a",
+    "reportLabel": "Overlord Hikash"
+  },
+  {
+    "slug": "ashe",
+    "route": "/characters/ashe",
+    "title": "Knight Ashe",
+    "displayName": "Ashe",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/ashe.gif",
+    "prevChar": {
+      "slug": "hikash",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "previa",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Ashe Zenobian Before the reign of the Zeteginean Empire in the land of Zenobia, Ashe was the lead Knight responsible for protecting the Zenobian Royal Family. However, shortly after Empress Endora's army conquered Zenobi",
+    "reportLabel": "Knight Ashe"
+  },
+  {
+    "slug": "previa",
+    "route": "/characters/previa",
+    "title": "General Previa",
+    "displayName": "Alfin Previa",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/previa.gif",
+    "prevChar": {
+      "slug": "ashe",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "luvalon",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Alfin Previa Zenobian General Previa is one of Empress Endora's elite guardians (commonly known as the Devas). He was the first Knight to be promoted to this position of honor, as he excels at both swordsmanship and the ",
+    "reportLabel": "General Previa"
+  },
+  {
+    "slug": "luvalon",
+    "route": "/characters/luvalon",
+    "title": "General Luvalon",
+    "displayName": "Dennis Luvalon",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/luvalon.gif",
+    "prevChar": {
+      "slug": "previa",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "figaro",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Dennis Luvalon Zenobian General Luvalon is most known for his incredible strength and stamina, which were augmented by bathing Luvalon in Dragon's Blood when he was a baby. A northern legend claims that Luvalon's one and",
+    "reportLabel": "General Luvalon"
+  },
+  {
+    "slug": "figaro",
+    "route": "/characters/figaro",
+    "title": "General Figaro",
+    "displayName": "Colin Figaro",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/figaro.gif",
+    "prevChar": {
+      "slug": "luvalon",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "debonair",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Colin Figaro Zenobian General Figaro was the third Knight to be appointed to the Four Devas; he was chosen particularly because of his military genius. It was because of his strategies that the Empire was able to cut off",
+    "reportLabel": "General Figaro"
+  },
+  {
+    "slug": "debonair",
+    "route": "/characters/debonair",
+    "title": "General Debonair",
+    "displayName": "Kaus Debonair",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/debonair.gif",
+    "prevChar": {
+      "slug": "figaro",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "vormav",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Kaus Debonair Zenobian Kaus Debonair was the fourth and final Knight to be appointed to the Four Devas by Empress Endora. Debonair's appointment to the Four Devas was somewhat unusual because he did not come from a rich ",
+    "reportLabel": "General Debonair"
+  },
+  {
+    "slug": "vormav",
+    "route": "/characters/vormav",
+    "title": "Shrine Knight Vormav",
+    "displayName": "Vormav Tingel",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/vormav.gif",
+    "prevChar": {
+      "slug": "debonair",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "rauny",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Vormav Tingel Ivalian Vormav Tingel is another one of the Knights to became famous for his acts of bravery during the Fifty Year War. He was known for being a very religious Knight who remained loyal to the Church of Gla",
+    "reportLabel": "Shrine Knight Vormav"
+  },
+  {
+    "slug": "rauny",
+    "route": "/characters/rauny",
+    "title": "Paladin Rauny",
+    "displayName": "Rauny Vinzalf",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/rauny.gif",
+    "prevChar": {
+      "slug": "vormav",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "tristan",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Rauny Vinzalf Zenobian Rauny is the only child of the hero and Zenobian legend, Overlord Hikash; like her father, she lives in the chilly Highlands Kingdom of Xanadu (the same place where Sir Guildus comes from). Her mot",
+    "reportLabel": "Paladin Rauny"
+  },
+  {
+    "slug": "tristan",
+    "route": "/characters/tristan",
+    "title": "Prince Tristan",
+    "displayName": "Tristan Zenobia",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/tristan.gif",
+    "prevChar": {
+      "slug": "rauny",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "fenril",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Tristan Zenobia Zenobian Tristan is the son of the legendary King Gran, and is the only living member of the Zenobia Royal Family. The reason for this is because shortly after the Zeteginean Empire conquered the Kingdom ",
+    "reportLabel": "Prince Tristan"
+  },
+  {
+    "slug": "fenril",
+    "route": "/characters/fenril",
+    "title": "High Knight Fenril",
+    "displayName": "Fenril of Ice",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/fenril.gif",
+    "prevChar": {
+      "slug": "tristan",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "norn",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Fenril of Ice Zenobian Legends of the \"Ogre Battle\" have been commonly told in Zenobia for eons. Essentially, the humans and ogres were at war with each other in an epic battle to determine which race would rule the worl",
+    "reportLabel": "High Knight Fenril"
+  },
+  {
+    "slug": "norn",
+    "route": "/characters/norn",
+    "title": "Monk Norn",
+    "displayName": "Norn Blair",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/norn.gif",
+    "prevChar": {
+      "slug": "fenril",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "cyan",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Norn Blair Zenobian A scholar of ancient history, Norn is also a certified Roshian priest; she is a close friend of Rauny Vinzalf, and is the lover of Kaus Debonair, one of the four Devas of the Zeteginean Empire. Highly",
+    "reportLabel": "Monk Norn"
+  },
+  {
+    "slug": "cyan",
+    "route": "/characters/cyan",
+    "title": "Knight Cyan",
+    "displayName": "Cyan Garamond",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwater.gif",
+    "spriteImg": "/assets/characters/cyan.gif",
+    "prevChar": {
+      "slug": "norn",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "slust",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Cyan Garamond Indistinct Cyan is the former leader of the Doma Knight Brigade, faithfully serving the King and Kingdom of Doma for over twenty years. All of that changed, however, when the Vector Empire began to invade t",
+    "reportLabel": "Knight Cyan"
+  },
+  {
+    "slug": "slust",
+    "route": "/characters/slust",
+    "title": "High Knight Slust",
+    "displayName": "Slust the Red",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/slust.gif",
+    "prevChar": {
+      "slug": "cyan",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "fogel",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Slust the Red Zenobian Like Fenril, Slust the Red is one of the three High Knights who, along with the twelve White Wizards, saved the world from the ogres and the demons who were supporting them. Out of the three High K",
+    "reportLabel": "High Knight Slust"
+  },
+  {
+    "slug": "fogel",
+    "route": "/characters/fogel",
+    "title": "High Knight Fogel",
+    "displayName": "Dragon Fogel",
+    "faction": "Zenobian",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/fogel.gif",
+    "prevChar": {
+      "slug": "slust",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "ragnar",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Dragon Fogel Zenobian Out of all the warriors in Zenobia, Fogel is without a doubt the strongest. Undefeated in combat, Fogel possesses an extraordinary amount of strength, skill, and stamina--his courage as a warrior is",
+    "reportLabel": "High Knight Fogel"
+  },
+  {
+    "slug": "ragnar",
+    "route": "/characters/ragnar",
+    "title": "Knight Ragnar",
+    "displayName": "Ragnar",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/ragnar.gif",
+    "prevChar": {
+      "slug": "fogel",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "beowulf",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Ragnar Indistinct Ragnar is the former captain of the Knights of Burland Castle, a kingdom in a far away land that has been forgotten by time. He is highly regarded by his fellow Knights as the most able and loyal servan",
+    "reportLabel": "Knight Ragnar"
+  },
+  {
+    "slug": "beowulf",
+    "route": "/characters/beowulf",
+    "title": "Temple Knight Beowulf",
+    "displayName": "Beowulf Kadmus",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/beowulf.gif",
+    "prevChar": {
+      "slug": "ragnar",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "meliadoul",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Beowulf Kadmus Ivalian Being a Temple Knight of the Church of Glabados, it is Beowulf's responsibility to protect the Church from heathens. He was very loyal to the Church for a long time, and he became one of the highes",
+    "reportLabel": "Temple Knight Beowulf"
+  },
+  {
+    "slug": "meliadoul",
+    "route": "/characters/meliadoul",
+    "title": "Divine Knight Meliadoul",
+    "displayName": "Meliadoul Tingel",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/meliadoul.gif",
+    "prevChar": {
+      "slug": "beowulf",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "rofel",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Meliadoul Tingel Ivalian Meliadoul is the daughter of the mighty Knight Vormav Tingel, and she is the only female Shrine Knight in the land of Ivalice. Fiercely loyal to her family, she and her brother Izlude assisted Vo",
+    "reportLabel": "Shrine Knight Meliadoul"
+  },
+  {
+    "slug": "rofel",
+    "route": "/characters/rofel",
+    "title": "Shrine Knight Rofel",
+    "displayName": "Rofel Wodring",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/rofel.gif",
+    "prevChar": {
+      "slug": "meliadoul",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "kletian",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Rofel Wodring Ivalian Not much is known about Rofel, other than the fact that he is a loyal assistant of the leader of the Shrine Knights of Glabados, Vormav. Roughly speaking, he is Vormav's right-hand man, and is the o",
+    "reportLabel": "Shrine Knight Rofel"
+  },
+  {
+    "slug": "kletian",
+    "route": "/characters/kletian",
+    "title": "Shrine Knight Kletian",
+    "displayName": "Kletian Drowa",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cwater.gif",
+    "spriteImg": "/assets/characters/kletian.gif",
+    "prevChar": {
+      "slug": "rofel",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "izlude",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Kletian Drowa Ivalian Kletian is one of the highest-ranking Shrine Knights of Glabados, along with his comrades, Rofel and Vormav. While most Shrine Knights trained extensively at swordsmanship, Kletian chose to focus on",
+    "reportLabel": "Shrine Knight Kletian"
+  },
+  {
+    "slug": "izlude",
+    "route": "/characters/izlude",
+    "title": "Shrine Knight Izlude",
+    "displayName": "Izlude Tingel",
+    "faction": "Ivalian",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/izlude.gif",
+    "prevChar": {
+      "slug": "kletian",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "fuse",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Izlude Tingel Ivalian Izlude Tingel is the son of the leader of the Shrine Knights of Glabados, Vormav. Izlude's father taught him well, and he became a well-respected guardian of the Church along with his sister Meliado",
+    "reportLabel": "Shrine Knight Izlude"
+  },
+  {
+    "slug": "fuse",
+    "route": "/characters/fuse",
+    "title": "Fuse",
+    "displayName": "Fuse",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/fuse.gif",
+    "prevChar": {
+      "slug": "izlude",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "cristo",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Fuse Indistinct Fuse is known for being a fighter--being only 24 years old, he has already mastered the art of combat with martial arts, swordsmanship, and guns. He is a leading officer of the IRPO Police Department, a h",
+    "reportLabel": "Fuse"
+  },
+  {
+    "slug": "cristo",
+    "route": "/characters/cristo",
+    "title": "Cristo",
+    "displayName": "Cristo",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/cristo.gif",
+    "prevChar": {
+      "slug": "fuse",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "alena",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Cristo Indistinct Cristo is the chancellor of a far away kingdom called Santeem; along with his governmental duties, he is also responsible for the day-to-day upbringing of Santeem's princess, Alena. When Princess Alena ",
+    "reportLabel": "Cristo"
+  },
+  {
+    "slug": "alena",
+    "route": "/characters/alena",
+    "title": "Princess Alena",
+    "displayName": "Alena",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/alena.gif",
+    "prevChar": {
+      "slug": "cristo",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "brey",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Alena Indistinct Alena is the princess of a far away kingdom called Santeem, but she does not seem to act in a very \"ladylike\" way--she was always a sort of tomboy while she was growing up, and things have not changed a ",
+    "reportLabel": "Princess Alena"
+  },
+  {
+    "slug": "brey",
+    "route": "/characters/brey",
+    "title": "Brey",
+    "displayName": "Brey",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwater.gif",
+    "spriteImg": "/assets/characters/brey.gif",
+    "prevChar": {
+      "slug": "alena",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "yushis",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Brey Indistinct Brey is a powerful wizard of legend, who calls the far away kingdom of Santeem his home. Because of his wisdom, sense of honour, and loyalty, the King of Santeem appointed Brey to be the personal tutor of",
+    "reportLabel": "Brey"
+  },
+  {
+    "slug": "yushis",
+    "route": "/characters/yushis",
+    "title": "Angel Yushis",
+    "displayName": "Yushis",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/yushis.gif",
+    "prevChar": {
+      "slug": "brey",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "kain",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Yushis Indistinct Yushis is a high-ranked Angel that serves the gods that oversee the land of Zenobia; her sister Mizal was the Head Angel until she gave into temptation and fell in love with the Dark Mage Rashidi. Mizal",
+    "reportLabel": "Angel Yushis"
+  },
+  {
+    "slug": "kain",
+    "route": "/characters/kain",
+    "title": "Dragoon Kain",
+    "displayName": "Kain Highwind",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/kain.gif",
+    "prevChar": {
+      "slug": "yushis",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "vincent",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Kain Highwind Indistinct Kain comes from a far away land, where he belongs to a legendary clan of Dragoons. As a Dragoon, Kain excelled in the use of swords and spears, wielding a powerful jump attack as well. He was ass",
+    "reportLabel": "Dragoon Kain"
+  },
+  {
+    "slug": "vincent",
+    "route": "/characters/vincent",
+    "title": "Vincent",
+    "displayName": "Vincent Valentine",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/vincent.gif",
+    "prevChar": {
+      "slug": "kain",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "camus",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Vincent Valentine Indistinct Vincent Valentine is a former member of the a central intelligence agency called the Turks--it is not exactly known why he left. He has quite a history with Shinra, the \"mother\" organization ",
+    "reportLabel": "Vincent"
+  },
+  {
+    "slug": "camus",
+    "route": "/characters/camus",
+    "title": "Knight Camus",
+    "displayName": "Camus",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/camus.gif",
+    "prevChar": {
+      "slug": "vincent",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "miklotov",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "CamusIndistinct Camus is a Knight that lives in the City-State of Jowston, and he is the former Captain of the Matilda Red Knight Battalion. He gave his Knight's Oath to Lord Gorudo, the ruler of the State of Matilda, an",
+    "reportLabel": "Knight Camus"
+  },
+  {
+    "slug": "miklotov",
+    "route": "/characters/miklotov",
+    "title": "Knight Miklotov",
+    "displayName": "Miklotov",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/miklotov.gif",
+    "prevChar": {
+      "slug": "camus",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "dekar",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "MiklotovIndistinct Miklotov is a Knight that lives in the City-State of Jowston, and he is the former Captain of the Matilda Blue Knight Battalion. He gave his Knight's Oath to Lord Gorudo, the ruler of the State of Mati",
+    "reportLabel": "Knight Miklotov"
+  },
+  {
+    "slug": "dekar",
+    "route": "/characters/dekar",
+    "title": "Dekar",
+    "displayName": "Dekar",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/dekar.gif",
+    "prevChar": {
+      "slug": "miklotov",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "shamino",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Dekar Indistinct Dekar is a mighty warrior from the distant region of Bound Kingdom, where he serves as the Prince's personal bodyguard. The Prince is known for being very confident about his abilities, even to the point",
+    "reportLabel": "Dekar"
+  },
+  {
+    "slug": "shamino",
+    "route": "/characters/shamino",
+    "title": "Shamino",
+    "displayName": "Shamino",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/shamino.gif",
+    "prevChar": {
+      "slug": "dekar",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "cloud",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Shamino Indistinct Shamino is the legendary Ranger of the distant land of Britannia--in particular, he comes from Skara Brae, the town of Spirituality. A quiet man who feels most comfortable in the pristine silence of th",
+    "reportLabel": "Shamino"
+  },
+  {
+    "slug": "cloud",
+    "route": "/characters/cloud",
+    "title": "Soldier Cloud",
+    "displayName": "Cloud Strife",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/cloud.gif",
+    "prevChar": {
+      "slug": "shamino",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "aron",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Cloud Strife Indistinct Cloud is a former member of SOLDIER, the elite guard of the Shinra corporation in a distant land. Born in the rural town of Nibelheim, he grew up with a girl named Tifa; aside from that, he doesn'",
+    "reportLabel": "Soldier Cloud"
+  },
+  {
+    "slug": "aron",
+    "route": "/characters/aron",
+    "title": "Aron",
+    "displayName": "Aron",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/aron.gif",
+    "prevChar": {
+      "slug": "cloud",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "escad",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Aron Indistinct Aron is a grandson of the mighty Orakian hero Rhys. Aron's is Nial, who is Rhys' son and therefore of Orakian blood, and his mother is Alair, the sister of the great Layan General, Lune. Therefore, Aron h",
+    "reportLabel": "Aron"
+  },
+  {
+    "slug": "escad",
+    "route": "/characters/escad",
+    "title": "Warrior Escad",
+    "displayName": "Escad",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/escad.gif",
+    "prevChar": {
+      "slug": "aron",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "garland",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Escad Indistinct Escad is a powerful swordsman who is known throughout his native land for his courage, skill, and ego to match. While he is sometimes a bit overconfident about his abilities, he has a good heart and is v",
+    "reportLabel": "Warrior Escad"
+  },
+  {
+    "slug": "garland",
+    "route": "/characters/garland",
+    "title": "Knight Garland",
+    "displayName": "Garland",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/garland.gif",
+    "prevChar": {
+      "slug": "escad",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "dion",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Garland Indistinct Garland was a powerful Knight that once served the King of a distant land called Corneria. He was a diligent, but brash man, who never hesitated to remind everyone about how strong he was. His actions ",
+    "reportLabel": "Knight Garland"
+  },
+  {
+    "slug": "dion",
+    "route": "/characters/dion",
+    "title": "Dion",
+    "displayName": "Dion",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/dion.gif",
+    "prevChar": {
+      "slug": "garland",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "sean",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Dion Indistinct Dion is a warrior that grew up during some very troubled times. His homeland is in danger because a powerful being named Xagor created a warp between his world and the ocean floor of an alternate world ca",
+    "reportLabel": "Dion"
+  },
+  {
+    "slug": "sean",
+    "route": "/characters/sean",
+    "title": "Sean",
+    "displayName": "Sean",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/sean.gif",
+    "prevChar": {
+      "slug": "dion",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "reis",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Sean Indistinct Sean is a grandson of the mighty Orakian hero Rhys. Sean's father is Ayn, who is Rhys' son and therefore of Orakian blood, and his mother is Thea, the daughter of a well known Layan warrior named Lyle. Ly",
+    "reportLabel": "Sean"
+  },
+  {
+    "slug": "reis",
+    "route": "/characters/reis",
+    "title": "Dragoner Reis",
+    "displayName": "Reis Dular",
+    "faction": "Ivalian",
+    "factionColor": "#55aa55",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/reis.gif",
+    "prevChar": {
+      "slug": "sean",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "edgar",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Reis Dular Ivalian Reis is the true love of Beowulf, who was one of the most respected Knights of the Church of Glabados. There was a priest named Buremonda who also loved Reis, and became very jealous when she declared ",
+    "reportLabel": "Dragoner Reis"
+  },
+  {
+    "slug": "edgar",
+    "route": "/characters/edgar",
+    "title": "King Edgar",
+    "displayName": "Edgar Roni Figaro",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/edgar.gif",
+    "prevChar": {
+      "slug": "reis",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "saro",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Edgar Roni Figaro Indistinct Edgar is one of the two sons born to the late King of Figaro, who passed away due to some actions of the Vector Empire. His brother is a master of martial arts named Sabin, and when the King ",
+    "reportLabel": "King Edgar"
+  },
+  {
+    "slug": "saro",
+    "route": "/characters/saro",
+    "title": "Saro",
+    "displayName": "Saro",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Fire",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cfire.gif",
+    "spriteImg": "/assets/characters/saro.gif",
+    "prevChar": {
+      "slug": "edgar",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "phoebe",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Saro Indistinct Saro is the leader of a group of monsters that roam the lands of Burland, Santeem, and other kingdoms in the same general vicinity. Being half human and half elf, he fell in love with an elf named Rosa--h",
+    "reportLabel": "Saro"
+  },
+  {
+    "slug": "phoebe",
+    "route": "/characters/phoebe",
+    "title": "Phoebe",
+    "displayName": "Phoebe",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/phoebe.gif",
+    "prevChar": {
+      "slug": "saro",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "hauser",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Phoebe Indistinct Phoebe lives in a foreign land, and is the grandaughter of a legendary explorer named Spencer, whose name is known throughout the land. Her hometown is called Aquaria, and it is known all over the world",
+    "reportLabel": "Phoebe"
+  },
+  {
+    "slug": "hauser",
+    "route": "/characters/hauser",
+    "title": "General Hauser",
+    "displayName": "Hauser",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/hauser.gif",
+    "prevChar": {
+      "slug": "phoebe",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "ortega",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Hauser Indistinct Hauser is from a region called the City-State, and he is the general of the army of the capital, Muse. He has excellent skills as a leader and as a fighter, but he is known even more for his hard work a",
+    "reportLabel": "General Hauser"
+  },
+  {
+    "slug": "ortega",
+    "route": "/characters/ortega",
+    "title": "Ortega",
+    "displayName": "Ortega",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/ortega.gif",
+    "prevChar": {
+      "slug": "hauser",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "duran",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Ortega Indistinct Ortega was a legendary hero in his homeland, and he lived in a bustling castle town called Aliahan. He was loved by the people in his realm because of his valiant efforts to fight against the evil that ",
+    "reportLabel": "Ortega"
+  },
+  {
+    "slug": "duran",
+    "route": "/characters/duran",
+    "title": "Duran",
+    "displayName": "Duran",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/duran.gif",
+    "prevChar": {
+      "slug": "ortega",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "strom",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Duran Indistinct Duran is a soldier from the far away kingdom of Forcena, where he is a loyal subject to the King. He helps to maintain order throughout the land, and is well-respected by all of the Knights of the realm.",
+    "reportLabel": "Duran"
+  },
+  {
+    "slug": "strom",
+    "route": "/characters/strom",
+    "title": "Strom",
+    "displayName": "Strom",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Earth",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nearth.gif",
+    "spriteImg": "/assets/characters/strom.gif",
+    "prevChar": {
+      "slug": "duran",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "albeleo",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Strom Indistinct Strom is one of the guards in Endor, a castle town in a far away land. In addition to guarding the town from any monsters that may try to invade it, he also works as a mercenary for hire. One day, a merc",
+    "reportLabel": "Guardsman Strom"
+  },
+  {
+    "slug": "albeleo",
+    "route": "/characters/albeleo",
+    "title": "Enchanter Albeleo",
+    "displayName": "Albeleo",
+    "faction": "Zenobian",
+    "factionColor": "#86efac",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/albeleo.gif",
+    "prevChar": {
+      "slug": "strom",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "kiefer",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Albeleo Zenobian Albeleo may look like a young man, but in reality he is hundreds of years old. He is extremely intelligent, and one of the three former students of the master Mage Rashidi--the other two are Saradin and ",
+    "reportLabel": "Enchanter Albeleo"
+  },
+  {
+    "slug": "kiefer",
+    "route": "/characters/kiefer",
+    "title": "Prince Kiefer",
+    "displayName": "Kiefer",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Fire",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nfire.gif",
+    "spriteImg": "/assets/characters/kiefer.gif",
+    "prevChar": {
+      "slug": "albeleo",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "sheex",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Kiefer Indistinct Kiefer is the prince of a far away kingdom named Estard. He is a bit restless by nature, refusing to spend his entire life within the well-protected castle walls. Though his father forbade it, he left t",
+    "reportLabel": "Prince Kiefer"
+  },
+  {
+    "slug": "sheex",
+    "route": "/characters/sheex",
+    "title": "General Sheex",
+    "displayName": "Sheex",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Earth",
+    "alignment": "Chaos",
+    "elementImg": "/assets/characters/cearth.gif",
+    "spriteImg": "/assets/characters/sheex.gif",
+    "prevChar": {
+      "slug": "kiefer",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "ray",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Sheex Indistinct Sheex was one of the top generals of Emperor Vandole, the ruler of a massive empire seeking world domination and the power to control the elements. Not only does he have the sword skills of a Knight, he ",
+    "reportLabel": "General Sheex"
+  },
+  {
+    "slug": "ray",
+    "route": "/characters/ray",
+    "title": "Ray",
+    "displayName": "Ray",
+    "faction": "Indistinct",
+    "factionColor": "#94a3b8",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/ray.gif",
+    "prevChar": {
+      "slug": "sheex",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "dupre",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Ray Indistinct Not much is known about the origin of this man. He was found by the Church of St. Eva as an orphan, and the Church took him in and raised him. As he grew up, it became evident to the clergy that looked aft",
+    "reportLabel": "Ray"
+  },
+  {
+    "slug": "dupre",
+    "route": "/characters/dupre",
+    "title": "Dupre",
+    "displayName": "Dupre",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Fire",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lfire.gif",
+    "spriteImg": "/assets/characters/dupre.gif",
+    "prevChar": {
+      "slug": "ray",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "arris",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Dupre Indistinct Dupre hails from the legendary Kingdom of Britannia. In particular, he comes from Trinsic, which is known as the \"Town of Honour.\" Trinsic is known for its valiant and loyal Paladins, of which Dupre is a",
+    "reportLabel": "Dupre"
+  },
+  {
+    "slug": "arris",
+    "route": "/characters/arris",
+    "title": "Arris The Sage",
+    "displayName": "Arris",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Earth",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/learth.gif",
+    "spriteImg": "/assets/characters/arris.gif",
+    "prevChar": {
+      "slug": "dupre",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "lune",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Arris Indistinct Arris was a Sage of incredible wisdom, and he is known throughout the world for his intelligence. Having an affinity for politics, he served more as a leader than a magician; 15 years ago, he lead an arm",
+    "reportLabel": "Arris The Sage"
+  },
+  {
+    "slug": "lune",
+    "route": "/characters/lune",
+    "title": "General Lune",
+    "displayName": "Lune",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwind.gif",
+    "spriteImg": "/assets/characters/lune.gif",
+    "prevChar": {
+      "slug": "arris",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "adol",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Lune Indistinct General Lune lives on an artificial world that is traveling through space. On this world, there are two races that are at war with one another to survive--the Orakians and the Layans. The Orakians are the",
+    "reportLabel": "General Lune"
+  },
+  {
+    "slug": "adol",
+    "route": "/characters/adol",
+    "title": "Crusader Adol",
+    "displayName": "Adol Christian",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Water",
+    "alignment": "Law",
+    "elementImg": "/assets/characters/lwater.gif",
+    "spriteImg": "/assets/characters/adol.gif",
+    "prevChar": {
+      "slug": "lune",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": {
+      "slug": "yurist",
+      "label": "Next Mystery Character"
+    },
+    "excerpt": "Adol ChristianIndistinct Adol Christian is an unknown hero, a quiet and mysterious adventurer who excels at swordplay. His origin is somewhat of a mystery, but he eventually makes his way to a land called Esteria. Shortl",
+    "reportLabel": "Crusader Adol"
+  },
+  {
+    "slug": "yurist",
+    "route": "/characters/yurist",
+    "title": "Wanderer Yurist",
+    "displayName": "Yurist",
+    "faction": "Indistinct",
+    "factionColor": "#e2e8f0",
+    "element": "Wind",
+    "alignment": "Neutral",
+    "elementImg": "/assets/characters/nwind.gif",
+    "spriteImg": "/assets/characters/yurist.gif",
+    "prevChar": {
+      "slug": "adol",
+      "label": "Previous Mystery Character"
+    },
+    "nextChar": null,
+    "excerpt": "Yurist Indistinct Wandering wherever the wind takes him, Yurist is at peace in mind, body, and spirit. Deeply in touch with nature and adept in the field of natural medicine, he is also an established poet. Though his we",
+    "reportLabel": "Wanderer Yurist"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "slug": "cristo",
+  "route": "/characters/cristo",
+  "title": "Cristo",
+  "displayName": "Cristo",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Wind",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwind.gif",
+  "spriteImg": "/assets/characters/cristo.gif",
+  "prevChar": {
+    "slug": "fuse",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "alena",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Cristo<br>\n<font color=\"AAAAAA\">Indistinct </font></span><br><br>\n<img src=\"/assets/characters/lwind.gif\" loading=\"lazy\" alt=\"lwind\"></td><td></td><td><img src=\"/assets/characters/cristo.gif\" loading=\"lazy\" alt=\"cristo\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nCristo is the chancellor of a far away kingdom called Santeem; along\nwith his governmental duties, he is also responsible for the day-to-day\nupbringing of Santeem's princess, Alena.  When Princess Alena rebelled\nand decided to run away from home, Cristo was one of the King's men \nthat stayed with the princess to protect her.  Travelling all over\nthe country, Princess Alena's party finally reached the bustling \nkingdom of Endor, where she won the legendary fighting tournament that\nis held there. <br><br>\nHer victory was short lived however, as she returned to Santeem with\nCristo and her personal tutor Brey to find that everyone in her palace\nhad vanished without a trace.  Determined to find out what happened to\nthe residents of Santeem Castle, Cristo, Alena, and Brey set out on a \njourney to find a mysterious character named Saro.<br><br>\nTheir journey was going according to plan until Cristo fell seriously \nill near the port town of Mintos.  The expedition came to a screeching\nhalt, as Princess Alena searched desperately for a cure for Cristo's\nlife-threatening illness.  Fortunately, some kind travelers returned\nwith the medicine and saved Cristo's life.<br><br>\nCristo, along with Princess Alena and Brey, joined those travelers on \ntheir quest to restore peace to the world.  They eventually found Saro,\nthe person they had been looking for; however, Saro had tapped into the\npowers of evil to become the ever-powerful Necrosaro.  Cristo became\none of the eight Chosen Ones of legend to vanquish Necrosaro. \n<br><br><hr><br><br>\n<a href=\"/characters/fuse\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/alena\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n</span>",
+  "excerpt": "Cristo Indistinct Cristo is the chancellor of a far away kingdom called Santeem; along with his governmental duties, he is also responsible for the day-to-day upbringing of Santeem's princess, Alena. When Princess Alena ",
+  "plainText": "Cristo Indistinct Cristo is the chancellor of a far away kingdom called Santeem; along with his governmental duties, he is also responsible for the day-to-day upbringing of Santeem's princess, Alena. When Princess Alena rebelled and decided to run away from home, Cristo was one of the King's men that stayed with the princess to protect her. Travelling all over the country, Princess Alena's party finally reached the bustling kingdom of Endor, where she won the legendary fighting tournament that is held there. Her victory was short lived however, as she returned to Santeem with Cristo and her personal tutor Brey to find that everyone in her palace had vanished without a trace. Determined to find out what happened to the residents of Santeem Castle, Cristo, Alena, and Brey set out on a journey to find a mysterious character named Saro. Their journey was going according to plan until Cristo fell seriously ill near the port town of Mintos. The expedition came to a screeching halt, as Princess Alena searched desperately for a cure for Cristo's life-threatening illness. Fortunately, some kind travelers returned with the medicine and saved Cristo's life. Cristo, along with Princess Alena and Brey, joined those travelers on their quest to restore peace to the world. They eventually found Saro, the person they had been looking for; however, Saro had tapped into the powers of evil to become the ever-powerful Necrosaro. Cristo became one of the eight Chosen Ones of legend to vanquish Necrosaro. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "strom",
+  "route": "/characters/strom",
+  "title": "Strom",
+  "displayName": "Strom",
+  "faction": "Indistinct",
+  "factionColor": "#94a3b8",
+  "element": "Earth",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nearth.gif",
+  "spriteImg": "/assets/characters/strom.gif",
+  "prevChar": {
+    "slug": "duran",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "albeleo",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Strom</span><br>\n<span style=\"color: #94a3b8\" class=\"wiki-display-text\">Indistinct</span><br><br>\n<img src=\"/assets/characters/nearth.gif\" loading=\"lazy\" alt=\"nearth\"></td><td></td><td>\n<img src=\"/assets/characters/strom.gif\" loading=\"lazy\" alt=\"strom\"></td></tr></tbody></table></div><br><br>\n<span class=\"wiki-lead-text\">\nStrom is one of the guards in Endor, a castle town in a far away land.  In \naddition to guarding the town from any monsters that may try to invade it, he\nalso works as a mercenary for hire.  <br><br>\nOne day, a merchant named Taloon came to Endor and hired Strom to help him \nretrieve a legendary silver statue from a perilous cave not too far away from \nEndor.  Strom went along with Taloon and was instrumental in finding and \nrecovering the statue.  Once the mission was complete, Strom went back to Endor \nand resumed his guardsman duties.<br><br>\nLately, Strom has had to put his mercenary business on hold and devote himself \nfull-time to guarding Endor due to fears of monster invasions brought on by the\nrevival of the Ruler of Evil.  While Endor is not in any particular danger, \nthere are towns in the area that have been destroyed by monsters--therefore,\nthe King of Endor does not want to take any chances.  With Strom's help, Endor \nremains a safe and protected city.\n<br><br><hr><br><br>\n<a href=\"/characters/duran\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/albeleo\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n\n\n\n\n\n</span>",
+  "excerpt": "Strom Indistinct Strom is one of the guards in Endor, a castle town in a far away land. In addition to guarding the town from any monsters that may try to invade it, he also works as a mercenary for hire. One day, a merc",
+  "plainText": "Strom Indistinct Strom is one of the guards in Endor, a castle town in a far away land. In addition to guarding the town from any monsters that may try to invade it, he also works as a mercenary for hire. One day, a merchant named Taloon came to Endor and hired Strom to help him retrieve a legendary silver statue from a perilous cave not too far away from Endor. Strom went along with Taloon and was instrumental in finding and recovering the statue. Once the mission was complete, Strom went back to Endor and resumed his guardsman duties. Lately, Strom has had to put his mercenary business on hold and devote himself full-time to guarding Endor due to fears of monster invasions brought on by the revival of the Ruler of Evil. While Endor is not in any particular danger, there are towns in the area that have been destroyed by monsters--therefore, the King of Endor does not want to take any chances. With Strom's help, Endor remains a safe and protected city. Previous Mystery Character Back to the main report page Next Mystery Character"
+}

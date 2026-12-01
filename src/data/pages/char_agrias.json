@@ -1,0 +1,23 @@
+{
+  "slug": "agrias",
+  "route": "/characters/agrias",
+  "title": "Holy Knight Agrias",
+  "displayName": "Agrias Oaks",
+  "faction": "Ivalian",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Law",
+  "elementImg": "/assets/characters/lwater.gif",
+  "spriteImg": "/assets/characters/agrias.gif",
+  "prevChar": {
+    "slug": "tgcid",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "saradin",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\">\n<table class=\"wiki-table\"><tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\"> Agrias Oaks<br> <font color=\"55AA55\">\nIvalian </font></span><br>\n<img src=\"/assets/characters/lwater.gif\" loading=\"lazy\" alt=\"lwater\"></td><td></td><td><img src=\"/assets/characters/agrias.gif\" loading=\"lazy\" alt=\"agrias\"></td></tr>\n</tbody></table></div><br><br>\n<span class=\"wiki-lead-text\"> Agrias belongs to the Holy St. Konoe Knights of Glabados Church.\nHer main role is that of Princess Ovelia's guardian, as both Ovelia's mother \nand father have died.  She feels deep sympathy for the princess, who has had\nto live a life of secrecy and solitude in Orbonne Monastery.  Agrias blames \nPrince Larg, Prince Goltana, and their followers for Ovelia's misery because \nshe feels that they have been trying to take advantage of the princess.  It is \nfor this reason that she joins Ramza Beoulve and his troops in their fight to \nend the struggle for power in Ivalice.  Loyal, honest, and honorable, she \nwould be a welcome addition to any party, especially during the troubled times\nthat Ivalice is currently in...\n<br><br><hr><br><br>\n<a href=\"/characters/tgcid\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/saradin\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n        </span>",
+  "excerpt": "Agrias Oaks Ivalian Agrias belongs to the Holy St. Konoe Knights of Glabados Church. Her main role is that of Princess Ovelia's guardian, as both Ovelia's mother and father have died. She feels deep sympathy for the prin",
+  "plainText": "Agrias Oaks Ivalian Agrias belongs to the Holy St. Konoe Knights of Glabados Church. Her main role is that of Princess Ovelia's guardian, as both Ovelia's mother and father have died. She feels deep sympathy for the princess, who has had to live a life of secrecy and solitude in Orbonne Monastery. Agrias blames Prince Larg, Prince Goltana, and their followers for Ovelia's misery because she feels that they have been trying to take advantage of the princess. It is for this reason that she joins Ramza Beoulve and his troops in their fight to end the struggle for power in Ivalice. Loyal, honest, and honorable, she would be a welcome addition to any party, especially during the troubled times that Ivalice is currently in... Previous Mystery Character Back to the main report page Next Mystery Character"
+}

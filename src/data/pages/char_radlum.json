@@ -1,0 +1,23 @@
+{
+  "slug": "radlum",
+  "route": "/characters/radlum",
+  "title": "Warlock Radlum",
+  "displayName": "Radlum",
+  "faction": "Indistinct",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwater.gif",
+  "spriteImg": "/assets/characters/radlum.gif",
+  "prevChar": {
+    "slug": "erig",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "falfadet",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Radlum<br>\n<font color=\"AAAAAA\">Indistinct</font></span><br><br>\n<img src=\"/assets/characters/nwater.gif\" loading=\"lazy\" alt=\"nwater\"></td><td></td><td><img src=\"/assets/characters/radlum.gif\" loading=\"lazy\" alt=\"radlum\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nNot much is known about Radlum except for the fact that he is rumoured\nto be from an ancient magical kingdom.  Virtually nothing is known about \nthis kingdom, but it is possible that Radlum is one of the only survivors.  \nHe is highly intelligent, and seems to know much about ancient lore and \nlegends.  Upon hearing rumors of the presence of Dragon Magic in Valeria, \nRadlum set out on a mission to find it because it is one of the few existing \nartifacts from his people.  It is also incredibly powerful magic, comparable \nin strength and effect to the Forbidden Power that the late King Dolgare\nsealed away after defeating King Roderick of Brigantes.<br><br>\nDenim and his troops encountered Radlum on the second floor of Hell \nGate, saving him from a vicious group of monsters.  Afterwards, Radlum\njoined Denim and his troops to search for more Dragon Magic, and he\nis currently aiding Denim in battle against the Roslolian Dark Knights. \n<br><br><hr><br><br>\n<a href=\"/characters/erig\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/falfadet\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n\n</span>",
+  "excerpt": "Radlum Indistinct Not much is known about Radlum except for the fact that he is rumoured to be from an ancient magical kingdom. Virtually nothing is known about this kingdom, but it is possible that Radlum is one of the ",
+  "plainText": "Radlum Indistinct Not much is known about Radlum except for the fact that he is rumoured to be from an ancient magical kingdom. Virtually nothing is known about this kingdom, but it is possible that Radlum is one of the only survivors. He is highly intelligent, and seems to know much about ancient lore and legends. Upon hearing rumors of the presence of Dragon Magic in Valeria, Radlum set out on a mission to find it because it is one of the few existing artifacts from his people. It is also incredibly powerful magic, comparable in strength and effect to the Forbidden Power that the late King Dolgare sealed away after defeating King Roderick of Brigantes. Denim and his troops encountered Radlum on the second floor of Hell Gate, saving him from a vicious group of monsters. Afterwards, Radlum joined Denim and his troops to search for more Dragon Magic, and he is currently aiding Denim in battle against the Roslolian Dark Knights. Previous Character Back to the main report page Next Character"
+}

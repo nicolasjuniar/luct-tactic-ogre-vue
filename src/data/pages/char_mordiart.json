@@ -1,0 +1,23 @@
+{
+  "slug": "mordiart",
+  "route": "/characters/mordiart",
+  "title": "Sorceror Mordiart",
+  "displayName": "Mordiart",
+  "faction": "Walstanian",
+  "factionColor": "#e2e8f0",
+  "element": "Water",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwater.gif",
+  "spriteImg": "/assets/characters/mordiart.gif",
+  "prevChar": {
+    "slug": "belzbute",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "ramidos",
+    "label": "Next Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Mordiart\n<br>\n<font color=\"sky blue\">Walstanian</font></span><br><br>\n<img src=\"/assets/characters/nwater.gif\" loading=\"lazy\" alt=\"nwater\"></td><td></td><td><img src=\"/assets/characters/mordiart.gif\" loading=\"lazy\" alt=\"mordiart\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nMordiart was a loyal servant to Duke Ronway, earning himself a position\nof authority within the ranks of the Walsta Liberation Army.<br><br>\n<font color=\"AAFFAA\">In the Lawful route, Mordiart discovered Denim's\nand Leonard's plan to assassinate Duke Ronway at the end of Chapter 2,\nand he gathered some troops to protect the Duke.  His efforts were in \nvain however, as Denim and his troops easily won the battle.  Mordiart\nlost his life in the battle.</font><br><br>\n<font color=\"CCCCFF\">In the Chaos route, Duke Ronway placed Mordiart\n in charge of a band of ninjas whose goal was to hunt down and \nassassinate the blind swordsman, Haborym.  Apparently, Haborym was at\nthe wrong place at the wrong time and overheard some things that Duke\nRonway didn't want the general people to know.  Mordiart's unit chased\nHaborym to the icy Vahanna Plateau, when Denim and his troops were \nheading south from Brigantes to storm Coritani Castle (where Duke \nRonway was said to be residing).  Denim saved Haborym and killed \nMordiart in the conflict.</font>\n<br><br><hr><br><br>\n<a href=\"/characters/belzbute\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/ramidos\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n     \n</span>",
+  "excerpt": "Mordiart Walstanian Mordiart was a loyal servant to Duke Ronway, earning himself a position of authority within the ranks of the Walsta Liberation Army. In the Lawful route, Mordiart discovered Denim's and Leonard's plan",
+  "plainText": "Mordiart Walstanian Mordiart was a loyal servant to Duke Ronway, earning himself a position of authority within the ranks of the Walsta Liberation Army. In the Lawful route, Mordiart discovered Denim's and Leonard's plan to assassinate Duke Ronway at the end of Chapter 2, and he gathered some troops to protect the Duke. His efforts were in vain however, as Denim and his troops easily won the battle. Mordiart lost his life in the battle. In the Chaos route, Duke Ronway placed Mordiart in charge of a band of ninjas whose goal was to hunt down and assassinate the blind swordsman, Haborym. Apparently, Haborym was at the wrong place at the wrong time and overheard some things that Duke Ronway didn't want the general people to know. Mordiart's unit chased Haborym to the icy Vahanna Plateau, when Denim and his troops were heading south from Brigantes to storm Coritani Castle (where Duke Ronway was said to be residing). Denim saved Haborym and killed Mordiart in the conflict. Previous Character Back to the main report page Next Character"
+}

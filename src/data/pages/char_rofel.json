@@ -1,0 +1,23 @@
+{
+  "slug": "rofel",
+  "route": "/characters/rofel",
+  "title": "Shrine Knight Rofel",
+  "displayName": "Rofel Wodring",
+  "faction": "Ivalian",
+  "factionColor": "#e2e8f0",
+  "element": "Fire",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cfire.gif",
+  "spriteImg": "/assets/characters/rofel.gif",
+  "prevChar": {
+    "slug": "meliadoul",
+    "label": "Previous Mystery Character"
+  },
+  "nextChar": {
+    "slug": "kletian",
+    "label": "Next Mystery Character"
+  },
+  "contentHtml": " <br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td><span class=\"wiki-display-text\">Rofel Wodring<br>\n<font color=\"55CC55\">Ivalian </font></span><br><br>\n<img src=\"/assets/characters/cfire.gif\" loading=\"lazy\" alt=\"cfire\"></td><td></td><td><img src=\"/assets/characters/rofel.gif\" loading=\"lazy\" alt=\"rofel\">\n</td></tr></tbody></table><br><br></div>\n<span class=\"wiki-lead-text\">\nNot much is known about Rofel, other than the fact that he is a loyal\nassistant of the leader of the Shrine Knights of Glabados, Vormav.  \nRoughly speaking, he is Vormav's right-hand man, and is the only person\nbesides his comrade Kletian that knows Vormav's true intentions.  When\nVormav decided to raid the High Priest's temple at Murond, it was Rofel's\nsword that ended the life of the 89 year-old High Priest, Marge Funeral.\n<br><br>\nIt is also believed that Rofel has supernatural powers and incredible\nknowledge of Archaic Magic, even possessing the ability to create \nportals to other dimensions.  It was through this power that Vormav\nwas able to gain access to the Murond Death City, where he could revive\nSt. Ajora, the Bloody Angel.  <br><br>\nRamza followed Vormav and his partners to the Orbonne Monastery in an\nattempt to rescue his sister, Alma.  In the basement of the Monastery,\nRofel engaged in battle with Ramza and lost; with his last breaths, he\ncreated a time-space warp to the Murond Death City and destroyed the \nmeans of returning to Ivalice, thereby trapping Ramza and his comrades\nin the Death City... \n<br><br><hr><br><br>\n<a href=\"/characters/meliadoul\" data-wiki-link=\"true\">Previous Mystery Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">\nBack to the main report page</a><br>\n<a href=\"/characters/kletian\" data-wiki-link=\"true\">Next Mystery Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Rofel Wodring Ivalian Not much is known about Rofel, other than the fact that he is a loyal assistant of the leader of the Shrine Knights of Glabados, Vormav. Roughly speaking, he is Vormav's right-hand man, and is the o",
+  "plainText": "Rofel Wodring Ivalian Not much is known about Rofel, other than the fact that he is a loyal assistant of the leader of the Shrine Knights of Glabados, Vormav. Roughly speaking, he is Vormav's right-hand man, and is the only person besides his comrade Kletian that knows Vormav's true intentions. When Vormav decided to raid the High Priest's temple at Murond, it was Rofel's sword that ended the life of the 89 year-old High Priest, Marge Funeral. It is also believed that Rofel has supernatural powers and incredible knowledge of Archaic Magic, even possessing the ability to create portals to other dimensions. It was through this power that Vormav was able to gain access to the Murond Death City, where he could revive St. Ajora, the Bloody Angel. Ramza followed Vormav and his partners to the Orbonne Monastery in an attempt to rescue his sister, Alma. In the basement of the Monastery, Rofel engaged in battle with Ramza and lost; with his last breaths, he created a time-space warp to the Murond Death City and destroyed the means of returning to Ivalice, thereby trapping Ramza and his comrades in the Death City... Previous Mystery Character Back to the main report page Next Mystery Character"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "sisteena",
+  "route": "/characters/sisteena",
+  "title": "Windy Sisteena",
+  "displayName": "Sisteena Foriner",
+  "faction": "Bacrum",
+  "factionColor": "#fb7185",
+  "element": "Wind",
+  "alignment": "Neutral",
+  "elementImg": "/assets/characters/nwind.gif",
+  "spriteImg": "/assets/characters/sisteena.gif",
+  "prevChar": {
+    "slug": "byan",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "selye",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Sisteena Foriner</span><br>\n<span style=\"color: #fb7185\" class=\"wiki-display-text\">Bacrum</span><br><br>\n<img src=\"/assets/characters/nwind.gif\" loading=\"lazy\" alt=\"nwind\"></td><td></td><td>\n<img src=\"/assets/characters/sisteena.gif\" loading=\"lazy\" alt=\"sisteena\"></td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nThe second youngest daughter of the High Priest Moruba, Sisteena leaves with\nher older sister Selye to form the Valeria Liberation Front after their mother\ndies.  While being second in command of the Valeria Liberation Front, Sisteena\nis far different from her sister in her beliefs.  While Selye is willing to \nsacrifice anything to achieve victory, Sisteena is far more idealistic--she\nbelieves that victory at the cost of one's ideals is worthless, and she is\nwilling to fight to the death upholding that principle.  She first encounters\nDenim's troops at Rime, where she was captured by some Gargastan soldiers\nduring a mission.  <br><br>\n<font color=\"AAFFAA\">In the Law Route, Denim never sees her again after that \nfirst encounter in Rime.  </font><br><br>\n<font color=\"aqua\">In the Chaos game, Denim and Forcas hear about her being \nheld captive by pirates at Fort Damsa if Byan survives the battle at Fort \nKadoriga.  Denim then gets to decide whether or not to go and rescue her.  \nIf Denim chooses to abandon her (for some obscure reason), she is killed by \nthe pirates.  If Denim goes to Fort Damsa and beats the pirates, Sisteena is \nsaved, and Denim, Forcas, Byan, and Sisteena return to Fort Bodo, headquarters\n of the Valeria Liberation Front.  After a discussion with Selye, Sisteena asks\nDenim about his beliefs.  If he shares her beliefs--if he values his ideals\nmore than victory alone, Sisteena, Forcas, and Byan join Denim's troops. \n<br><br><hr><br><br>\n<a href=\"/characters/byan\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/selye\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</font></span>",
+  "excerpt": "Sisteena Foriner Bacrum The second youngest daughter of the High Priest Moruba, Sisteena leaves with her older sister Selye to form the Valeria Liberation Front after their mother dies. While being second in command of t",
+  "plainText": "Sisteena Foriner Bacrum The second youngest daughter of the High Priest Moruba, Sisteena leaves with her older sister Selye to form the Valeria Liberation Front after their mother dies. While being second in command of the Valeria Liberation Front, Sisteena is far different from her sister in her beliefs. While Selye is willing to sacrifice anything to achieve victory, Sisteena is far more idealistic--she believes that victory at the cost of one's ideals is worthless, and she is willing to fight to the death upholding that principle. She first encounters Denim's troops at Rime, where she was captured by some Gargastan soldiers during a mission. In the Law Route, Denim never sees her again after that first encounter in Rime. In the Chaos game, Denim and Forcas hear about her being held captive by pirates at Fort Damsa if Byan survives the battle at Fort Kadoriga. Denim then gets to decide whether or not to go and rescue her. If Denim chooses to abandon her (for some obscure reason), she is killed by the pirates. If Denim goes to Fort Damsa and beats the pirates, Sisteena is saved, and Denim, Forcas, Byan, and Sisteena return to Fort Bodo, headquarters of the Valeria Liberation Front. After a discussion with Selye, Sisteena asks Denim about his beliefs. If he shares her beliefs--if he values his ideals more than victory alone, Sisteena, Forcas, and Byan join Denim's troops. Previous Character Back to the main report page Next Character"
+}

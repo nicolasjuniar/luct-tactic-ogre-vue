@@ -1,0 +1,23 @@
+{
+  "slug": "barbas",
+  "route": "/characters/barbas",
+  "title": "Dark Knight Barbas",
+  "displayName": "Barbas Dud Goose",
+  "faction": "Lodis",
+  "factionColor": "#aa44aa",
+  "element": "Earth",
+  "alignment": "Chaos",
+  "elementImg": "/assets/characters/cearth.gif",
+  "spriteImg": "/assets/characters/barbas.gif",
+  "prevChar": {
+    "slug": "balzepho",
+    "label": "Previous Character"
+  },
+  "nextChar": {
+    "slug": "martym",
+    "label": "Next Character"
+  },
+  "contentHtml": "\n<br><br><div class=\"wiki-center\"><table class=\"wiki-table\">\n<tbody><tr align=\"CENTER\" valign=\"MIDDLE\"><td>\n<span class=\"wiki-display-text\">Barbas Dud Goose</span><br>\n<span style=\"color: #aa44aa\" class=\"wiki-display-text\">Lodis</span><br><br>\n<img src=\"/assets/characters/cearth.gif\" loading=\"lazy\" alt=\"cearth\"></td><td></td><td><img src=\"/assets/characters/barbas.gif\" loading=\"lazy\" alt=\"barbas\">\n</td></tr></tbody></table></div><br><br><span class=\"wiki-lead-text\">\nOut of the seven Roslolian Commanders, Barbas is the\nmost violent and blood-loving.  He is known to be a cold and ruthless man, who\nnearly beat his boss to death before Lans Tartare intervened.  During Bacrum's\nattack on Rime, he directly disobeys orders and picks a fight with the Holy\nKnight Lans while his partner Martym attacked the White Knight, Guildus.  Once\nBranta dies and the Bacrum Army is defeated, Barbas and some other Knights flee\nto the Eden, which is actually the tombstone of the late King Dolgare.  Having\nstolen the Zenobian's treasure, the sword Brunhild, Barbas opens up an ancient\nseal underground to the Dark World... \n<br><br><hr><br><br>\n<a href=\"/characters/balzepho\" data-wiki-link=\"true\">Previous Character</a><br>\n<a href=\"/report\" data-wiki-link=\"true\">Back to the \nmain report page</a><br>\n<a href=\"/characters/martym\" data-wiki-link=\"true\">Next Character</a>\n<br><br><hr><br><br>\n</span>",
+  "excerpt": "Barbas Dud Goose Lodis Out of the seven Roslolian Commanders, Barbas is the most violent and blood-loving. He is known to be a cold and ruthless man, who nearly beat his boss to death before Lans Tartare intervened. Duri",
+  "plainText": "Barbas Dud Goose Lodis Out of the seven Roslolian Commanders, Barbas is the most violent and blood-loving. He is known to be a cold and ruthless man, who nearly beat his boss to death before Lans Tartare intervened. During Bacrum's attack on Rime, he directly disobeys orders and picks a fight with the Holy Knight Lans while his partner Martym attacked the White Knight, Guildus. Once Branta dies and the Bacrum Army is defeated, Barbas and some other Knights flee to the Eden, which is actually the tombstone of the late King Dolgare. Having stolen the Zenobian's treasure, the sword Brunhild, Barbas opens up an ancient seal underground to the Dark World... Previous Character Back to the main report page Next Character"
+}
