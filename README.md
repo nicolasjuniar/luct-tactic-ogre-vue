@@ -9,7 +9,7 @@ A fast, fully static Vue wiki for **Tactics Ogre: Let Us Cling Together**. It pr
 - **Community Notes menu** — original English notes on battle mechanics, recruitment, endings, and hidden items. PSP remake facts and turn-order basics are folded into the existing Tips and Tutorial pages.
 - **Two themes** — dark by default, with a light theme toggle in the header. The choice is remembered locally.
 - **Instant search** (`⌘K` / `Ctrl+K`) across pages, characters, and section headings, with category filters.
-- **Readability pass** — legacy light-page colours (including table text set to `black`, `brown`, and dark reds/blues) are automatically remapped to accessible colours for the dark theme.
+- **Readability pass** — legacy light-page colours (including table text set to `black`, `brown`, and dark reds/blues) are automatically remapped to accessible colours for the active theme.
 - **Offline-first** — bundled fonts, local sprites, relative asset paths, and hash-based routing. The built `dist/` folder runs from a subdirectory, a GitHub Pages site, or a local file.
 
 ## Quick start
@@ -31,7 +31,7 @@ No environment variables or external services are required.
 | Fonts | Cinzel, Inter, and JetBrains Mono are stored in `public/assets/fonts/` and declared with local `@font-face` rules. No CDN links in `index.html`. |
 | Images | All sprites, maps, and downloads live in `public/assets/` and are resolved through `assetUrl()` with a relative base. |
 | Routing | `createWebHashHistory()` plus `base: './'` in `vite.config.js` — deep links work without server rewrites and from `file://`. |
-| External links | Guide titles and archive credits open the original sites in a new tab. They are optional references; nothing on the page depends on them loading. |
+| External links | A few links preserved in the original archived guide text are optional references; nothing on the page depends on them loading. |
 
 To verify offline behavior, run `npm run build`, open `dist/index.html` directly in a browser, and navigate between pages. No network requests are needed.
 
