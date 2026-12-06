@@ -467,15 +467,6 @@
     ],
     "excerpt": "Tactics Ogre Armor Guide Volac: They say that the best offense is a good defense. I heard that somewhere... Anyway, I will educate you about the various types of armor that are available to be used in"
   },
-  "author": {
-    "slug": "author",
-    "route": "/author",
-    "title": "About The Author",
-    "category": "Meta",
-    "group": "FAQ & Info",
-    "toc": [],
-    "excerpt": "Welcome to the \"About Me\" page! I am Chris Gonzalez, the author of http://luct.tacticsogre.com. As its title implies, the purpose of this section is to give you an idea of who I am--it is aimed to ser"
-  },
   "bacrum": {
     "slug": "bacrum",
     "route": "/treasure/bacrum",
@@ -1168,15 +1159,6 @@
     "toc": [],
     "excerpt": "Tactics Ogre Item Guide Andoras: As I'm sure you can imagine, there are numerous items that you can obtain throughout the game of Tactics Ogre. To assist you I have compiled a list of the items you ca"
   },
-  "links": {
-    "slug": "links",
-    "route": "/links",
-    "title": "Links",
-    "category": "Meta",
-    "group": "FAQ & Info",
-    "toc": [],
-    "excerpt": "T T Tactics Ogre-Related Websites Tactics Ogre - Wikipedia - Wikipedia page Tactics Ogre: Let Us Cling Together/Gallery | Ogre Battle Saga Wiki | Fandom - contains official artwork for the game Tactic"
-  },
   "magic": {
     "slug": "magic",
     "route": "/magic",
@@ -1768,9 +1750,13 @@
       {
         "id": "dolgare",
         "label": "Dolgare"
+      },
+      {
+        "id": "psp-version-notes",
+        "label": "PSP Version Notes"
       }
     ],
-    "excerpt": "Random Tips And Tricks For Tactics Ogre Vice: Now here's the section that everyone's been waiting for!! Throughout the game of Tactics Ogre, there are many small things that the inexperienced warrior "
+    "excerpt": "Random tips, tricks, recruitment advice and PSP version notes."
   },
   "tutorial": {
     "slug": "tutorial",
@@ -1778,8 +1764,13 @@
     "title": "The School, okay?",
     "category": "Mechanics",
     "group": "Tutorial",
-    "toc": [],
-    "excerpt": "A Little Tutorial Chris: Here's an explanation of what all of the statistic abbreviations mean and what they do. This measures someone's \"Hit Points,\" or the amount of damage they can take. When someo"
+    "toc": [
+      {
+        "id": "turn-order-and-regeneration",
+        "label": "Turn Order and Regeneration"
+      }
+    ],
+    "excerpt": "Statistics, elements, turn order and regeneration basics."
   },
   "twoc": {
     "slug": "twoc",
@@ -2031,5 +2022,113 @@
       }
     ],
     "excerpt": "Tactics Ogre Weapon Guide Oz: I don't know why I'm helping you, but shucks...why don't we go over the various weapons that are available to be used in combat in Tactics Ogre? Before I say anything abo"
+  },
+  "battle-mechanics": {
+    "slug": "battle-mechanics",
+    "route": "/community/battle-mechanics",
+    "title": "Battle Mechanics: Community Notes",
+    "category": "Community",
+    "group": "Community Notes",
+    "toc": [
+      {
+        "id": "wait-time",
+        "label": "1. The Wait Time (WT) System"
+      },
+      {
+        "id": "regeneration",
+        "label": "2. MP and HP Regeneration"
+      },
+      {
+        "id": "attributes",
+        "label": "3. Stats: Main and Derived"
+      },
+      {
+        "id": "damage-and-hit-rate",
+        "label": "4. Damage, Elements, and Hit Rate"
+      },
+      {
+        "id": "status-effects",
+        "label": "5. Abnormal Status and Turn Control"
+      }
+    ],
+    "excerpt": "1. The Wait Time (WT) System · 2. MP and HP Regeneration · 3. Stats: Main and Derived · 4. Damage, Elements, and Hit Rate · 5. Abnormal Status and Turn Control"
+  },
+  "recruitment": {
+    "slug": "recruitment",
+    "route": "/community/recruitment",
+    "title": "Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "group": "Community Notes",
+    "toc": [
+      {
+        "id": "story-recruits",
+        "label": "1. Story Recruits"
+      },
+      {
+        "id": "persuasion-recruits",
+        "label": "2. Persuasion and Dialogue"
+      },
+      {
+        "id": "psp-scavenging",
+        "label": "3. PSP Scavenging Recruits"
+      },
+      {
+        "id": "generic-recruits",
+        "label": "4. Shop Recruits and Generic Names"
+      },
+      {
+        "id": "missables-and-tips",
+        "label": "5. Missable Characters and Practical Tips"
+      }
+    ],
+    "excerpt": "1. Story Recruits · 2. Persuasion and Dialogue · 3. PSP Scavenging Recruits · 4. Shop Recruits and Generic Names · 5. Missable Characters and Practical Tips"
+  },
+  "endings": {
+    "slug": "endings",
+    "route": "/community/endings",
+    "title": "Ending Paths: Community Notes",
+    "category": "Community",
+    "group": "Community Notes",
+    "toc": [
+      {
+        "id": "two-core-endings",
+        "label": "1. Two Core Endings, Many Variations"
+      },
+      {
+        "id": "key-variables",
+        "label": "2. The Variables That Matter"
+      },
+      {
+        "id": "variants",
+        "label": "3. \"Good\" and \"Bad\" Variations"
+      },
+      {
+        "id": "after-the-ending",
+        "label": "4. After the Credits"
+      }
+    ],
+    "excerpt": "1. Two Core Endings, Many Variations · 2. The Variables That Matter · 3. \"Good\" and \"Bad\" Variations · 4. After the Credits"
+  },
+  "hidden-items": {
+    "slug": "hidden-items",
+    "route": "/community/hidden-items",
+    "title": "Hidden Item Search Notes",
+    "category": "Community",
+    "group": "Community Notes",
+    "toc": [
+      {
+        "id": "how-it-works",
+        "label": "1. How Hidden Items Work"
+      },
+      {
+        "id": "map-index",
+        "label": "2. Map Index"
+      },
+      {
+        "id": "field-techniques",
+        "label": "3. Field Techniques"
+      }
+    ],
+    "excerpt": "1. How Hidden Items Work · 2. Map Index · 3. Field Techniques"
   }
 }

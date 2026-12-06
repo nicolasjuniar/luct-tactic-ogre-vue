@@ -1,5 +1,30 @@
 @import "tailwindcss";
 
+/* Fonts are bundled locally so the wiki renders fully offline. */
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url('/assets/fonts/cinzel-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrainsmono-latin.woff2') format('woff2');
+}
+
 @layer base {
   :root {
     --font-display: 'Cinzel', Georgia, serif;
@@ -268,4 +293,109 @@
     overflow-x: auto;
     max-width: 100%;
   }
+}
+
+/* ===================== Light theme ===================== */
+html[data-theme='light'] body {
+  background-color: #f4f6fb;
+  color: #1e293b;
+}
+
+html[data-theme='light'] [class*="bg-[#"],
+html[data-theme='light'] [class*="bg-slate-"] {
+  background-color: #ffffff;
+}
+
+html[data-theme='light'] [class*="bg-gradient"] {
+  background-image: none;
+  background-color: #ffffff;
+}
+
+html[data-theme='light'] .animate-pulse {
+  background-color: #e2e8f0 !important;
+}
+
+html[data-theme='light'] .text-slate-100,
+html[data-theme='light'] .text-slate-200,
+html[data-theme='light'] .text-slate-300,
+html[data-theme='light'] .text-white {
+  color: #1e293b;
+}
+
+html[data-theme='light'] .text-slate-400 { color: #475569; }
+html[data-theme='light'] .text-slate-500,
+html[data-theme='light'] .text-slate-600 { color: #64748b; }
+
+html[data-theme='light'] .text-amber-200,
+html[data-theme='light'] .text-amber-300,
+html[data-theme='light'] .text-amber-400 { color: #b45309; }
+html[data-theme='light'] .text-emerald-300,
+html[data-theme='light'] .text-emerald-400 { color: #047857; }
+html[data-theme='light'] .text-teal-300,
+html[data-theme='light'] .text-teal-400 { color: #0f766e; }
+html[data-theme='light'] .text-sky-300,
+html[data-theme='light'] .text-sky-400 { color: #0369a1; }
+html[data-theme='light'] .text-rose-300,
+html[data-theme='light'] .text-rose-400 { color: #be123c; }
+html[data-theme='light'] .text-purple-400 { color: #7c3aed; }
+
+html[data-theme='light'] [class*="hover:text-amber-"]:hover { color: #92400e; }
+html[data-theme='light'] ::placeholder { color: #94a3b8; }
+
+html[data-theme='light'] [class*="border-slate-"] { border-color: #d5dce6; }
+html[data-theme='light'] [class*="border-amber-"] { border-color: #e2b45a; }
+html[data-theme='light'] [class*="border-emerald-"],
+html[data-theme='light'] [class*="border-teal-"],
+html[data-theme='light'] [class*="border-sky-"],
+html[data-theme='light'] [class*="border-rose-"] { border-color: #cbd5e1; }
+
+html[data-theme='light'] ::-webkit-scrollbar-track { background: #eef1f6; }
+html[data-theme='light'] ::-webkit-scrollbar-thumb { background: #c3cbd8; }
+html[data-theme='light'] ::-webkit-scrollbar-thumb:hover { background: #a8b3c4; }
+
+html[data-theme='light'] .wiki-content { color: #334155; }
+html[data-theme='light'] .wiki-content h3 { color: #0f172a; }
+html[data-theme='light'] .wiki-content hr {
+  background: linear-gradient(to right, transparent, rgba(180, 83, 9, 0.35), transparent);
+}
+html[data-theme='light'] .wiki-content a {
+  color: #b45309;
+  text-decoration-color: rgba(180, 83, 9, 0.35);
+}
+html[data-theme='light'] .wiki-content a:hover {
+  color: #92400e;
+  text-decoration-color: #92400e;
+}
+html[data-theme='light'] .wiki-content a[data-download="true"] {
+  background: rgba(217, 119, 6, 0.1);
+  border-color: rgba(217, 119, 6, 0.35);
+}
+html[data-theme='light'] .wiki-content table.wiki-table {
+  background: #ffffff;
+  border-color: #d5dce6;
+  box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.25);
+}
+html[data-theme='light'] .wiki-content table.wiki-table table.wiki-table {
+  background: #f8fafc;
+  border-color: #d5dce6;
+}
+html[data-theme='light'] .wiki-content table.wiki-table th {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-color: #d5dce6;
+}
+html[data-theme='light'] .wiki-content table.wiki-table td { border-color: #e2e8f0; }
+html[data-theme='light'] .wiki-content table.wiki-table tr:hover > td { background: #f8fafc; }
+html[data-theme='light'] .wiki-content table.wiki-table caption { color: #b45309; }
+html[data-theme='light'] .wiki-content pre:not(.wiki-anchor-spacer) {
+  background: #f8fafc;
+  border-color: #d5dce6;
+  color: #1e293b;
+}
+html[data-theme='light'] .wiki-content img[src*="/atlas/"],
+html[data-theme='light'] .wiki-content img[src*="ogremap"],
+html[data-theme='light'] .wiki-content img[src*="TOLUCT"],
+html[data-theme='light'] .wiki-content img[src*="juniorchris"],
+html[data-theme='light'] .wiki-content img[src*="stat.gif"] {
+  border-color: rgba(100, 116, 139, 0.35);
 }

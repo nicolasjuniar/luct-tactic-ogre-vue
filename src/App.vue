@@ -1,13 +1,16 @@
 <script setup>
 import { ref } from 'vue';
-import { Menu, Search } from 'lucide-vue-next';
+import { Menu, Search, Sun, Moon } from 'lucide-vue-next';
 import WikiSidebar from './components/WikiSidebar.vue';
 import SearchModal from './components/SearchModal.vue';
 import ImageLightbox from './components/ImageLightbox.vue';
 import { useSearchModal } from './composables/useSearchModal.js';
+import { useTheme } from './composables/useTheme.js';
+import { assetUrl } from './utils/assets.js';
 
 const mobileMenuOpen = ref(false);
 const { open: openSearch } = useSearchModal();
+const { theme, toggle: toggleTheme } = useTheme();
 </script>
 
 <template>
@@ -26,13 +29,13 @@ const { open: openSearch } = useSearchModal();
 
           <RouterLink to="/" class="flex items-center gap-3 min-w-0">
             <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-amber-500/30 bg-slate-900 shadow-inner">
-              <img src="/assets/characters/denim.gif" alt="Tactics Ogre" class="pixel-sprite h-7 w-7 object-contain" />
+              <img :src="assetUrl('/assets/characters/denim.gif')" alt="Tactics Ogre" class="pixel-sprite h-7 w-7 object-contain" />
             </div>
             <div class="min-w-0">
-              <div class="font-display truncate text-sm sm:text-base font-bold tracking-wide text-white">
+              <div class="font-display truncate whitespace-nowrap text-sm sm:text-base font-bold tracking-wide text-white">
                 Tactics Ogre: <span class="text-amber-300">LUCT</span>
               </div>
-              <div class="hidden sm:block text-[11px] text-slate-400">
+              <div class="hidden 2xl:block text-[11px] text-slate-400">
                 Let Us Cling Together · Complete Wiki Archive
               </div>
             </div>
@@ -43,40 +46,58 @@ const { open: openSearch } = useSearchModal();
         <nav class="hidden md:flex items-center gap-1 text-xs font-medium">
           <RouterLink
             to="/academy"
-            class="rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
             active-class="bg-amber-500/15 text-amber-300"
           >
             Academy
           </RouterLink>
           <RouterLink
             to="/valeria"
-            class="rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
             active-class="bg-amber-500/15 text-amber-300"
           >
             Walkthrough
           </RouterLink>
           <RouterLink
             to="/report"
-            class="rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
             active-class="bg-amber-500/15 text-amber-300"
           >
             Characters
           </RouterLink>
           <RouterLink
             to="/weapons"
-            class="rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
             active-class="bg-amber-500/15 text-amber-300"
           >
             Arsenal
           </RouterLink>
           <RouterLink
+            to="/community/battle-mechanics"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            active-class="bg-amber-500/15 text-amber-300"
+          >
+            Community
+          </RouterLink>
+          <RouterLink
             to="/walkthrough/hell"
-            class="rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
+            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition"
             active-class="bg-amber-500/15 text-amber-300"
           >
             Hell Gate
           </RouterLink>
         </nav>
+
+        <!-- Theme Toggle -->
+        <button
+          @click="toggleTheme"
+          class="rounded-xl border border-slate-700/80 bg-slate-900/90 p-2 text-amber-400 hover:border-amber-500/50 hover:text-amber-300 transition cursor-pointer"
+          :aria-label="theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+          :title="theme === 'dark' ? 'Light theme' : 'Dark theme'"
+        >
+          <Sun v-if="theme === 'dark'" class="h-4 w-4" />
+          <Moon v-else class="h-4 w-4" />
+        </button>
 
         <!-- Global Search Button -->
         <button
@@ -98,7 +119,7 @@ const { open: openSearch } = useSearchModal();
         <RouterView />
 
         <footer class="mt-8 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500">
-          Static Vue + Tailwind archive of <span class="text-slate-400">luct.tacticsogre.com</span> · Original guide &amp; content by Chris Powell.
+          Tactics Ogre: LUCT Wiki · Static offline edition
         </footer>
       </main>
     </div>

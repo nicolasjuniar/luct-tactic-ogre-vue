@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router';
 import { ArrowLeft, ArrowRight, Users, ChevronRight, Home } from 'lucide-vue-next';
 import { loadCharacterPage } from '../utils/pageLoader.js';
 import WikiHtmlRenderer from '../components/WikiHtmlRenderer.vue';
+import { assetUrl } from '../utils/assets.js';
 
 const route = useRoute();
 const character = ref(null);
@@ -42,7 +43,7 @@ watch(() => route.params.slug, fetchCharacter, { immediate: true });
       <div class="flex flex-col sm:flex-row items-center gap-6">
         <div class="flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-slate-950/90 p-3 shadow-inner">
           <img
-            :src="character.spriteImg"
+            :src="assetUrl(character.spriteImg)"
             :alt="character.displayName"
             class="pixel-sprite h-20 w-20 object-contain"
           />
@@ -64,7 +65,7 @@ watch(() => route.params.slug, fetchCharacter, { immediate: true });
           <h1 class="font-display text-3xl sm:text-4xl font-bold text-white">{{ character.title }}</h1>
 
           <div v-if="character.elementImg" class="flex items-center justify-center sm:justify-start gap-2 pt-1">
-            <img :src="character.elementImg" :alt="character.element" class="pixel-sprite h-7 w-7 object-contain" />
+            <img :src="assetUrl(character.elementImg)" :alt="character.element" class="pixel-sprite h-7 w-7 object-contain" />
             <span class="text-xs text-slate-400">Guardian Element &amp; Alignment Emblem</span>
           </div>
         </div>

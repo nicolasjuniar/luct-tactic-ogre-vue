@@ -170,31 +170,5 @@
     "sprite": "/assets/characters/radlum.gif",
     "description": "Radlum: Have a question related to the game that isn't answered in any of the previous sections? Read this section before sending your questions in--it will cover questions that your fellow Tactics Ogre fans had.",
     "updated": "January 12, 2011"
-  },
-  {
-    "title": "Links",
-    "primaryRoute": "/links",
-    "links": [
-      {
-        "label": "Links",
-        "route": "/links"
-      }
-    ],
-    "sprite": "/assets/characters/nicetry.gif",
-    "description": "Seggal: Perhaps all of this isn't enough for you... Do you long for interaction with other fans of Tactics Ogre? Check out the Tactics Ogre Forum - it's not Serpent's Hold or anything like that, but it'll give you a chance to be heard! Just don't talk about me getting my ass kicked by that crusty old wizard...you'll make me cry!",
-    "updated": "August 24, 2007"
-  },
-  {
-    "title": "About the Author",
-    "primaryRoute": "/author",
-    "links": [
-      {
-        "label": "About the Author",
-        "route": "/author"
-      }
-    ],
-    "sprite": "/assets/characters/chris.gif",
-    "description": "Chris: Want to know more about me, the mastermind behind this guide? This section is the place to go!",
-    "updated": "August 17, 2004"
   }
 ]

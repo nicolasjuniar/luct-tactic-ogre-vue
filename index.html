@@ -1,16 +1,22 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('luct-wiki-theme') === 'light' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = saved;
+          document.documentElement.classList.toggle('dark', saved === 'dark');
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
     <title>Tactics Ogre: Let Us Cling Together — Tactical Wiki & Guide</title>
-    <link rel="icon" type="image/gif" href="/assets/characters/denim.gif" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" type="image/gif" href="./assets/characters/denim.gif" />
   </head>
   <body class="bg-[#090c12] text-slate-200 antialiased selection:bg-amber-500/30 selection:text-amber-100">
     <div id="app"></div>

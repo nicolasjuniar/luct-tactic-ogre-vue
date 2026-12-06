@@ -880,14 +880,6 @@
     "keywords": "Rings Tactics Ogre Armor"
   },
   {
-    "id": "page:author",
-    "title": "About The Author",
-    "subtitle": "Meta · FAQ & Info",
-    "category": "Meta",
-    "route": "/author",
-    "keywords": "Welcome to the \"About Me\" page! I am Chris Gonzalez, the author of http://luct.tacticsogre.com. As its title implies, the purpose of this section is to give you an idea of who I am--it is aimed to serve as an extremely condensed version of the rest of my former site, give or take a few pieces of information. If there is something not included that you think should be, feel free to send me an e-mail at crg@alumni.princeton.edu. Without further ado, let's get started... Originally born in New York on December 26, 1980, I now live in Kirkland, Washington, which is a suburb of Seattle. My family has lived in this area since 1993, when we moved to Washington from Las Vegas. I attended Princeton University from July 1998 to June 2002, receiving a Bachelor of Science and Engineering (BSE) degree in Operations Research and Financial Engineering. In a nutshell, it's a form of applied mathematics and economics that uses mathematical modeling to optimize real-world situations. The concepts of Operations Research are applicable in a broad range of contexts, leading to a wide selection of career paths upon graduation. The program itself is quite flexible, allowing for a number of elective cours"
-  },
-  {
     "id": "page:bacrum",
     "title": "Valeria: The Bacrum Region",
     "subtitle": "Treasure · Valeria Regions",
@@ -3141,14 +3133,6 @@
     "keywords": "Tactics Ogre Item Guide Andoras: As I'm sure you can imagine, there are numerous items that you can obtain throughout the game of Tactics Ogre. To assist you I have compiled a list of the items you can get, along with what they do and how you can obtain them. Hopefully you find this helpful! Item Effect How To Acquire Cure Restores 50 HP Purchase Find as buried treasure Cure+ Restores 100 HP Purchase Find as buried treasure Cure++ Restores 150 HP Purchase Find as buried treasure Win in battle Cure+++ Restores HP to full Purchase Find as buried treasure Magi Restores 25 MP Purchase Find as buried treasure Magi+ Restores 50 MP Purchase Find as buried treasure Magi++ Restores 100 MP Purchase Find as buried treasure Magi+++ Restores MP to full Purchase Find as buried treasure Antidote Cures poisoning Purchase Find as buried treasure Ambrosia Cures paralysis Purchase Find as buried treasure Arise Cures sleep Purchase Find as buried treasure LifeRock Cures petrification Purchase Find as buried treasure Win in battle Pomme Cures status ailments Find as buried treasure FoulPear Heals allies, damages user Find as buried treasure MindKiwi Restores 100 HP and MP Find as buried treasure HolyPl"
   },
   {
-    "id": "page:links",
-    "title": "Links",
-    "subtitle": "Meta · FAQ & Info",
-    "category": "Meta",
-    "route": "/links",
-    "keywords": "T T Tactics Ogre-Related Websites Tactics Ogre - Wikipedia - Wikipedia page Tactics Ogre: Let Us Cling Together/Gallery | Ogre Battle Saga Wiki | Fandom - contains official artwork for the game Tactics Ogre: Let Us Cling Together Game Patches: (contribution by James K.) Tactics Ogre - One Vision - PSP - Created by raics Overhaul of the game, fixes alot of bugs and exploits. Has some changes to sprites as well as making the game more immersive. https://www.moddb.com/mods/one-vision1 http://ngplus.net/index.php?/files/file/43-tactics-ogre-one-vision/ Tactics Ogre - Old Vision - SNES/PS1 - Created by raics Quite a bit like One Vision just for ps1 and snes. Works with the SNES English translation. http://ngplus.net/index.php?/forums/topic/995-tactics-ogre-let-us-cling-together-psxsnes-old-vision/ Tactics Ogre - Chronicles of Valeria - SNES Japanese only - Created by kt A vast overhaul of the game, adds in some events and characters from the PSP remake and adds/expands the class system vastly. Also balances the game quite a bit as well as adding in some new mechanics. Requires translation: https://web.archive.org/web/20180530062435/http://www.geocities.jp/kt_0t3wqu6irw/to/index.htm Tact"
-  },
-  {
     "id": "page:magic",
     "title": "Tactics Ogre Magic",
     "subtitle": "Database · Equipment & Magic",
@@ -4627,5 +4611,189 @@
     "category": "Database",
     "route": "/weapons#crossbows",
     "keywords": "Crossbows Tactics Ogre Weapons"
+  },
+  {
+    "id": "page:battle-mechanics",
+    "title": "Battle Mechanics: Community Notes",
+    "subtitle": "Community · Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics",
+    "keywords": "Battle Mechanics: Community Notes 1. The Wait Time (WT) System 2. MP and HP Regeneration 3. Stats: Main and Derived 4. Damage, Elements, and Hit Rate 5. Abnormal Status and Turn Control"
+  },
+  {
+    "id": "toc:battle-mechanics:wait-time",
+    "title": "1. The Wait Time (WT) System",
+    "subtitle": "Section in Battle Mechanics: Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics#wait-time",
+    "keywords": "1. The Wait Time (WT) System Battle Mechanics: Community Notes"
+  },
+  {
+    "id": "toc:battle-mechanics:regeneration",
+    "title": "2. MP and HP Regeneration",
+    "subtitle": "Section in Battle Mechanics: Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics#regeneration",
+    "keywords": "2. MP and HP Regeneration Battle Mechanics: Community Notes"
+  },
+  {
+    "id": "toc:battle-mechanics:attributes",
+    "title": "3. Stats: Main and Derived",
+    "subtitle": "Section in Battle Mechanics: Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics#attributes",
+    "keywords": "3. Stats: Main and Derived Battle Mechanics: Community Notes"
+  },
+  {
+    "id": "toc:battle-mechanics:damage-and-hit-rate",
+    "title": "4. Damage, Elements, and Hit Rate",
+    "subtitle": "Section in Battle Mechanics: Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics#damage-and-hit-rate",
+    "keywords": "4. Damage, Elements, and Hit Rate Battle Mechanics: Community Notes"
+  },
+  {
+    "id": "toc:battle-mechanics:status-effects",
+    "title": "5. Abnormal Status and Turn Control",
+    "subtitle": "Section in Battle Mechanics: Community Notes",
+    "category": "Community",
+    "route": "/community/battle-mechanics#status-effects",
+    "keywords": "5. Abnormal Status and Turn Control Battle Mechanics: Community Notes"
+  },
+  {
+    "id": "page:recruitment",
+    "title": "Recruitment & Persuasion: Community Notes",
+    "subtitle": "Community · Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment",
+    "keywords": "Recruitment & Persuasion: Community Notes 1. Story Recruits 2. Persuasion and Dialogue 3. PSP Scavenging Recruits 4. Shop Recruits and Generic Names 5. Missable Characters and Practical Tips"
+  },
+  {
+    "id": "toc:recruitment:story-recruits",
+    "title": "1. Story Recruits",
+    "subtitle": "Section in Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment#story-recruits",
+    "keywords": "1. Story Recruits Recruitment & Persuasion: Community Notes"
+  },
+  {
+    "id": "toc:recruitment:persuasion-recruits",
+    "title": "2. Persuasion and Dialogue",
+    "subtitle": "Section in Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment#persuasion-recruits",
+    "keywords": "2. Persuasion and Dialogue Recruitment & Persuasion: Community Notes"
+  },
+  {
+    "id": "toc:recruitment:psp-scavenging",
+    "title": "3. PSP Scavenging Recruits",
+    "subtitle": "Section in Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment#psp-scavenging",
+    "keywords": "3. PSP Scavenging Recruits Recruitment & Persuasion: Community Notes"
+  },
+  {
+    "id": "toc:recruitment:generic-recruits",
+    "title": "4. Shop Recruits and Generic Names",
+    "subtitle": "Section in Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment#generic-recruits",
+    "keywords": "4. Shop Recruits and Generic Names Recruitment & Persuasion: Community Notes"
+  },
+  {
+    "id": "toc:recruitment:missables-and-tips",
+    "title": "5. Missable Characters and Practical Tips",
+    "subtitle": "Section in Recruitment & Persuasion: Community Notes",
+    "category": "Community",
+    "route": "/community/recruitment#missables-and-tips",
+    "keywords": "5. Missable Characters and Practical Tips Recruitment & Persuasion: Community Notes"
+  },
+  {
+    "id": "page:endings",
+    "title": "Ending Paths: Community Notes",
+    "subtitle": "Community · Community Notes",
+    "category": "Community",
+    "route": "/community/endings",
+    "keywords": "Ending Paths: Community Notes 1. Two Core Endings, Many Variations 2. The Variables That Matter 3. \"Good\" and \"Bad\" Variations 4. After the Credits"
+  },
+  {
+    "id": "toc:endings:two-core-endings",
+    "title": "1. Two Core Endings, Many Variations",
+    "subtitle": "Section in Ending Paths: Community Notes",
+    "category": "Community",
+    "route": "/community/endings#two-core-endings",
+    "keywords": "1. Two Core Endings, Many Variations Ending Paths: Community Notes"
+  },
+  {
+    "id": "toc:endings:key-variables",
+    "title": "2. The Variables That Matter",
+    "subtitle": "Section in Ending Paths: Community Notes",
+    "category": "Community",
+    "route": "/community/endings#key-variables",
+    "keywords": "2. The Variables That Matter Ending Paths: Community Notes"
+  },
+  {
+    "id": "toc:endings:variants",
+    "title": "3. \"Good\" and \"Bad\" Variations",
+    "subtitle": "Section in Ending Paths: Community Notes",
+    "category": "Community",
+    "route": "/community/endings#variants",
+    "keywords": "3. \"Good\" and \"Bad\" Variations Ending Paths: Community Notes"
+  },
+  {
+    "id": "toc:endings:after-the-ending",
+    "title": "4. After the Credits",
+    "subtitle": "Section in Ending Paths: Community Notes",
+    "category": "Community",
+    "route": "/community/endings#after-the-ending",
+    "keywords": "4. After the Credits Ending Paths: Community Notes"
+  },
+  {
+    "id": "page:hidden-items",
+    "title": "Hidden Item Search Notes",
+    "subtitle": "Community · Community Notes",
+    "category": "Community",
+    "route": "/community/hidden-items",
+    "keywords": "Hidden Item Search Notes 1. How Hidden Items Work 2. Map Index 3. Field Techniques"
+  },
+  {
+    "id": "toc:hidden-items:how-it-works",
+    "title": "1. How Hidden Items Work",
+    "subtitle": "Section in Hidden Item Search Notes",
+    "category": "Community",
+    "route": "/community/hidden-items#how-it-works",
+    "keywords": "1. How Hidden Items Work Hidden Item Search Notes"
+  },
+  {
+    "id": "toc:hidden-items:map-index",
+    "title": "2. Map Index",
+    "subtitle": "Section in Hidden Item Search Notes",
+    "category": "Community",
+    "route": "/community/hidden-items#map-index",
+    "keywords": "2. Map Index Hidden Item Search Notes"
+  },
+  {
+    "id": "toc:hidden-items:field-techniques",
+    "title": "3. Field Techniques",
+    "subtitle": "Section in Hidden Item Search Notes",
+    "category": "Community",
+    "route": "/community/hidden-items#field-techniques",
+    "keywords": "3. Field Techniques Hidden Item Search Notes"
+  },
+  {
+    "id": "toc:tips:psp-version-notes",
+    "title": "PSP Version Notes",
+    "subtitle": "Section in Tactics Ogre Random Tips",
+    "category": "Mechanics",
+    "route": "/tips#psp-version-notes",
+    "keywords": "PSP Version Notes synthesis scavenging classes completion Coda"
+  },
+  {
+    "id": "toc:tutorial:turn-order-and-regeneration",
+    "title": "Turn Order and Regeneration",
+    "subtitle": "Section in The School, okay?",
+    "category": "Mechanics",
+    "route": "/tutorial#turn-order-and-regeneration",
+    "keywords": "wait time turn order MP regenerationWT"
   }
 ]

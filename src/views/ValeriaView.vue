@@ -2,6 +2,7 @@
 import { ref } from 'vue';
 import { Map, Compass, Flame, MapPin, ArrowRight, ZoomIn } from 'lucide-vue-next';
 import { useLightbox } from '../composables/useLightbox.js';
+import { assetUrl } from '../utils/assets.js';
 
 const { openImage } = useLightbox();
 const hoveredPin = ref(null);
@@ -53,8 +54,8 @@ const walkthroughSections = [
           </p>
         </div>
         <div class="flex items-center gap-3 shrink-0 rounded-xl border border-slate-800 bg-slate-950/70 p-4">
-          <img src="/assets/characters/denim.gif" alt="Denim" class="pixel-sprite h-12 w-12 object-contain" />
-          <img src="/assets/characters/chris.gif" alt="Chris" class="pixel-sprite h-12 w-12 object-contain" />
+          <img :src="assetUrl('/assets/characters/denim.gif')" alt="Denim" class="pixel-sprite h-12 w-12 object-contain" />
+          <img :src="assetUrl('/assets/characters/chris.gif')" alt="Chris" class="pixel-sprite h-12 w-12 object-contain" />
         </div>
       </div>
     </section>
@@ -70,7 +71,7 @@ const walkthroughSections = [
           <p class="text-xs text-slate-400">Click any marker on the map to jump directly to its region treasure guide or dungeon.</p>
         </div>
         <button
-          @click="openImage('/assets/ogremap.jpg', 'Valeria Classic Map')"
+          @click="openImage(assetUrl('/assets/ogremap.jpg'), 'Valeria Classic Map')"
           class="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-xs text-slate-200 hover:border-amber-400/50 cursor-pointer"
         >
           <ZoomIn class="h-3.5 w-3.5 text-amber-400" /> Full Image
@@ -78,7 +79,7 @@ const walkthroughSections = [
       </div>
 
       <div class="relative mx-auto max-w-3xl overflow-hidden rounded-xl border border-slate-700/80 bg-slate-950 shadow-2xl">
-        <img src="/assets/ogremap.jpg" alt="Map of Valeria" class="w-full h-auto block select-none" />
+        <img :src="assetUrl('/assets/ogremap.jpg')" alt="Map of Valeria" class="w-full h-auto block select-none" />
 
         <RouterLink
           v-for="pin in mapPins"
@@ -133,17 +134,17 @@ const walkthroughSections = [
       <div class="flex items-center justify-between">
         <div>
           <h2 class="font-display text-xl font-bold text-white">Additional Fan-Submitted Valeria Maps</h2>
-          <p class="text-xs text-slate-400">Click any map to open full-resolution zoom view. Credits: www.ogre.org &amp; fan submissions.</p>
+          <p class="text-xs text-slate-400">Click any map to open the full-resolution zoom view.</p>
         </div>
       </div>
 
       <div class="grid gap-5 md:grid-cols-2">
         <button
-          @click="openImage('/assets/TOLUCTValerianIslesMap.jpg', 'Tactics Ogre Valerian Isles Map')"
+          @click="openImage(assetUrl('/assets/TOLUCTValerianIslesMap.jpg'), 'Tactics Ogre Valerian Isles Map')"
           class="group overflow-hidden rounded-xl border border-slate-700/80 bg-slate-950 text-left cursor-zoom-in"
         >
           <img
-            src="/assets/TOLUCTValerianIslesMap.jpg"
+            :src="assetUrl('/assets/TOLUCTValerianIslesMap.jpg')"
             alt="Tactics Ogre Valerian Isles Map"
             class="w-full h-64 object-cover transition duration-300 group-hover:scale-105"
           />
@@ -154,11 +155,11 @@ const walkthroughSections = [
         </button>
 
         <button
-          @click="openImage('/assets/TOLUCTlocationmap.jpg', 'Tactics Ogre LUCT Location Map')"
+          @click="openImage(assetUrl('/assets/TOLUCTlocationmap.jpg'), 'Tactics Ogre LUCT Location Map')"
           class="group overflow-hidden rounded-xl border border-slate-700/80 bg-slate-950 text-left cursor-zoom-in"
         >
           <img
-            src="/assets/TOLUCTlocationmap.jpg"
+            :src="assetUrl('/assets/TOLUCTlocationmap.jpg')"
             alt="Tactics Ogre LUCT Location Map"
             class="w-full h-64 object-cover transition duration-300 group-hover:scale-105"
           />

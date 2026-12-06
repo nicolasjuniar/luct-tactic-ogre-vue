@@ -130,7 +130,7 @@ watch(() => props.slug, fetchPage, { immediate: true });
           <div>
             <h1 class="font-display text-2xl sm:text-4xl font-bold text-white">{{ page.title }}</h1>
             <p class="mt-1 text-xs text-slate-400">
-              {{ page.group }} · Source archive: <code class="text-slate-300">{{ page.sourceFile }}</code>
+              {{ page.group }}
             </p>
           </div>
 

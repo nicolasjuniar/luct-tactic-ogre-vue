@@ -2,6 +2,7 @@
 import { ref, computed } from 'vue';
 import { Search, Users, Sparkles, Trophy, ArrowRight } from 'lucide-vue-next';
 import characters from '../data/characters.json';
+import { assetUrl } from '../utils/assets.js';
 
 const search = ref('');
 const selectedFaction = ref('All');
@@ -75,7 +76,7 @@ function alignBadgeClass(al) {
         <div class="flex flex-col sm:flex-row gap-4 shrink-0">
           <div class="flex flex-col items-center justify-center rounded-xl border border-amber-500/30 bg-slate-950/80 p-4 text-center">
             <span class="text-xs font-bold text-amber-300">Mystery Character 45</span>
-            <img src="/assets/characters/nicetry.gif" alt="Mystery Character 45" class="pixel-sprite my-3 h-14 w-14 object-contain" />
+            <img :src="assetUrl('/assets/characters/nicetry.gif')" alt="Mystery Character 45" class="pixel-sprite my-3 h-14 w-14 object-contain" />
             <RouterLink to="/mystery" class="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-300 hover:underline">
               <Trophy class="h-3 w-3" /> Contest Archive
             </RouterLink>
@@ -88,19 +89,19 @@ function alignBadgeClass(al) {
             </div>
             <div class="flex items-center gap-3 pt-1">
               <div class="flex flex-col items-center gap-1">
-                <img src="/assets/fire.gif" alt="Fire" class="pixel-sprite h-7 w-7" />
+                <img :src="assetUrl('/assets/fire.gif')" alt="Fire" class="pixel-sprite h-7 w-7" />
                 <span class="text-rose-400 font-medium">Fire</span>
               </div>
               <div class="flex flex-col items-center gap-1">
-                <img src="/assets/earth.gif" alt="Earth" class="pixel-sprite h-7 w-7" />
+                <img :src="assetUrl('/assets/earth.gif')" alt="Earth" class="pixel-sprite h-7 w-7" />
                 <span class="text-lime-400 font-medium">Earth</span>
               </div>
               <div class="flex flex-col items-center gap-1">
-                <img src="/assets/water.gif" alt="Water" class="pixel-sprite h-7 w-7" />
+                <img :src="assetUrl('/assets/water.gif')" alt="Water" class="pixel-sprite h-7 w-7" />
                 <span class="text-sky-400 font-medium">Water</span>
               </div>
               <div class="flex flex-col items-center gap-1">
-                <img src="/assets/wind.gif" alt="Wind" class="pixel-sprite h-7 w-7" />
+                <img :src="assetUrl('/assets/wind.gif')" alt="Wind" class="pixel-sprite h-7 w-7" />
                 <span class="text-amber-200 font-medium">Wind</span>
               </div>
             </div>
@@ -169,7 +170,7 @@ function alignBadgeClass(al) {
         class="group flex items-center gap-3.5 rounded-2xl border border-slate-800/90 bg-[#0e131e] p-3.5 transition hover:-translate-y-0.5 hover:border-amber-500/40 hover:bg-[#131a29]"
       >
         <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-slate-700/70 bg-slate-950/90 p-1.5">
-          <img :src="char.spriteImg" :alt="char.displayName" class="pixel-sprite max-h-11 max-w-11 object-contain" loading="lazy" />
+          <img :src="assetUrl(char.spriteImg)" :alt="char.displayName" class="pixel-sprite max-h-11 max-w-11 object-contain" loading="lazy" />
         </div>
         <div class="min-w-0 flex-1">
           <div class="flex items-center justify-between gap-1">

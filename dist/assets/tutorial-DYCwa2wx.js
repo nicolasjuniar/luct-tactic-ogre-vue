@@ -1,5 +1,4 @@
-var e=`tutorial`,t=`tutorial.html`,n=`/tutorial`,r=`The School, okay?`,i=`Mechanics`,a=`Tutorial`,o=[],s=`
-<br><br>
+var e=`tutorial`,t=`tutorial.html`,n=`/tutorial`,r=`The School, okay?`,i=`Mechanics`,a=`Tutorial`,o=[{id:`turn-order-and-regeneration`,label:`Turn Order and Regeneration`}],s=`<br><br>
 <div class="wiki-center"><span class="wiki-display-text"><u>A Little Tutorial</u></span>
 <br><br>
 <img src="/assets/characters/chris.gif" loading="lazy" alt="chris"></div><br><br>
@@ -145,5 +144,7 @@ Everyone has to start somewhere!
 
 <a href="/" data-wiki-link="true">Back to the main page</a>
 <br><br>
-
-`,c={slug:e,sourceFile:t,route:n,title:r,category:i,group:a,toc:o,contentHtml:s};export{i as category,s as contentHtml,c as default,a as group,n as route,e as slug,t as sourceFile,r as title,o as toc};
+<hr>
+<h2 id="turn-order-and-regeneration">Turn Order and Regeneration</h2>
+<p>Each unit counts down from its own maximum wait time. Short wait time means earlier turns. Acting and moving together resets the full maximum, doing only one of them resets three quarters of it, and waiting resets half. Lower maximum wait time therefore means more frequent turns.</p>
+<p>Units begin a battle with no MP. MP is regenerated as wait time counts down, at about one point per twenty wait time units, so slower units regain more MP between turns. Certain robes double MP regeneration, and angel equipment can regenerate HP on the same timer.</p>`,c={slug:e,sourceFile:t,route:n,title:r,category:i,group:a,toc:o,contentHtml:s};export{i as category,s as contentHtml,c as default,a as group,n as route,e as slug,t as sourceFile,r as title,o as toc};

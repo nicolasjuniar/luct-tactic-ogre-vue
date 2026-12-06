@@ -1,7 +1,12 @@
 {
   "name": "luct-tactic-ogre-vue",
   "version": "1.0.0",
-  "private": true,
+  "description": "Static, offline-first Tactics Ogre: LUCT wiki archive with community guide notes from GameFAQs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicolasjuniar/luct-tactic-ogre-vue.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

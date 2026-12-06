@@ -3,6 +3,7 @@ import { ref } from 'vue';
 import { useRoute } from 'vue-router';
 import { ChevronDown, ChevronRight, X } from 'lucide-vue-next';
 import { NAV_GROUPS } from '../data/navigation.js';
+import { assetUrl } from '../utils/assets.js';
 
 defineProps({
   mobileOpen: { type: Boolean, default: false },
@@ -40,7 +41,7 @@ function isActive(to) {
   >
     <div class="flex h-16 items-center justify-between border-b border-slate-800/80 px-4 lg:hidden">
       <div class="flex items-center gap-2.5">
-        <img src="/assets/characters/denim.gif" alt="Denim" class="pixel-sprite h-7 w-7 object-contain" />
+        <img :src="assetUrl('/assets/characters/denim.gif')" alt="Denim" class="pixel-sprite h-7 w-7 object-contain" />
         <span class="font-display text-sm font-bold tracking-wide text-amber-300">Tactics Ogre Wiki</span>
       </div>
       <button

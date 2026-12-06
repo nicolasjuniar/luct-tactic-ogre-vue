@@ -82,12 +82,20 @@ export const NAV_GROUPS = [
     ],
   },
   {
+    id: 'community',
+    label: 'Community Notes',
+    items: [
+      { label: 'Battle Mechanics Notes', to: '/community/battle-mechanics' },
+      { label: 'Recruitment Notes', to: '/community/recruitment' },
+      { label: 'Ending Paths', to: '/community/endings' },
+      { label: 'Hidden Item Notes', to: '/community/hidden-items' },
+    ],
+  },
+  {
     id: 'meta',
     label: 'Archive Info',
     items: [
       { label: 'FAQ', to: '/faq', icon: 'MessageSquareQuote' },
-      { label: 'Links', to: '/links', icon: 'ExternalLink' },
-      { label: 'About the Author', to: '/author', icon: 'Feather' },
     ],
   },
 ];
@@ -134,6 +142,8 @@ export const SLUG_TO_ROUTE = {
   dojo: '/dojo',
   death: '/death',
   faq: '/faq',
-  links: '/links',
-  author: '/author',
+  'battle-mechanics': '/community/battle-mechanics',
+  recruitment: '/community/recruitment',
+  endings: '/community/endings',
+  'hidden-items': '/community/hidden-items',
 };

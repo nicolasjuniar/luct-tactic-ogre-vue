@@ -2,6 +2,7 @@
 import { Search, BookOpen, Users, Map, Sword, Sparkles, ArrowRight, Clock } from 'lucide-vue-next';
 import guideSections from '../data/guideSections.json';
 import { useSearchModal } from '../composables/useSearchModal.js';
+import { assetUrl } from '../utils/assets.js';
 
 const { open: openSearch } = useSearchModal();
 
@@ -59,11 +60,11 @@ const quickLinks = [
           </h1>
 
           <div class="flex items-start gap-3 rounded-xl border border-slate-800/90 bg-slate-900/60 p-3.5">
-            <img src="/assets/characters/chris.gif" alt="Chris" class="pixel-sprite h-10 w-10 shrink-0 object-contain" />
+            <img :src="assetUrl('/assets/characters/chris.gif')" alt="Chris" class="pixel-sprite h-10 w-10 shrink-0 object-contain" />
             <p class="text-sm text-slate-300 leading-relaxed">
               <span class="font-semibold text-emerald-400">Chris:</span>
-              In case you're wondering, yes this is "that one Princeton guy's site." Many thanks to Austin and Landon,
-              the owners of <span class="text-amber-300">www.tacticsogre.com</span>, for providing a home for this site!
+              The fight for Valeria is far from over. Train your troops in the Academy, then follow Denim across
+              the Law, Neutral, and Chaos routes.
             </p>
           </div>
 
@@ -90,21 +91,21 @@ const quickLinks = [
         <div class="flex shrink-0 flex-col items-center gap-3 rounded-2xl border border-slate-800 bg-slate-950/70 p-5 sm:px-7">
           <div class="flex items-end gap-5">
             <div class="flex flex-col items-center gap-1.5">
-              <img src="/assets/characters/denim.gif" alt="Denim" class="pixel-sprite h-16 w-16 object-contain" />
+              <img :src="assetUrl('/assets/characters/denim.gif')" alt="Denim" class="pixel-sprite h-16 w-16 object-contain" />
               <span class="text-[11px] font-medium text-teal-300">Denim</span>
             </div>
             <div class="flex flex-col items-center gap-1.5">
-              <img src="/assets/characters/kachua.gif" alt="Kachua" class="pixel-sprite h-16 w-16 object-contain" />
+              <img :src="assetUrl('/assets/characters/kachua.gif')" alt="Kachua" class="pixel-sprite h-16 w-16 object-contain" />
               <span class="text-[11px] font-medium text-rose-300">Kachua</span>
             </div>
             <div class="flex flex-col items-center gap-1.5">
-              <img src="/assets/characters/vice.gif" alt="Vice" class="pixel-sprite h-16 w-16 object-contain" />
+              <img :src="assetUrl('/assets/characters/vice.gif')" alt="Vice" class="pixel-sprite h-16 w-16 object-contain" />
               <span class="text-[11px] font-medium text-amber-300">Vice</span>
             </div>
           </div>
           <div class="grid grid-cols-3 gap-2 border-t border-slate-800 pt-3 text-center w-full">
             <div>
-              <div class="text-sm font-bold text-white">160</div>
+              <div class="text-sm font-bold text-white">162</div>
               <div class="text-[10px] uppercase tracking-wider text-slate-400">Pages</div>
             </div>
             <div>
@@ -160,7 +161,7 @@ const quickLinks = [
             >
               <img
                 v-if="sec.sprite"
-                :src="sec.sprite"
+                :src="assetUrl(sec.sprite)"
                 :alt="sec.title"
                 class="pixel-sprite max-h-12 max-w-12 object-contain"
               />
@@ -199,29 +200,5 @@ const quickLinks = [
       </div>
     </section>
 
-    <!-- Preserved Recent Updates Archive -->
-    <section class="rounded-2xl border border-slate-800 bg-[#0d121b] p-6 space-y-4">
-      <div class="flex items-center justify-between flex-wrap gap-2 border-b border-slate-800 pb-3">
-        <h2 class="font-display text-xl font-bold text-emerald-300">Recent Updates (Archive)</h2>
-        <span class="rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-0.5 text-xs font-semibold text-sky-300">
-          January 12, 2011
-        </span>
-      </div>
-      <div class="space-y-3 text-sm leading-relaxed text-slate-300">
-        <p>
-          Howdy, how's everyone doing? Go figure that as time goes on, my life would become busier and busier to the
-          point where it would take me months to post a simple update! Sorry folks... The biggest news to report in this
-          update is that there is now an English Tactics Ogre ROM available for download at
-          <a href="http://agtp.romhack.net/project.php?id=tactics" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline">agtp.romhack.net</a>.
-          I have updated the <RouterLink to="/faq" class="text-amber-300 underline">FAQ Section</RouterLink> accordingly.
-          In addition, I fixed a broken link to a PAR code spreadsheet in the
-          <RouterLink to="/par" class="text-amber-300 underline">PAR Code Section</RouterLink>.
-        </p>
-        <p class="text-xs text-slate-400 border-t border-slate-800/80 pt-3">
-          Many of the images in this guide came from <span class="underline">http://village.infoweb.ne.jp/~ozweb/ogre.htm</span>.
-          Original author contact: <a href="mailto:crg@alumni.princeton.edu" class="text-amber-300 hover:underline">crg@alumni.princeton.edu</a>.
-        </p>
-      </div>
-    </section>
   </div>
 </template>

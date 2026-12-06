@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from 'vue-router';
+import { createRouter, createWebHashHistory } from 'vue-router';
 import HomeView from '../views/HomeView.vue';
 import WikiPageView from '../views/WikiPageView.vue';
 import ReportView from '../views/ReportView.vue';
@@ -49,8 +49,10 @@ const wikiRoutes = [
   { path: '/dojo', name: 'dojo', component: WikiPageView, props: { slug: 'dojo' } },
   { path: '/death', name: 'death', component: WikiPageView, props: { slug: 'death' } },
   { path: '/faq', name: 'faq', component: WikiPageView, props: { slug: 'faq' } },
-  { path: '/links', name: 'links', component: WikiPageView, props: { slug: 'links' } },
-  { path: '/author', name: 'author', component: WikiPageView, props: { slug: 'author' } },
+  { path: '/community/battle-mechanics', name: 'battle-mechanics', component: WikiPageView, props: { slug: 'battle-mechanics' } },
+  { path: '/community/recruitment', name: 'recruitment', component: WikiPageView, props: { slug: 'recruitment' } },
+  { path: '/community/endings', name: 'endings', component: WikiPageView, props: { slug: 'endings' } },
+  { path: '/community/hidden-items', name: 'hidden-items', component: WikiPageView, props: { slug: 'hidden-items' } },
 ];
 
 // Support legacy .html bookmarks (e.g. /basic.html -> /academy/basic)
@@ -67,7 +69,9 @@ const legacyRedirects = [
 ];
 
 const router = createRouter({
-  history: createWebHistory(),
+  // Hash history keeps every route working on a plain static host or a local
+  // file:// copy, with no server-side rewrite rules required.
+  history: createWebHashHistory(),
   routes: [
     { path: '/', name: 'home', component: HomeView },
     ...wikiRoutes,

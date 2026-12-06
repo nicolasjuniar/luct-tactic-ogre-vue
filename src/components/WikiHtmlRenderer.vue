@@ -1,7 +1,9 @@
 <script setup>
-import { ref, watch, nextTick, onMounted } from 'vue';
+import { ref, computed, watch, nextTick, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import { useLightbox } from '../composables/useLightbox.js';
+import { useTheme } from '../composables/useTheme.js';
+import { normalizeWikiHtml } from '../utils/wikiHtml.js';
 
 const props = defineProps({
   html: { type: String, required: true },
@@ -10,7 +12,9 @@ const props = defineProps({
 
 const router = useRouter();
 const { openImage } = useLightbox();
+const { theme } = useTheme();
 const containerRef = ref(null);
+const normalizedHtml = computed(() => normalizeWikiHtml(props.html, theme.value));
 
 function handleClick(e) {
   const link = e.target.closest('a');
@@ -98,7 +102,7 @@ function applyFilter() {
   });
 }
 
-watch(() => props.html, async () => {
+watch(normalizedHtml, async () => {
   await nextTick();
   applyFilter();
 });
@@ -117,6 +121,6 @@ onMounted(() => {
     ref="containerRef"
     class="wiki-content"
     @click="handleClick"
-    v-html="html"
+    v-html="normalizedHtml"
   />
 </template>

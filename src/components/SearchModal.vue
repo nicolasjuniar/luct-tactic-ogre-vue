@@ -1,9 +1,10 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue';
 import { useRouter } from 'vue-router';
-import { Search, X, CornerDownLeft, Sparkles, User, BookOpen, MapPin, Sword } from 'lucide-vue-next';
+import { Search, X, CornerDownLeft, Sparkles, User, BookOpen, BookMarked, MapPin, Sword } from 'lucide-vue-next';
 import searchIndex from '../data/searchIndex.json';
 import { useSearchModal } from '../composables/useSearchModal.js';
+import { assetUrl } from '../utils/assets.js';
 
 const router = useRouter();
 const { isOpen, close, open } = useSearchModal();
@@ -13,7 +14,7 @@ const selectedIndex = ref(0);
 const activeFilter = ref('All');
 const inputRef = ref(null);
 
-const filterTabs = ['All', 'Character', 'Academy', 'Walkthrough', 'Database', 'Treasure'];
+const filterTabs = ['All', 'Character', 'Academy', 'Walkthrough', 'Database', 'Treasure', 'Community'];
 
 const results = computed(() => {
   const q = query.value.trim().toLowerCase();
@@ -176,13 +177,14 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown));
               <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-700/70 bg-slate-900">
                 <img
                   v-if="item.sprite"
-                  :src="item.sprite"
+                  :src="assetUrl(item.sprite)"
                   :alt="item.title"
                   class="pixel-sprite max-h-7 max-w-7"
                 />
                 <User v-else-if="item.category === 'Character'" class="h-4 w-4 text-emerald-400" />
                 <Sword v-else-if="item.category === 'Database'" class="h-4 w-4 text-amber-400" />
                 <MapPin v-else-if="item.category === 'Treasure'" class="h-4 w-4 text-sky-400" />
+                <BookMarked v-else-if="item.category === 'Community'" class="h-4 w-4 text-teal-400" />
                 <Sparkles v-else-if="item.category === 'Academy'" class="h-4 w-4 text-purple-400" />
                 <BookOpen v-else class="h-4 w-4 text-slate-400" />
               </div>
@@ -201,7 +203,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown));
         </div>
 
         <div class="flex items-center justify-between border-t border-slate-800 bg-[#0b0f17] px-4 py-2 text-[11px] text-slate-500">
-          <span>{{ searchIndex.length }} indexed entries across 160 wiki pages</span>
+          <span>{{ searchIndex.length }} indexed entries across 162 wiki pages</span>
           <span>↑↓ Navigate · ↵ Open</span>
         </div>
       </div>

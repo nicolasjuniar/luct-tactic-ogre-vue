@@ -1,5 +1,4 @@
-var e=`tips`,t=`tips.html`,n=`/tips`,r=`Tactics Ogre Random Tips`,i=`Mechanics`,a=`Tips & Tricks`,o=[{id:`random-tips-and-tricks-for-tactics-ogre`,label:`Random Tips And Tricks For Tactics Ogre`},{id:`top`,label:`Top`},{id:`tips-tricks-and-stuff`,label:`Tips, Tricks, and Stuff`},{id:`levels`,label:`Gaining Levels For Lazy People`},{id:`necroretissue`,label:`Necroretissue`},{id:`equip`,label:`Equip`},{id:`sisteena`,label:`Sisteena`},{id:`jenounes`,label:`Jenounes`},{id:`oxyones`,label:`Oxyones`},{id:`haboleon`,label:`Haboleon`},{id:`persuasion`,label:`Persuasion`},{id:`auction`,label:`Auction`},{id:`selye`,label:`Selye`},{id:`shelley`,label:`Shelley`},{id:`zapan`,label:`Zapan`},{id:`olivia`,label:`Olivia`},{id:`hell`,label:`Hell`},{id:`fireseal`,label:`Fireseal`},{id:`moruba`,label:`Moruba`},{id:`rendal`,label:`Rendal`},{id:`ganb`,label:`Ganb`},{id:`deneb`,label:`Deneb`},{id:`shotgun`,label:`Shotgun`},{id:`dolgare`,label:`Dolgare`}],s=`
-<p></p>
+var e=`tips`,t=`tips.html`,n=`/tips`,r=`Tactics Ogre Random Tips`,i=`Mechanics`,a=`Tips & Tricks`,o=[{id:`random-tips-and-tricks-for-tactics-ogre`,label:`Random Tips And Tricks For Tactics Ogre`},{id:`top`,label:`Top`},{id:`tips-tricks-and-stuff`,label:`Tips, Tricks, and Stuff`},{id:`levels`,label:`Gaining Levels For Lazy People`},{id:`necroretissue`,label:`Necroretissue`},{id:`equip`,label:`Equip`},{id:`sisteena`,label:`Sisteena`},{id:`jenounes`,label:`Jenounes`},{id:`oxyones`,label:`Oxyones`},{id:`haboleon`,label:`Haboleon`},{id:`persuasion`,label:`Persuasion`},{id:`auction`,label:`Auction`},{id:`selye`,label:`Selye`},{id:`shelley`,label:`Shelley`},{id:`zapan`,label:`Zapan`},{id:`olivia`,label:`Olivia`},{id:`hell`,label:`Hell`},{id:`fireseal`,label:`Fireseal`},{id:`moruba`,label:`Moruba`},{id:`rendal`,label:`Rendal`},{id:`ganb`,label:`Ganb`},{id:`deneb`,label:`Deneb`},{id:`shotgun`,label:`Shotgun`},{id:`dolgare`,label:`Dolgare`},{id:`psp-version-notes`,label:`PSP Version Notes`}],s=`<p></p>
 
 <div class="wiki-center">
 <h1 id="random-tips-and-tricks-for-tactics-ogre"><u>Random Tips And Tricks For Tactics Ogre</u></h1>
@@ -930,5 +929,12 @@ He can be really tough, but he shouldn't be too much of a problem if you stick t
 <p></p>
 
 <p></p>
-
-`,c={slug:e,sourceFile:t,route:n,title:r,category:i,group:a,toc:o,contentHtml:s};export{i as category,s as contentHtml,c as default,a as group,n as route,e as slug,t as sourceFile,r as title,o as toc};
+<hr>
+<h2 id="psp-version-notes">PSP Version Notes</h2>
+<p>The PSP remake adds several systems on top of the original game. New classes and skills expand the class tree, and the way skills are learned changes. Synthesis replaces much of the original item acquisition loop, while scavenging after battles can reveal items or unlock recruitable characters.</p>
+<ul>
+	<li><b>Completion tracking:</b> characters and cut scenes, each chapter of every route, Deneb's Shop, the Music of Diva, synthesis recipes, and Order titles. Several entries are route-exclusive, so more than one playthrough is needed.</li>
+	<li><b>Synthesis:</b> recipes combine materials found in the field or bought in shops; consult the item guide for the effect of each finished item.</li>
+	<li><b>Skills:</b> the remake compares skills across roughly forty-four classes. Lord, Shaman, Knight Commander, Ninja/Kunoichi, and Archer are among the strongest overall, though some need story decisions that affect the ending.</li>
+	<li><b>Post-game:</b> the Coda chapter, expanded dragon classes, and a larger equipment catalog extend the original ending.</li>
+</ul>`,c={slug:e,sourceFile:t,route:n,title:r,category:i,group:a,toc:o,contentHtml:s};export{i as category,s as contentHtml,c as default,a as group,n as route,e as slug,t as sourceFile,r as title,o as toc};
